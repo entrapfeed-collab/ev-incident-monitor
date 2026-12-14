@@ -117,3 +117,20 @@ def test_dedup_merges_same_incident(tmp_path):
         it = dict(base, title=t, url=f"https://example.org/{i}", published="2026-02-05T12:00:00+00:00")
         st.add_article(it, classify.assess(t, lang="en", edition_gl="US"), t, False)
     assert st.db.execute("select count(*) from incidents").fetchone()[0] == 2
+
+
+def test_cross_language_merge():
+    """The same event in several languages merges; different events stay apart."""
+    from evmon import dedup
+    fp = lambda t, mk="", md="", lang="en": dedup.fingerprint(t, mk, md, lang)
+    de = fp("Tesla Cybercab: Polizei schildert Unfall in Miami", "Tesla", "", "de")
+    zh = fp("道路碰撞實測！特斯拉 Cybercab 邁阿密上線僅三天，遭皮卡違規左轉撞擊", "Tesla", "", "zh")
+    assert dedup.same_event(de, zh)
+    ja = fp("炎上するテスラで14歳の息子と母親が死亡…遺族「車のドアが開かなかった」", "Tesla", "", "ja")
+    ko = fp('"불타는 차에 갇혀 14세 아들까지 숨졌다"…합병 무산 테슬라, 설상가상 피소', "Tesla", "", "ko")
+    assert dedup.same_event(ja, ko)
+    india = fp("Five killed as electric car crashes into tree in Pilibhit, bursts into flames")
+    assert not dedup.same_event(india, fp("“차량 돌연 가속 나무 충돌”… 테슬라 화재로 2명 사망", "Tesla", "", "ko"))
+    nashville = fp("Tesla driver killed in head-on crash on Old Hickory Boulevard, Nashville", "Tesla")
+    assert not dedup.same_event(nashville, ja)
+    assert not dedup.same_event(fp("Mercedes-Benz sued over EV battery fire risk", "Mercedes-Benz"), ja)

@@ -246,7 +246,7 @@ SUPPRESSION_PATTERNS = [
 ]
 
 COUNTRY_HINTS = {
-    "United States": ["united states", "u.s.", " usa", "california", "texas", "florida", "new york",
+    "United States": ["united states", "u.s.", "usa", "miami", "nashville", "邁阿密", "迈阿密", "マイアミ", "마이애미", "美國", "美国", "アメリカ", "미국", "california", "texas", "florida", "new york",
                       "new jersey", "pennsylvania", "illinois", "ohio", "georgia", "michigan",
                       "arizona", "nevada", "washington state", "colorado", "oregon", "virginia",
                       "maryland", "massachusetts", "minnesota", "north carolina", "tennessee",
@@ -476,9 +476,18 @@ def extract_suppression(text: str) -> list[str]:
     return out[:6]
 
 
+def _hint_in(hint: str, low: str) -> bool:
+    """Latin-script hints must match whole words ("usa" is not in Indonesian "usai")."""
+    h = hint.lower()
+    if re.fullmatch(r"[a-z .'\-]+", h):
+        return re.search(r"(?<![a-z])" + re.escape(h) + r"(?![a-z])", low) is not None
+    return h in low
+
+
 def detect_country(text: str, edition_gl: str = "", source_country: str = "", lang: str = "") -> tuple[str, str]:
+    low = text.lower()
     for country, hints in COUNTRY_HINTS.items():
-        if any(h in text for h in hints):
+        if any(_hint_in(h, low) for h in hints):
             return country, "text"
     lang_country = {"id": "Indonesia", "ko": "South Korea", "ja": "Japan", "tr": "Turkey", "th": "Thailand",
                     "vi": "Vietnam", "pl": "Poland", "it": "Italy", "nl": "Netherlands", "sv": "Sweden",
