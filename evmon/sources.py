@@ -44,6 +44,9 @@ def _ts(struct) -> str:
 
 def _get(url, timeout=25):
     r = _session.get(url, timeout=timeout)
+    if r.status_code == 429:      # rate limited: wait once, then try again
+        time.sleep(20)
+        r = _session.get(url, timeout=timeout)
     r.raise_for_status()
     return r
 

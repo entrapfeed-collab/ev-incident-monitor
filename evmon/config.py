@@ -116,7 +116,7 @@ EXTRA_FEEDS = [
 ]
 
 # --- Run behaviour -------------------------------------------------------------
-REQUEST_DELAY_SECONDS = 1.5      # pause between Google News requests
+REQUEST_DELAY_SECONDS = 2.5      # pause between Google News requests
 GDELT_DELAY_SECONDS = 6.0        # GDELT asks for >=5 s between calls
 USER_AGENT = "ev-incident-monitor/1.0 (+news screening; RSS only)"
 DEDUP_WINDOW_DAYS = 4            # same incident reported within this many days
