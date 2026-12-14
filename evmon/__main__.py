@@ -30,9 +30,15 @@ def process(items, store: Store, verbose=False):
         if store.has_article(aid) or store.has_title(it["title"]):
             dup += 1
             continue
-        title_en, translated = translate.to_english(it["title"], it["lang"], store)
-        a = classify.assess(f'{it["title"]} {it["summary"]}', title_en if translated else "",
-                            it["edition"], it["source_country"], it["lang"])
+        text = f'{it["title"]} {it["summary"]}'
+        # Screen on the original text first (keyword lists are multilingual) and only
+        # translate likely candidates, so the free translator is not rate-limited.
+        a = classify.assess(text, "", it["edition"], it["source_country"], it["lang"])
+        title_en, translated = it["title"], False
+        if it["lang"] not in ("en", "") and (a.is_incident or a.score >= 3):
+            title_en, translated = translate.to_english(it["title"], it["lang"], store)
+            if translated:
+                a = classify.assess(text, title_en, it["edition"], it["source_country"], it["lang"])
         store.add_article(it, a, title_en, translated)
         new_articles += 1
         if a.is_incident:

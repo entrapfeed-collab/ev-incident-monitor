@@ -8,6 +8,7 @@ Results are cached in the SQLite database so each headline is translated once.
 from __future__ import annotations
 
 import logging
+import time
 
 log = logging.getLogger("evmon.translate")
 
@@ -34,11 +35,15 @@ def to_english(text: str, lang: str, cache) -> tuple[str, bool]:
         return hit, True
     if not available():
         return text, False
-    try:
-        out = GoogleTranslator(source="auto", target="en").translate(text[:4500]) or text
-        cache.put_translation(text, out)
-        return out, True
-    except Exception as exc:
-        log.warning("translation unavailable, continuing without it: %s", exc)
-        _disabled = True          # stop hammering a dead endpoint this run
-        return text, False
+    last = None
+    for wait in (0.4, 5, 20):     # polite pacing, then back off on rate limits
+        time.sleep(wait)
+        try:
+            out = GoogleTranslator(source="auto", target="en").translate(text[:4500]) or text
+            cache.put_translation(text, out)
+            return out, True
+        except Exception as exc:
+            last = exc
+    log.warning("translation unavailable, continuing without it: %s", last)
+    _disabled = True              # stop hammering a dead endpoint this run
+    return text, False

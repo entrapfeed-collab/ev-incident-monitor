@@ -59,15 +59,30 @@ def google_news(edition: dict, query: str):
         # Google appends " - Outlet" to titles
         if outlet and title.endswith(" - " + outlet):
             title = title[: -len(outlet) - 3]
+        # Google's summary is usually just the headline plus the outlet name, which
+        # causes false hits (an outlet called "Drive Tesla" is not a Tesla). Drop it then.
+        summary = _strip_html(e.get("summary", ""))
+        if not summary or summary.startswith(title[:40]) or (outlet and summary.endswith(outlet)):
+            summary = ""
         yield _item("google_news", title, e.get("link"), _ts(e.get("published_parsed")),
-                    e.get("summary", ""), outlet, edition["lang"], edition["gl"], "", query)
+                    summary, outlet, edition["lang"], edition["gl"], "", query)
 
 
 def gdelt(query: str):
     params = {"query": query, "mode": "artlist", "format": "json", "sort": "datedesc",
               "maxrecords": config.GDELT_MAX_RECORDS, "timespan": config.GDELT_TIMESPAN}
     url = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(params)
-    r = _get(url, timeout=40)
+    r = None
+    for wait in (0, 15, 45):      # GDELT allows roughly one request per 5 s and answers 429 if pushed
+        time.sleep(wait)
+        try:
+            r = _get(url, timeout=40)
+            break
+        except requests.HTTPError as exc:
+            if exc.response is None or exc.response.status_code != 429:
+                raise
+    if r is None:
+        raise RuntimeError("GDELT kept answering 429 Too Many Requests")
     try:
         data = r.json()
     except json.JSONDecodeError:

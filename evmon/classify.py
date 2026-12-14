@@ -97,16 +97,23 @@ GENERIC_TERMS = [
     "what to do", "explained", "explainer", "guide", "tips", "are evs", "are electric",
     "more likely", "less likely", "risk of", "risks of", "webinar", "training", "course",
     "conference", "opinion", "editorial", "column", "podcast", "review:", "test drive",
-    "stock", "shares", "earnings", "sales", "price cut", "tariff", "subsidy", "subsidies",
+    "stock", "shares", "earnings", "sales", "price cut", "tariff", "subsidy", "subsidies", "merger",
+    "patent", "patents", "patenta", "fake", "concept", "prototype", "unveil", "standards",
+    "standard for", "new rules", "proposal", "policy", "spacex", "starship", "booster", "static fire",
     "regulation", "legislation", "bill would", "lawmakers", "ban on", "insurance premiums",
-    "how firefighters", "why ev", "why electric", "should you", "the truth about", "sued",
-    "lawsuit", "trial", "verdict", "settlement", "ratgeber", "so löscht", "brennen e-autos",
+    "how firefighters", "why ev", "why electric", "should you", "the truth about",
+    "ratgeber", "so löscht", "brennen e-autos",
     "häufiger als", "dossier", "enquête", "risques", "les ve sont-ils",
-    "포비아", "가이드", "분석", "보상", "대책", "얼마나", "是发展阵痛", "安全隐患切勿大意", "专家",
+    "포비아", "가이드", "분석", "보상", "대책", "얼마나", "추진", "막는다", "제한", "방안",
+    "의무화", "도입", "자문", "standar", "rancang", "aturan", "対策", "義務", "规定", "标准", "標準", "合併", "是发展阵痛", "安全隐患切勿大意", "专家",
     "experts", "education", "mitigation", "awareness", "on the rise", "risks", "safety coverage",
     "fire safety", "inside the", "incidents", "coverage", "challenge", "prepare", "readiness",
     "can catch fire", "can ignite", "can explode", "rising", "linked to", "half of", "percent",
 ]
+
+LEGAL_TERMS = ["lawsuit", "sues", "sued", "suing", "wrongful-death", "wrongful death", "suit ", "court",
+               "trial", "verdict", "settlement", "klage", "verklagt", "procès", "plainte", "demanda",
+               "소송", "피소", "提訴", "訴訟", "起诉", "起訴"]
 
 RECALL_TERMS = ["recall", "recalls", "recalled", "rückruf", "rappel", "richiamo", "retirada",
                 "召回", "リコール", "리콜"]
@@ -146,7 +153,8 @@ CONCRETE_TERMS = [
     "消防", "소방", "警方", "경찰", "고속도로", "주차장", "车库", "車庫", "停车场", "停車場",
     "block of", "county", "township", "station", "haus", "maison", "casa", "아파트",
 ]
-CONCRETE_REGEX = re.compile(r"\b\d+\s+(?:cars|vehicles|homes|houses|people|residents|units)\b|\b[A-Z]{2,}-?\d+\b|\bI-\d+", re.I)
+CONCRETE_REGEX = re.compile(r"\b\d+\s+(?:[Cc]ars|[Vv]ehicles|[Hh]omes|[Hh]ouses|[Pp]eople|[Rr]esidents|[Uu]nits)\b|"
+                            r"\b(?:I|US|SR|A|M|B|E|N|D|R|CA|NJ|NY)-?\d{1,4}\b")
 
 # ---------------------------------------------------------------------------
 # Incident sub-types (multi-label). Order = priority for the primary type.
@@ -216,7 +224,11 @@ DISTINCTIVE_MODELS = {"cybertruck", "ioniq", "taycan", "enyaq", "elroq", "lyriq"
 MAKE_ALIASES = {"chevy": "Chevrolet", "vw": "Volkswagen", "mercedes": "Mercedes-Benz",
                 "特斯拉": "Tesla", "テスラ": "Tesla", "테슬라": "Tesla", "เทสลา": "Tesla",
                 "比亚迪": "BYD", "比亞迪": "BYD", "蔚来": "NIO", "小鹏": "XPeng", "小米": "Xiaomi",
-                "理想": "Li Auto", "问界": "AITO", "현대": "Hyundai", "기아": "Kia"}
+                "理想": "Li Auto", "问界": "AITO", "현대": "Hyundai", "기아": "Kia",
+                "保時捷": "Porsche", "保时捷": "Porsche", "賓士": "Mercedes-Benz", "奔驰": "Mercedes-Benz",
+                "寶馬": "BMW", "宝马": "BMW", "福斯": "Volkswagen", "大众": "Volkswagen", "小鵬": "XPeng",
+                "蔚來": "NIO", "極氪": "Zeekr", "极氪": "Zeekr", "現代": "Hyundai", "起亞": "Kia",
+                "日產": "Nissan", "日产": "Nissan", "特斯拉": "Tesla"}
 
 SUPPRESSION_PATTERNS = [
     (r"\b[\d,\.]+\s*(?:\(?[\d,\.]+\)?\s*)?(?:gallons?|gal)\b(?:\s+of\s+water)?", "water volume"),
@@ -255,7 +267,7 @@ COUNTRY_HINTS = {
     "Denmark": ["denmark", "danmark"], "Finland": ["finland", "suomi"],
     "Poland": ["poland", "polska", "warszaw"], "Turkey": ["turkey", "türkiye", "istanbul"],
     "China": ["china", "chinese", "中国", "上海", "北京", "广东", "深圳", "浙江"],
-    "Taiwan": ["taiwan", "台灣", "台北", "台中", "高雄"], "Hong Kong": ["hong kong", "香港"],
+    "Taiwan": ["taiwan", "台灣", "台北", "台中", "高雄"], "Hong Kong": ["hong kong", "香港", "kowloon", "new territories", "pat heung", "yuen long", "tuen mun", "sha tin", "tsuen wan"],
     "Japan": ["japan", "日本", "東京", "大阪"], "South Korea": ["korea", "seoul", "busan",
                                                               "인천", "서울", "부산", "경기"],
     "Singapore": ["singapore", "scdf"], "Malaysia": ["malaysia", "kuala lumpur", "bomba"],
@@ -339,10 +351,12 @@ def assess(text_orig: str, text_en: str = "", edition_gl: str = "", source_count
 
     # Chinese 电动车/電動車 alone usually means e-bike/e-scooter, not a car.
     ev_car_terms = [t for t in ev if t not in ("电动车", "電動車")]
+    if not ev_car_terms and ("电动车" in ev or "電動車" in ev) and extract_make_model(text)[0]:
+        ev_car_terms.append("電動車+make")
     if "xiaomi" in ev_car_terms and re.search(r"phone|smartphone|redmi|power ?bank|手机", text):
         ev_car_terms.remove("xiaomi")
     if not ev_car_terms and ("电动车" in ev or "電動車" in ev) and not any(
-            k in text for k in ("汽车", "汽車", "轿车", "轎車", "新能源")):
+            k in text for k in ("汽车", "汽車", "轿车", "轎車", "新能源")) and not extract_make_model(text)[0]:
         micro = micro + ["电动车 (ambiguous)"]
 
     if EV_REGEX.search(text) and "electric vehicle" not in ev_car_terms:
@@ -412,10 +426,12 @@ def assess(text_orig: str, text_en: str = "", edition_gl: str = "", source_count
                 continue
             types.append(name)
     primary = types[0] if types else ("fire (unspecified)" if fire else "other")
+    if find_terms(text, LEGAL_TERMS):
+        types.append("follow-up: lawsuit/legal")
 
     make, model = extract_make_model(text)
     supp = extract_suppression(f"{text_orig} {text_en}")
-    country, csrc = detect_country(text, edition_gl, source_country)
+    country, csrc = detect_country(text, edition_gl, source_country, lang)
 
     return Assessment(is_incident, score, category, types, primary, make, model, supp,
                       country, csrc, reasons, bool(recall))
@@ -460,10 +476,15 @@ def extract_suppression(text: str) -> list[str]:
     return out[:6]
 
 
-def detect_country(text: str, edition_gl: str = "", source_country: str = "") -> tuple[str, str]:
+def detect_country(text: str, edition_gl: str = "", source_country: str = "", lang: str = "") -> tuple[str, str]:
     for country, hints in COUNTRY_HINTS.items():
         if any(h in text for h in hints):
             return country, "text"
+    lang_country = {"id": "Indonesia", "ko": "South Korea", "ja": "Japan", "tr": "Turkey", "th": "Thailand",
+                    "vi": "Vietnam", "pl": "Poland", "it": "Italy", "nl": "Netherlands", "sv": "Sweden",
+                    "no": "Norway", "fi": "Finland", "da": "Denmark"}.get(lang)
+    if lang_country and edition_gl in ("US", "GB", "CA", "AU", "IN", "SG", "NZ", ""):
+        return lang_country, "article language"
     if source_country:
         return source_country, "outlet country"
     if edition_gl and edition_gl in EDITION_COUNTRY:

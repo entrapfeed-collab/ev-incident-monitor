@@ -98,8 +98,10 @@ class Store:
         hi = (pub + timedelta(days=config.DEDUP_WINDOW_DAYS)).isoformat()
         best, best_sim = None, 0.0
         for row in self.db.execute(
-                "SELECT * FROM incidents WHERE last_seen>=? AND first_seen<=? AND category=?",
-                (lo, hi, a.category)):
+                "SELECT * FROM incidents WHERE last_seen>=? AND first_seen<=?", (lo, hi)):
+            # e-bikes and scooters never merge with cars, buses or trucks
+            if (row["category"] == "micromobility") != (a.category == "micromobility"):
+                continue
             sim = jaccard(toks, set(json.loads(row["tokens"])))
             if a.make and row["make"] == a.make:
                 sim += 0.10
