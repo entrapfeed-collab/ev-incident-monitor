@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-14T13:21:04+00:00",
- "count": 38,
+ "generated": "2026-12-14T13:30:21+00:00",
+ "count": 31,
  "incidents": [
   {
-   "id": 24,
+   "id": 21,
    "first_seen": "2026-12-14T11:22:23+00:00",
    "last_seen": "2026-12-14T11:22:23+00:00",
    "headline": "保時捷電動車電池起火：兩人被送往醫院",
    "headline_orig": "保時捷電動車電池起火：兩人被送往醫院",
    "lang": "zh",
-   "category": "micromobility",
+   "category": "passenger EV",
    "primary_type": "fire (unspecified)",
    "types": [
     "fire (unspecified)"
    ],
-   "make": "",
+   "make": "Porsche",
    "model": "",
    "country": "Taiwan",
    "suppression": [],
@@ -31,7 +31,35 @@
    ]
   },
   {
-   "id": 13,
+   "id": 19,
+   "first_seen": "2026-12-14T10:03:09+00:00",
+   "last_seen": "2026-12-14T10:03:09+00:00",
+   "headline": "Elektrische auto vliegt in brand op E19",
+   "headline_orig": "Elektrische auto vliegt in brand op E19",
+   "lang": "nl",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Netherlands",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Elektrische auto vliegt in brand op E19",
+     "title_en": "Elektrische auto vliegt in brand op E19",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdnJDeTNCZXF1eFN0SnBOWXIwY3hIMDFzXzMwaml0dUs3dHdOeXpZRXVHZnQ2OHhqUkVHWWdjb1V3d2R2bVBtVTJHeFBWd3JIQno4OWpRZnhsOFJSQ1c5NGFNNjRFRGtRWFk0bWJIeDR5SFZGSjJjQ2puMkJYSVl5Wjh2OGNBRHloOU1NcA?oc=5",
+     "outlet": "HLN",
+     "lang": "nl",
+     "published": "2026-12-14T10:03:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
    "first_seen": "2026-12-14T09:29:08+00:00",
    "last_seen": "2026-12-14T09:29:08+00:00",
    "headline": "Tesla plunges into ditch after minibus collision in Pat Heung, leaving three injured",
@@ -44,7 +72,7 @@
    ],
    "make": "Tesla",
    "model": "",
-   "country": "United States",
+   "country": "Hong Kong",
    "suppression": [],
    "n_reports": 1,
    "sources": [
@@ -59,7 +87,7 @@
    ]
   },
   {
-   "id": 14,
+   "id": 11,
    "first_seen": "2026-12-14T07:55:53+00:00",
    "last_seen": "2026-12-14T07:55:53+00:00",
    "headline": "Five killed as speeding hybrid car crashes into tree, bursts into flames in UP’s Pilibhit | India News",
@@ -87,7 +115,7 @@
    ]
   },
   {
-   "id": 38,
+   "id": 31,
    "first_seen": "2026-12-14T07:26:00+00:00",
    "last_seen": "2026-12-14T08:09:00+00:00",
    "headline": "Gaziantep Şehitkamil'de Park Halindeki Elektrikli Araç Yandı",
@@ -102,7 +130,7 @@
    "model": "",
    "country": "Turkey",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Gaziantep Şehitkamil'de Park Halindeki Elektrikli Araç Yandı",
@@ -111,14 +139,6 @@
      "outlet": "Mersin Haber",
      "lang": "tr",
      "published": "2026-12-14T07:26:00+00:00"
-    },
-    {
-     "title": "Şehitkamil’de park halindeki elektrikli araç yangında kullanılamaz oldu",
-     "title_en": "Şehitkamil’de park halindeki elektrikli araç yangında kullanılamaz oldu",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGRKbHhSUDM1dDIxUmQ0SU9kSEI4SVRwazIwNzdmV25KQnd4eEJwaDNUN1M2QXVyNm9LdEpybkEzWDlVejQyYnMtNUNqMml6dWhPT0Q4RFVOdV9id1R5Nl9DWmpLTzdzQkZydmoydFZjdEtLdWVxa0sxa0ZQY2tCcFdZU29ORkZod0hrRFdpMXpNQlVkZVFCSXQteGw2S2tNM3pNTkVPbzN2ZzdsT3hXRXhQb3UyeDlESnc?oc=5",
-     "outlet": "Kenthaber27",
-     "lang": "tr",
-     "published": "2026-12-14T07:26:15+00:00"
     },
     {
      "title": "Park halindeki elektrikli araç alev alev yandı",
@@ -131,7 +151,7 @@
    ]
   },
   {
-   "id": 11,
+   "id": 7,
    "first_seen": "2026-12-14T06:32:50+00:00",
    "last_seen": "2026-12-14T06:32:50+00:00",
    "headline": "WATCH VIRAL VIDEO: Pilibhit Horror As Speeding Electric Car Slams Into Tree & Turns Into Massive Fireball, 5 People Burnt To Death; Two PAC Personnel Among Victims",
@@ -159,7 +179,7 @@
    ]
   },
   {
-   "id": 25,
+   "id": 22,
    "first_seen": "2026-12-14T05:42:42+00:00",
    "last_seen": "2026-12-14T05:42:42+00:00",
    "headline": "道路碰撞實測！特斯拉 Cybercab 邁阿密上線僅三天，遭皮卡違規左轉撞擊",
@@ -187,11 +207,11 @@
    ]
   },
   {
-   "id": 9,
-   "first_seen": "2026-12-14T05:35:26+00:00",
-   "last_seen": "2026-12-14T05:35:26+00:00",
-   "headline": "4 Of 5 Youths Die As Electric Car Catches Fire After Hitting Tree In Pilibhit, UP",
-   "headline_orig": "4 Of 5 Youths Die As Electric Car Catches Fire After Hitting Tree In Pilibhit, UP",
+   "id": 4,
+   "first_seen": "2026-12-14T04:31:15+00:00",
+   "last_seen": "2026-12-14T05:36:56+00:00",
+   "headline": "4 killed as electric car catches fire after hitting tree in UP",
+   "headline_orig": "4 killed as electric car catches fire after hitting tree in UP",
    "lang": "en",
    "category": "passenger EV",
    "primary_type": "fire (unspecified)",
@@ -202,35 +222,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "4 Of 5 Youths Die As Electric Car Catches Fire After Hitting Tree In Pilibhit, UP",
-     "title_en": "4 Of 5 Youths Die As Electric Car Catches Fire After Hitting Tree In Pilibhit, UP",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkU2VzBJYVJiZkRxa0VkSUtFQ29KYV8tdHRhcHJxMWMxMTNHTko3T1drczgxUEJmTDJaX2IxMlExb3dfT19qRlNWVHhMM2RFT1lFaDRqUHZRaHNYcFVVR3luTmhXU2xsNGZmWkRSSGZnWlprUlV2R0JkeFJXNktmOXpLVlN2ZG81QmJ5bUdaMmdDdnU5U2g4U3RzcU9mWGtTZVpFNVNRU3lLZVQ4cDNtS2YtSzBNWnFtOWpyQl96cXJlSlQyanFOdHp5UlZGQ0d4WHc0eW9iVXo2RElLbmfSAeMBQVVfeXFMTi1iSnQ5U0RVVTRIVUIyYWMzaTRNcEN3YWliTDVLY0pSdzRzdUV2OUVJZTNjbjdsamF5ZXRJZW44NldJVTllUGFic2wzdGlKU19QdXM0Y19hdnpISmJ4MHhpWFJPT2tNMDI0R0pYTnVwWTloMEkxWFBoZ0oyTWNiRWdsNzhuZzVWYVBrUVNfQ1hUYmN4aGRlWFJNbjhBVTdYanlKVXZHb1c2cDQza0txS09COWFoeDM2dmNKZFVZNDM1UTVBR1lsaVNUSmFDNlZhTUtvd05ldGpVWnZMLWl3U1dEa0k?oc=5",
-     "outlet": "Asianet Newsable",
-     "lang": "en",
-     "published": "2026-12-14T05:35:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": 3,
-   "first_seen": "2026-12-14T04:31:15+00:00",
-   "last_seen": "2026-12-14T05:36:56+00:00",
-   "headline": "5 killed as electric car veers off road in UP, catches fire after hitting tree",
-   "headline_orig": "5 killed as electric car veers off road in UP, catches fire after hitting tree",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "",
-   "model": "",
-   "country": "India",
-   "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "5 killed as electric car veers off road in UP, catches fire after hitting tree",
@@ -239,6 +231,14 @@
      "outlet": "India Today",
      "lang": "en",
      "published": "2026-12-14T04:31:15+00:00"
+    },
+    {
+     "title": "4 Of 5 Youths Die As Electric Car Catches Fire After Hitting Tree In Pilibhit, UP",
+     "title_en": "4 Of 5 Youths Die As Electric Car Catches Fire After Hitting Tree In Pilibhit, UP",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkU2VzBJYVJiZkRxa0VkSUtFQ29KYV8tdHRhcHJxMWMxMTNHTko3T1drczgxUEJmTDJaX2IxMlExb3dfT19qRlNWVHhMM2RFT1lFaDRqUHZRaHNYcFVVR3luTmhXU2xsNGZmWkRSSGZnWlprUlV2R0JkeFJXNktmOXpLVlN2ZG81QmJ5bUdaMmdDdnU5U2g4U3RzcU9mWGtTZVpFNVNRU3lLZVQ4cDNtS2YtSzBNWnFtOWpyQl96cXJlSlQyanFOdHp5UlZGQ0d4WHc0eW9iVXo2RElLbmfSAeMBQVVfeXFMTi1iSnQ5U0RVVTRIVUIyYWMzaTRNcEN3YWliTDVLY0pSdzRzdUV2OUVJZTNjbjdsamF5ZXRJZW44NldJVTllUGFic2wzdGlKU19QdXM0Y19hdnpISmJ4MHhpWFJPT2tNMDI0R0pYTnVwWTloMEkxWFBoZ0oyTWNiRWdsNzhuZzVWYVBrUVNfQ1hUYmN4aGRlWFJNbjhBVTdYanlKVXZHb1c2cDQza0txS09COWFoeDM2dmNKZFVZNDM1UTVBR1lsaVNUSmFDNlZhTUtvd05ldGpVWnZMLWl3U1dEa0k?oc=5",
+     "outlet": "Asianet Newsable",
+     "lang": "en",
+     "published": "2026-12-14T05:35:26+00:00"
     },
     {
      "title": "4 killed as electric car catches fire after hitting tree in UP",
@@ -251,7 +251,7 @@
    ]
   },
   {
-   "id": 35,
+   "id": 29,
    "first_seen": "2026-12-14T04:15:11+00:00",
    "last_seen": "2026-12-14T10:34:00+00:00",
    "headline": "Mobil Listrik Tabrak Belakang Truk di Tol Dalam Kota hingga Terbakar",
@@ -287,7 +287,7 @@
    ]
   },
   {
-   "id": 36,
+   "id": 30,
    "first_seen": "2026-12-14T02:49:39+00:00",
    "last_seen": "2026-12-14T11:11:57+00:00",
    "headline": "Kronologi BYD Terbakar Usai Tabrak Truk di Tol Dalkot, Pengemudi Luka",
@@ -339,10 +339,10 @@
     {
      "title": "BYD M6 Terbakar Usai Tabrak Truk Hino di Tol Dalam Kota",
      "title_en": "BYD M6 Terbakar Usai Tabrak Truk Hino di Tol Dalam Kota",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVY01JWmx6eERrVUZEY3czY3RQZlM1OGpSelA5c0dJaTRsOTM1MnVGZElYX1VCLU5yX1RXNXFQTml5MGJBeWczQjV4YWxPcTk0b3Y0ZFNCXzI1WFRZaS04TjA4aTBIZmlEMFhsWmh3?oc=5",
-     "outlet": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNUDgxLVdtWlVvQlp3SGFKcGgtUWQyR0lVNkV0UnBnV2R0VnhvdkdxVGRxX3pvUk1YTXItS1ZETldFNlp2QlFQNU9xeVo3cTdnSW5hSWcyNk5ubEhLNHFCVzBaSG5rWXdzeDh5Z2pNbkEzZw?oc=5",
+     "outlet": "MediaKompeten",
      "lang": "id",
-     "published": "2026-12-14T06:31:51+00:00"
+     "published": "2026-12-14T06:32:08+00:00"
     },
     {
      "title": "BYD M6 Terbakar Usai Tabrak Truk Hino di Tol Dalam Kota, Pengemudi Luka Ringan",
@@ -363,7 +363,7 @@
    ]
   },
   {
-   "id": 8,
+   "id": 6,
    "first_seen": "2026-12-14T02:10:08+00:00",
    "last_seen": "2026-12-14T02:10:08+00:00",
    "headline": "Five killed as electric car crashes into tree in Pilibhit: Car hits tree & catches fire; one burnt alive",
@@ -407,7 +407,7 @@
    ]
   },
   {
-   "id": 34,
+   "id": 27,
    "first_seen": "2026-12-13T23:00:31+00:00",
    "last_seen": "2026-12-13T23:00:31+00:00",
    "headline": "테슬라 FSD 중국 출시, 출시 나흘 만에 사고 잇따라",
@@ -435,35 +435,7 @@
    ]
   },
   {
-   "id": 29,
-   "first_seen": "2026-12-13T22:58:29+00:00",
-   "last_seen": "2026-12-13T22:58:29+00:00",
-   "headline": "경기도, 아파트 전기차 화재 막는다… 공동주택 소방 자문인력 4명→7명",
-   "headline_orig": "경기도, 아파트 전기차 화재 막는다… 공동주택 소방 자문인력 4명→7명",
-   "lang": "ko",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "",
-   "model": "",
-   "country": "South Korea",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "경기도, 아파트 전기차 화재 막는다… 공동주택 소방 자문인력 4명→7명",
-     "title_en": "경기도, 아파트 전기차 화재 막는다… 공동주택 소방 자문인력 4명→7명",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSNnA2MVFrWnNIcmN6VkkwVjhZaEVBcUZJcWdKa2RGS2VYdkZySlVFcHVTS3pMWmJVRlhfT0VPV09rMjFfVHU2MUd3ZWlPY3M1MTluN3NFZW1POXVhVWZpbVp0Rko4YlUtSzZFWA?oc=5",
-     "outlet": "경기타임스 e",
-     "lang": "ko",
-     "published": "2026-12-13T22:58:29+00:00"
-    }
-   ]
-  },
-  {
-   "id": 21,
+   "id": 18,
    "first_seen": "2026-12-13T21:58:33+00:00",
    "last_seen": "2026-12-13T21:58:33+00:00",
    "headline": "À seulement trois jours de sa première à Miami, ils entrent en collision avec un robotaxi de Tesla et la police précise qui a provoqué l'accident",
@@ -519,7 +491,7 @@
    ]
   },
   {
-   "id": 19,
+   "id": 16,
    "first_seen": "2026-12-13T20:59:30+00:00",
    "last_seen": "2026-12-13T20:59:30+00:00",
    "headline": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -547,35 +519,7 @@
    ]
   },
   {
-   "id": 2,
-   "first_seen": "2026-12-13T16:46:15+00:00",
-   "last_seen": "2026-12-13T16:46:15+00:00",
-   "headline": "SpaceX Completes Booster 23 Static Fire as First Florida Booster Arrives",
-   "headline_orig": "SpaceX Completes Booster 23 Static Fire as First Florida Booster Arrives",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "SpaceX Completes Booster 23 Static Fire as First Florida Booster Arrives",
-     "title_en": "SpaceX Completes Booster 23 Static Fire as First Florida Booster Arrives",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMWtyZDUtVng1WEFvTm1scS1vWF9FWWkwanR0Z2thTnlYS295TDB4WVBsWllLdC1lVFJJNlhLUkJRTUVuYTZCQS1sMkdacW8yNF9aWTFmc2ppcEtieDVSdTBfSmE1SVhHWnJwRlFLR2dySkNkczE0dFFpSWxFeXpBRllMMFd3aTNRS2ZWaGNYOWVFUVVS?oc=5",
-     "outlet": "Drive Tesla Canada",
-     "lang": "en",
-     "published": "2026-12-13T16:46:15+00:00"
-    }
-   ]
-  },
-  {
-   "id": 17,
+   "id": 14,
    "first_seen": "2026-12-13T12:23:52+00:00",
    "last_seen": "2026-12-13T12:23:52+00:00",
    "headline": "Drei Elektroautos des Ordnungsamtes ausgebrannt – Staatsschutz ermittelt",
@@ -603,7 +547,7 @@
    ]
   },
   {
-   "id": 23,
+   "id": 20,
    "first_seen": "2026-12-13T10:53:53+00:00",
    "last_seen": "2026-12-13T10:53:53+00:00",
    "headline": "Impactante momento en el que un motociclista choca contra un Tesla y se en prende fuego",
@@ -631,7 +575,7 @@
    ]
   },
   {
-   "id": 16,
+   "id": 13,
    "first_seen": "2026-12-13T08:00:00+00:00",
    "last_seen": "2026-12-13T08:00:00+00:00",
    "headline": "Feuerwehreinsatz in Sonneberg: E-Auto aufwendig geborgen",
@@ -659,37 +603,7 @@
    ]
   },
   {
-   "id": 32,
-   "first_seen": "2026-12-13T05:46:00+00:00",
-   "last_seen": "2026-12-13T05:46:00+00:00",
-   "headline": "화재 대응 어려운 지하주차장 전기차 충전 제한 추진",
-   "headline_orig": "화재 대응 어려운 지하주차장 전기차 충전 제한 추진",
-   "lang": "ko",
-   "category": "passenger EV",
-   "primary_type": "fire while charging",
-   "types": [
-    "fire while charging",
-    "fire in structure/garage",
-    "fire while parked"
-   ],
-   "make": "",
-   "model": "",
-   "country": "South Korea",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "화재 대응 어려운 지하주차장 전기차 충전 제한 추진",
-     "title_en": "화재 대응 어려운 지하주차장 전기차 충전 제한 추진",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOZnZFdWdwTDlmVXRENFM0eVRoYkZQRlQwVy03NzlBU2tZak5vclN3cXpxMWc0N05mVnQ2QXlHUnJWS3REMGRqLTVVZTBpQWh1V2ZKLXR3TGU2ajBhZldrcmlyelU3aFRvYmprYmIySVBxNkVYU3NjUXZjRlJKbVlSQ1U4RllZSGRqQXBncFlCeUlkMWNvOUJXZ0t5b3BtOENfSERuTWNnRkxIdmh0UWRGLUhRdmNrUWtsVHd0ZTJySmlYeHBEZi1XS3ZPc3Z5eHpZYjlEUWVCcXlVR2d2bkxhdjl3OHhHRzhwVE1MX256Tko5OEV5RHlaVGs4Q3RHejNiZGR6U2hWRkpsNTJJTl9IT0hJeHAxbkU?oc=5",
-     "outlet": "데일리안",
-     "lang": "ko",
-     "published": "2026-12-13T05:46:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 15,
+   "id": 12,
    "first_seen": "2026-12-12T23:50:35+00:00",
    "last_seen": "2026-12-12T23:50:35+00:00",
    "headline": "E-bike battery catches fire while charging inside Dunkirk home",
@@ -703,7 +617,7 @@
    ],
    "make": "",
    "model": "",
-   "country": "United States",
+   "country": "United Kingdom",
    "suppression": [],
    "n_reports": 1,
    "sources": [
@@ -718,35 +632,7 @@
    ]
   },
   {
-   "id": 5,
-   "first_seen": "2026-12-12T16:47:00+00:00",
-   "last_seen": "2026-12-12T16:47:00+00:00",
-   "headline": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
-   "headline_orig": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "Tesla",
-   "model": "Model 3",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
-     "title_en": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQmpzRjI5RVZFQl9hOFFDalA0aThnaTV1dnFOMWl4MUhoNUpSbkxIR1cwN2xyRGYxMk8wTzZSZkhOZ2gzZkpzQmZBT0MyelBfd3Rra1RYVmxQdDl5N21pdmVIeV9QVVd5ZF9ZckMxdFdLNGZwaThtQ2E0VS0xd1p0QXBmenFtNkNoQlpKWUUtUnBNUTJhekZR?oc=5",
-     "outlet": "Drive Tesla Canada",
-     "lang": "en",
-     "published": "2026-12-12T16:47:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 12,
+   "id": 8,
    "first_seen": "2026-12-12T15:21:38+00:00",
    "last_seen": "2026-12-13T14:13:47+00:00",
    "headline": "Tesla driver killed in head-on crash on Old Hickory Boulevard, Nashville police say",
@@ -790,35 +676,7 @@
    ]
   },
   {
-   "id": 7,
-   "first_seen": "2026-12-12T13:50:00+00:00",
-   "last_seen": "2026-12-12T13:50:00+00:00",
-   "headline": "Mercedes Patent Filing Fakes EV Exhaust Flames With Light and Mist",
-   "headline_orig": "Mercedes Patent Filing Fakes EV Exhaust Flames With Light and Mist",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "Mercedes-Benz",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Mercedes Patent Filing Fakes EV Exhaust Flames With Light and Mist",
-     "title_en": "Mercedes Patent Filing Fakes EV Exhaust Flames With Light and Mist",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tMThvOF9QU3l6d2FoTnh6YWlRV0hJNXhWNFJjeU5Hd21TOGl5WFJZWnFNNHZrMEtyMm1VOVB6R3JhYkk5SVo1ZFhBalZCQ3oxcjZTMFc3eHVRaVpxaWtyTUM1a2hJem5xTTVsWGlUb0NwRzZaaHc?oc=5",
-     "outlet": "EVXL.co",
-     "lang": "en",
-     "published": "2026-12-12T13:50:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 18,
+   "id": 15,
    "first_seen": "2026-12-12T10:51:02+00:00",
    "last_seen": "2026-12-12T10:51:02+00:00",
    "headline": "Polizei-News Berlin Tempelhof-Schöneberg, 12.12.2026: Drei Elektroautos abgebrannt",
@@ -846,35 +704,36 @@
    ]
   },
   {
-   "id": 10,
-   "first_seen": "2026-12-12T06:42:52+00:00",
-   "last_seen": "2026-12-12T06:42:52+00:00",
-   "headline": "Your Mercedes-Benz EV might soon shoot colorful fake flames",
-   "headline_orig": "Your Mercedes-Benz EV might soon shoot colorful fake flames",
+   "id": 9,
+   "first_seen": "2026-12-12T04:50:54+00:00",
+   "last_seen": "2026-12-12T04:50:54+00:00",
+   "headline": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
+   "headline_orig": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
    "lang": "en",
    "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
+   "primary_type": "crash (no fire reported)",
    "types": [
-    "fire (unspecified)"
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal"
    ],
-   "make": "Mercedes-Benz",
+   "make": "Tesla",
    "model": "",
    "country": "United States",
    "suppression": [],
    "n_reports": 1,
    "sources": [
     {
-     "title": "Your Mercedes-Benz EV might soon shoot colorful fake flames",
-     "title_en": "Your Mercedes-Benz EV might soon shoot colorful fake flames",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbmc2QmplMkVHRlJsOGxjcUx1T0tYdFQzSllIb0FTS25jdnNfR2xGSDBRMDdHd3dtSmNtMnpBRDg0cE1FbFRTT0ZhMUFHY0lfTVkzWEozMGdGcXgtM2VQdjRoc2ZRRWFFWFVYMGtoenQ2UGcwa19ZOVRyOXJLb2h1cGVVN1I5X2pvMkRmUWxiN0ZQU0VDSGp3ZDhBSl84NVFuWW11bEJiVGZtaUJEc1hDbVExY1gtck9yMlFvTA?oc=5",
-     "outlet": "NewsBytes",
+     "title": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
+     "title_en": "Lawsuit Filed Against Tesla in US Over Fatal Crash Allegedly Caused by Autopilot Malfunction",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEVWhCUkpWRm5jc3BWRVR5V0pCYlkwSkpzak9RWkdzNm1YblZsZ3ZOVUtNYkUwYVJDSGM2TWZMa09QYS1fMW5UWHBaSTBqVUtDeXlBNXhDbW5EQURvaEFQTlJVSnF0b1c2aTdCVVBn?oc=5",
+     "outlet": "news.sbs.co.kr",
      "lang": "en",
-     "published": "2026-12-12T06:42:52+00:00"
+     "published": "2026-12-12T04:50:54+00:00"
     }
    ]
   },
   {
-   "id": 26,
+   "id": 23,
    "first_seen": "2026-12-12T01:08:09+00:00",
    "last_seen": "2026-12-12T01:08:09+00:00",
    "headline": "炎上するテスラで14歳の息子と母親が死亡…遺族「車のドアが開かなかった」",
@@ -902,7 +761,7 @@
    ]
   },
   {
-   "id": 27,
+   "id": 24,
    "first_seen": "2026-12-12T00:51:00+00:00",
    "last_seen": "2026-12-12T00:51:00+00:00",
    "headline": "テスラ車の火災死亡事故で遺族が提訴、運転支援に欠陥主張",
@@ -911,7 +770,8 @@
    "category": "passenger EV",
    "primary_type": "post-crash fire",
    "types": [
-    "post-crash fire"
+    "post-crash fire",
+    "follow-up: lawsuit/legal"
    ],
    "make": "Tesla",
    "model": "",
@@ -930,38 +790,9 @@
    ]
   },
   {
-   "id": 6,
-   "first_seen": "2026-12-12T00:19:00+00:00",
-   "last_seen": "2026-12-12T00:19:00+00:00",
-   "headline": "Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside",
-   "headline_orig": "Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "entrapment/extrication",
-   "types": [
-    "entrapment/extrication",
-    "crash (no fire reported)"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside",
-     "title_en": "Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ1F4VkprVV9IRzdzckw0cnh5cXNBaE5FZGFJZnFvRy1DeEc1NWFVYkN6amRXUDBOWFRDM1FiTGZGZUtwZmYxbGVQSU90LTE5V0VpNmNfVmRUeU0yRHFrVTV0S1JtZFR5TkEtakdCVDUtR2NJWjlENWZkLUNIODB3dlR5d05vNXI5Yy1HVVp2UlI0aUJOUUZzYTVaN2k0LTVGTWdybjZjblRLNXp3SUg5MFo2b0hoSndiaHY1VzdIZWpjYVJFOEhxM1dydGlfalMyRDhZUEpPWFJqME53cXkxTk5HUnJKTUVraGlr0gH_AUFVX3lxTFBxSU8wdzNxMER0SnJ5UEMyaGNVdXQ0V29naHQ0b2ktdllJWTJVaHlLVnA1WllORkNIOU5IbHg5b1c3SEU0MWc0eVVQY2xmX2RKd0RVU3lSWXdtZXhrWUpIdmhtLWZLUWMwTHMwTlZUSEpjRGE1ZUhsU0JmNU94MG5TS1FlbzhEbnNNZVhMdUdJanA2cVR6NGVEU21kLW1tcVhOSTJnOUdpZ3lLejAwVkNBQnZ0ajhDbnpnRV8xRnVxU1pMTWtLbGRqVV9Wb01faFZtMmE2Z2lQLS1nMGNLNWtVbGdzb3paR0V6enNWX3N3OEx1VWlfT1d6b0NicTEtaw?oc=5",
-     "outlet": "WSB-TV",
-     "lang": "en",
-     "published": "2026-12-12T00:19:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 4,
+   "id": 5,
    "first_seen": "2026-12-12T00:18:19+00:00",
-   "last_seen": "2026-12-13T12:29:45+00:00",
+   "last_seen": "2026-12-13T13:08:10+00:00",
    "headline": "Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",
    "headline_orig": "Family sues Tesla over Georgia crash deaths, citing Autopilot failure and doors that wouldn't open",
    "lang": "en",
@@ -969,13 +800,14 @@
    "primary_type": "crash (no fire reported)",
    "types": [
     "crash (no fire reported)",
+    "follow-up: lawsuit/legal",
     "entrapment/extrication"
    ],
    "make": "Tesla",
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 5,
    "sources": [
     {
      "title": "After Trusting Autopilot... Family Sues Tesla over U.S. Crash That Killed Mother and Son",
@@ -1008,11 +840,19 @@
      "outlet": "AOL.com",
      "lang": "en",
      "published": "2026-12-13T12:29:45+00:00"
+    },
+    {
+     "title": "Georgia Family’s Lawsuits Claim Tesla’s Doors Trapped a Father and Son After a Crash",
+     "title_en": "Georgia Family’s Lawsuits Claim Tesla’s Doors Trapped a Father and Son After a Crash",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUi1HajBDNzUtX1BPbkl0QVkxY2l1X2xCTDFEMWFkQjJMT2xYdHdRYVpILUJEOURVck8tZFE4bFAxVW5LNnl4X05Lc3JpcnItWnpoeS01WnItTHhWZUFJQ1Z1SDhBRmd0V0NEUFgyaWgwZGNDWjYzb2lOeDVvYTZHd2RELXBpSXhQTjZrZkp1NGtqM1pUeEhZNVhSS0JIbE1MUDFJQU84THJSRkNhVEFqT1N2VW9Md2ZDNXRrZjZiTjQ0M2o3QkEyVlYxMExiallCOXA3N3RDc3NvbEt0MDRNVVl0YWVlR2ZPa2c?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-13T13:08:10+00:00"
     }
    ]
   },
   {
-   "id": 28,
+   "id": 25,
    "first_seen": "2026-12-12T00:18:19+00:00",
    "last_seen": "2026-12-12T00:18:19+00:00",
    "headline": "オートパイロットを信じたばかりに…アメリカで母子死亡事故、遺族がテスラを提訴",
@@ -1021,7 +861,8 @@
    "category": "passenger EV",
    "primary_type": "crash (no fire reported)",
    "types": [
-    "crash (no fire reported)"
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal"
    ],
    "make": "Tesla",
    "model": "",
@@ -1040,7 +881,7 @@
    ]
   },
   {
-   "id": 33,
+   "id": 28,
    "first_seen": "2026-12-12T00:13:02+00:00",
    "last_seen": "2026-12-12T00:13:02+00:00",
    "headline": "\"불타는 차에 갇혀 14세 아들까지 숨졌다\"…합병 무산 테슬라, 설상가상 피소",
@@ -1050,7 +891,8 @@
    "primary_type": "entrapment/extrication",
    "types": [
     "entrapment/extrication",
-    "crash (no fire reported)"
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal"
    ],
    "make": "Tesla",
    "model": "",
@@ -1069,24 +911,119 @@
    ]
   },
   {
-   "id": 30,
-   "first_seen": "2026-12-11T23:45:00+00:00",
-   "last_seen": "2026-12-12T06:55:12+00:00",
-   "headline": "테슬라 모델3 화재로 운전자·14세 아들 사망…유족, “전자식 문 안 열렸다” 소송",
-   "headline_orig": "테슬라 모델3 화재로 운전자·14세 아들 사망…유족, “전자식 문 안 열렸다” 소송",
-   "lang": "ko",
+   "id": 3,
+   "first_seen": "2026-12-11T23:01:00+00:00",
+   "last_seen": "2026-12-11T23:01:00+00:00",
+   "headline": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
+   "headline_orig": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
+   "lang": "en",
    "category": "passenger EV",
    "primary_type": "fire (unspecified)",
    "types": [
     "fire (unspecified)",
+    "follow-up: lawsuit/legal"
+   ],
+   "make": "Mercedes-Benz",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
+     "title_en": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfd0tDZmFWdFM1R3h3R1RtVEFzZzBhb0E0cjA4UHBzSTUtd0phMUpiUXA2emdKc181cmJLZk84ektudm5yMmw1M1RKUXFwYVZWbFJRNzlB0gFWQVVfeXFMUF93S0NmYVZ0UzVHeHdHVG1UQXNnMGFvQTRyMDhQcHNJNS13SmExSmJRcDZ6Z0pzXzVyYktmTzh6S252bnIybDUzVEpRcXBhVlZsUlE3OUE?oc=5",
+     "outlet": "Law360",
+     "lang": "en",
+     "published": "2026-12-11T23:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "first_seen": "2026-12-11T22:42:55+00:00",
+   "last_seen": "2026-12-12T16:47:00+00:00",
+   "headline": "Tesla Door Release Lawsuit: Model 3 Fire Kills 2",
+   "headline_orig": "Tesla Door Release Lawsuit: Model 3 Fire Kills 2",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)",
+    "follow-up: lawsuit/legal",
+    "entrapment/extrication",
+    "post-crash fire",
     "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "Model 3",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 4,
+   "sources": [
+    {
+     "title": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
+     "title_en": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTWHVvMDcxSE13UUdobzAxYTVucnpTUFRpZ2dCeHM4WTdwbV9UQkFUdEJqamxkRHVsdV8xajVDeVJQcEoxd0lFRXhoQ3htVjNScVI4TjQtMmZwNTho?oc=5",
+     "outlet": "The Korea Daily",
+     "lang": "en",
+     "published": "2026-12-11T22:42:55+00:00"
+    },
+    {
+     "title": "Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside",
+     "title_en": "Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ1F4VkprVV9IRzdzckw0cnh5cXNBaE5FZGFJZnFvRy1DeEc1NWFVYkN6amRXUDBOWFRDM1FiTGZGZUtwZmYxbGVQSU90LTE5V0VpNmNfVmRUeU0yRHFrVTV0S1JtZFR5TkEtakdCVDUtR2NJWjlENWZkLUNIODB3dlR5d05vNXI5Yy1HVVp2UlI0aUJOUUZzYTVaN2k0LTVGTWdybjZjblRLNXp3SUg5MFo2b0hoSndiaHY1VzdIZWpjYVJFOEhxM1dydGlfalMyRDhZUEpPWFJqME53cXkxTk5HUnJKTUVraGlr0gH_AUFVX3lxTFBxSU8wdzNxMER0SnJ5UEMyaGNVdXQ0V29naHQ0b2ktdllJWTJVaHlLVnA1WllORkNIOU5IbHg5b1c3SEU0MWc0eVVQY2xmX2RKd0RVU3lSWXdtZXhrWUpIdmhtLWZLUWMwTHMwTlZUSEpjRGE1ZUhsU0JmNU94MG5TS1FlbzhEbnNNZVhMdUdJanA2cVR6NGVEU21kLW1tcVhOSTJnOUdpZ3lLejAwVkNBQnZ0ajhDbnpnRV8xRnVxU1pMTWtLbGRqVV9Wb01faFZtMmE2Z2lQLS1nMGNLNWtVbGdzb3paR0V6enNWX3N3OEx1VWlfT1d6b0NicTEtaw?oc=5",
+     "outlet": "WSB-TV",
+     "lang": "en",
+     "published": "2026-12-12T00:19:00+00:00"
+    },
+    {
+     "title": "Tesla Door Release Lawsuit: Model 3 Fire Kills 2",
+     "title_en": "Tesla Door Release Lawsuit: Model 3 Fire Kills 2",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeEhBbVVkd1FHRWM3THNkZjcwQ09PSXdiOFA2cEtwR2ZEZWNUNDA1aFNwTWRueFlvaklHWTU3eEw2aEtvMmpVZFhWMjBWZjVJSVlET1BpeDZvdU5iQUN2TGRZNURXZmxJQTB3YU9pWWVGazBCX2k2dGRpVVNkWWNXT1h3UGVvdGpHNk9ZaDVYR29IdDQ?oc=5",
+     "outlet": "shattered.io",
+     "lang": "en",
+     "published": "2026-12-12T00:50:47+00:00"
+    },
+    {
+     "title": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
+     "title_en": "Second wrongful-death suit blames Tesla's Autopilot and door releases for fatal Georgia Model 3 fire",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQmpzRjI5RVZFQl9hOFFDalA0aThnaTV1dnFOMWl4MUhoNUpSbkxIR1cwN2xyRGYxMk8wTzZSZkhOZ2gzZkpzQmZBT0MyelBfd3Rra1RYVmxQdDl5N21pdmVIeV9QVVd5ZF9ZckMxdFdLNGZwaThtQ2E0VS0xd1p0QXBmenFtNkNoQlpKWUUtUnBNUTJhekZR?oc=5",
+     "outlet": "Drive Tesla Canada",
+     "lang": "en",
+     "published": "2026-12-12T16:47:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "first_seen": "2026-12-11T22:25:00+00:00",
+   "last_seen": "2026-12-12T11:39:26+00:00",
+   "headline": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
+   "headline_orig": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal",
+    "fire (unspecified)",
+    "post-crash fire"
    ],
    "make": "Tesla",
    "model": "",
    "country": "South Korea",
    "suppression": [],
-   "n_reports": 6,
+   "n_reports": 8,
    "sources": [
+    {
+     "title": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
+     "title_en": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LXzk4eHNESF9MNHk2MXFCTXp3dEdJSkpuVVJRQnhncE8xUlVNSmg4cUlFa28zNVEtQlViSVQ5bWF6TjJSTDFBd1JkUVRTeHdnNEVaMmNWcHdFSGljSXhZb0FB?oc=5",
+     "outlet": "미주중앙일보",
+     "lang": "ko",
+     "published": "2026-12-11T22:25:00+00:00"
+    },
     {
      "title": "테슬라 모델3 화재로 2명 사망…유족, 오토파일럿 소송",
      "title_en": "테슬라 모델3 화재로 2명 사망…유족, 오토파일럿 소송",
@@ -1114,7 +1051,7 @@
     {
      "title": "테슬라 오토파일럿 사고로 모자 사망…유족, 2년 만에 소송",
      "title_en": "테슬라 오토파일럿 사고로 모자 사망…유족, 2년 만에 소송",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQX0VIb0RhalpzMXJrSXAtTTdZRlRGN2dnZ01FbkdUZkx1eEg3MmZmSEc4cXl5RzhZTGwyTG9OaTBCUEprRmY5S1hkSkg0Q2s5RkNxVXVnOEQ4VmJDYW1GdkktZnZlYWlYRUJqV3pGRkMxM2FtNGZLWFU0MjJ1RzZKRVFvMlAyQ1M0c0RaZEI3UmZKZDR4RnhwZ3h1Z3pNSXZDdEVKNHI4bWxSRDZVSVBSVmx6RjlIM3RCX0V3NHNENVVjSjVPMUc2cEVWSmJ2enlKSE9tSlBVQnZvV3ljVVdLREtTSTlzR0JQcjA5ZGlYM0VPRXNUMVNRVkE1NDhBZ0U0LVJVNlp5ekNNSERRT05iY1p4S0pGR1lFb0tDLWpCeVRsdHM?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53SW1XQjZqbWlQOHY2VFZVa0xfd0JQdEQzYm1hcWU5Z3ZSaGlQVGQ4RGdHY0xCT3R1emFoUThyRlQ0VFZ2TGNrR3BMQ0dhM0ZrX1NhUQ?oc=5",
      "outlet": "데일리안",
      "lang": "ko",
      "published": "2026-12-12T03:41:00+00:00"
@@ -1134,35 +1071,6 @@
      "outlet": "톱스타뉴스",
      "lang": "ko",
      "published": "2026-12-12T06:55:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": 31,
-   "first_seen": "2026-12-11T22:25:00+00:00",
-   "last_seen": "2026-12-12T11:39:26+00:00",
-   "headline": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
-   "headline_orig": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
-   "lang": "ko",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)",
-    "post-crash fire"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "South Korea",
-   "suppression": [],
-   "n_reports": 2,
-   "sources": [
-    {
-     "title": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
-     "title_en": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LXzk4eHNESF9MNHk2MXFCTXp3dEdJSkpuVVJRQnhncE8xUlVNSmg4cUlFa28zNVEtQlViSVQ5bWF6TjJSTDFBd1JkUVRTeHdnNEVaMmNWcHdFSGljSXhZb0FB?oc=5",
-     "outlet": "미주중앙일보",
-     "lang": "ko",
-     "published": "2026-12-11T22:25:00+00:00"
     },
     {
      "title": "“차량 돌연 가속 나무 충돌”… 테슬라 화재로 2명 사망",
@@ -1175,35 +1083,7 @@
    ]
   },
   {
-   "id": 22,
-   "first_seen": "2026-12-11T20:14:00+00:00",
-   "last_seen": "2026-12-11T20:14:00+00:00",
-   "headline": "Una patente de Mercedes lleva el aspecto de las llamas al coche eléctrico",
-   "headline_orig": "Una patente de Mercedes lleva el aspecto de las llamas al coche eléctrico",
-   "lang": "es",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "Mercedes-Benz",
-   "model": "",
-   "country": "Spain",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Una patente de Mercedes lleva el aspecto de las llamas al coche eléctrico",
-     "title_en": "Una patente de Mercedes lleva el aspecto de las llamas al coche eléctrico",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0pZNHZLUS1LbldoUHk0U00tckJMTDlWRDdPQUpzRVVyTzFJMXZpYVdzYnktZUh6MlBWSnJzejBHaWMwemZFekE0c2MxekVxLVhvdU9rdHJkeDUzVThWa2UzOUR3TGM0NTF1eVhXNmx5ZFpuU2RRRGt5ZXpoaWZoeFN0aWQ5QkhPdGd1Q1A2ZnpSajhZWEs2QU5zNDZ0eklDbHp5RmhUY3JSRTNscUt3bFkwMnR6aTg?oc=5",
-     "outlet": "www.movilidadelectrica.es",
-     "lang": "es",
-     "published": "2026-12-11T20:14:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 20,
+   "id": 17,
    "first_seen": "2026-12-11T14:42:41+00:00",
    "last_seen": "2026-12-11T14:42:41+00:00",
    "headline": "News, Regional, Thüringen: E-Bike-Fahrer bei Unfall in Caaschwitz schwer verletzt",
@@ -1227,34 +1107,6 @@
      "outlet": "tixio - Nachrichten",
      "lang": "de",
      "published": "2026-12-11T14:42:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": 37,
-   "first_seen": "2026-12-11T13:25:50+00:00",
-   "last_seen": "2026-12-11T13:25:50+00:00",
-   "headline": "China Rancang Standar Baterai Mobil Listrik, Pantau Kebakaran 60 Menit",
-   "headline_orig": "China Rancang Standar Baterai Mobil Listrik, Pantau Kebakaran 60 Menit",
-   "lang": "id",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "",
-   "model": "",
-   "country": "China",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "China Rancang Standar Baterai Mobil Listrik, Pantau Kebakaran 60 Menit",
-     "title_en": "China Rancang Standar Baterai Mobil Listrik, Pantau Kebakaran 60 Menit",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWhpWUlsLXp3U3c0VFNzYjdjZW5abXNPVlFXbmQyMWFQcHRXU2RnNEtVc21UcmNnWXU1by1fajI2cjVVMk9yRC1JNG1lQ3hmeHBwR1I5Q09tZ3ZrcHNvUjRmamhRYzd2M2JEZVVRQlZDQWszSGxZcUc1NTA1cC1kbTY3QnN3ejgtWDdTRDI0SlJGRVk?oc=5",
-     "outlet": "gadget.qoo10.co.id",
-     "lang": "id",
-     "published": "2026-12-11T13:25:50+00:00"
     }
    ]
   }
