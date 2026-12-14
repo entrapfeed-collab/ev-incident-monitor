@@ -1,0 +1,94 @@
+"""Command line entry point.
+
+    python -m evmon run                 # collect from all sources, update DB, rebuild outputs
+    python -m evmon run --fixture f.json  # offline run from a saved list of headlines
+    python -m evmon render              # rebuild outputs from the DB only
+    python -m evmon run --lang en,de    # limit Google News to some languages
+"""
+from __future__ import annotations
+
+import argparse
+import logging
+import os
+import sys
+from datetime import datetime, timezone
+
+from . import classify, config, render, sources, translate
+from .store import Store, article_id
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def process(items, store: Store, verbose=False):
+    new_articles = new_incidents_before = 0
+    before = store.db.execute("SELECT count(*) FROM incidents").fetchone()[0]
+    kept = rejected = dup = 0
+    for it in items:
+        if not it["title"]:
+            continue
+        aid = article_id(it)
+        if store.has_article(aid) or store.has_title(it["title"]):
+            dup += 1
+            continue
+        title_en, translated = translate.to_english(it["title"], it["lang"], store)
+        a = classify.assess(f'{it["title"]} {it["summary"]}', title_en if translated else "",
+                            it["edition"], it["source_country"], it["lang"])
+        store.add_article(it, a, title_en, translated)
+        new_articles += 1
+        if a.is_incident:
+            kept += 1
+        else:
+            rejected += 1
+        if verbose:
+            print(f"{'KEEP' if a.is_incident else 'drop'} {a.score:>2} {a.category[:12]:12} "
+                  f"{a.primary_type[:24]:24} {it['title'][:90]}")
+    after = store.db.execute("SELECT count(*) FROM incidents").fetchone()[0]
+    store.commit()
+    return {"new_articles": new_articles, "kept": kept, "rejected": rejected,
+            "already_seen": dup, "new_incidents": after - before}
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="evmon")
+    ap.add_argument("cmd", choices=["run", "render"])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "ev_incidents.sqlite"))
+    ap.add_argument("--out", default=os.path.join(ROOT, "docs"))
+    ap.add_argument("--fixture", help="offline JSON list of headlines instead of live sources")
+    ap.add_argument("--lang", help="comma list of languages for Google News (default all)")
+    ap.add_argument("--no-gdelt", action="store_true")
+    ap.add_argument("--no-google", action="store_true")
+    ap.add_argument("--no-translate", action="store_true")
+    ap.add_argument("-v", "--verbose", action="store_true")
+    args = ap.parse_args(argv)
+    logging.basicConfig(level=logging.INFO if args.verbose else logging.WARNING,
+                        format="%(levelname)s %(name)s: %(message)s")
+    if args.no_translate:
+        translate._disabled = True
+    os.makedirs(os.path.dirname(args.db), exist_ok=True)
+    store = Store(args.db)
+    started = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    stats = {}
+    if args.cmd == "run":
+        if args.fixture:
+            items, stats = sources.load_fixture(args.fixture), {"requests": 0, "errors": 0}
+            stats["items"] = len(items)
+        else:
+            langs = set(args.lang.split(",")) if args.lang else None
+            items, stats = sources.collect(not args.no_google, not args.no_gdelt, True, langs)
+        res = process(items, store, args.verbose)
+        store.log_run(started, stats, res["new_articles"], res["new_incidents"])
+        store.commit()
+        print(f"fetched {stats.get('items', 0)} items from {stats.get('requests', 0)} requests "
+              f"({stats.get('errors', 0)} errors); new articles {res['new_articles']}: "
+              f"{res['kept']} incident reports, {res['rejected']} filtered out, "
+              f"{res['already_seen']} already seen; {res['new_incidents']} new incidents after de-dup")
+        if stats.get("requests") and stats.get("errors") == stats.get("requests"):
+            print("WARNING: every source request failed (network blocked?)", file=sys.stderr)
+    incidents = store.incidents(days=config.FEED_DAYS)
+    render.write_all(incidents, args.out, stats)
+    print(f"wrote {len(incidents)} incidents to {args.out}/index.html, incidents.json, "
+          f"incidents.csv, feed.xml")
+
+
+if __name__ == "__main__":
+    main()

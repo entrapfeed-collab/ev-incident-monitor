@@ -1,0 +1,560 @@
+[
+ {
+  "title": "Electric Jeep bursts into flames at Google campus charging station",
+  "url": "https://www.yahoo.com/news/electric-jeep-bursts-flames-google-161620707.html",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.yahoo.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Florida Man Claims Tesla Sparked Fire That Completely Destroyed Home",
+  "url": "https://www.slashgear.com/2045672/sanford-florida-tesla-house-fire/",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.slashgear.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Fort Worth EV fire: 8 cars burn, smoke fears",
+  "url": "https://tech-insider.org/fort-worth-ev-fire-8-cars-smoke-fears-2026/",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "tech-insider.org",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Bomba investigate EV fire at Damansara home car porch",
+  "url": "https://soyacincau.com/2025/12/19/bomba-investigate-ev-fire-damansara-home-car-porch/",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2025-12-19T08:00:00+00:00",
+  "outlet": "soyacincau.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Plug-in electric vehicle fire incidents",
+  "url": "https://wikipedia.com/wiki/Plug-in_electric_vehicle_fire_incidents",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "wikipedia.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "The facts about EV fire safety",
+  "url": "https://pluginamerica.org/the-facts-about-ev-fire-safety/",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "pluginamerica.org",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Are electric vehicles a fire risk?",
+  "url": "https://energysavingtrust.org.uk/report/are-electric-vehicles-a-fire-risk?loc=wales",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "energysavingtrust.org.uk",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "UL Study Reveals EV Fires Burn Similarly to Gas-Powered Vehicles, Challenging Common Beliefs",
+  "url": "https://www.designnews.com/automotive-engineering/ul-study-reveals-ev-fires-burn-similarly-to-gas-powered-vehicles-challenging-common-beliefs",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.designnews.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Understanding electric vehicle fires",
+  "url": "https://www.mynrma.com.au/electric-vehicles/basics/understanding-electric-vehicle-fires",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.mynrma.com.au",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "How Much Of A Fire Risk Are Electric Cars?",
+  "url": "https://insideevs.com/features/720764/ev-electric-car-fire-risk-safety-burn/",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "insideevs.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "EV Era: Experts Urge Education on Electric Vehicle Fire Mitigation",
+  "url": "https://auto.katadata.co.id/car/ev-era-experts-urge-education-on-electric-vehicle-fire-mitigation-23056",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "auto.katadata.co.id",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "EV fires are hard to fight and pose new hazards. Inside the race to get responders ready",
+  "url": "https://news3lv.com/news/nation-world/ev-fires-are-hard-to-fight-and-pose-new-hazards-inside-the-race-to-get-responders-ready",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "news3lv.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Lithium-ion battery fires from electric cars, bikes and scooters are on the rise. Are firefighters ready?",
+  "url": "https://www.cbsnews.com/newyork/news/firefighters-lithium-ion-battery-fires-electric-cars-bikes-scooters/",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.cbsnews.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Cities aren't ready to handle EV fires, experts say",
+  "url": "https://www.axios.com/2024/08/08/ev-fires",
+  "lang": "en",
+  "expected": "no",
+  "published": "2024-08-08T12:00:00+00:00",
+  "outlet": "www.axios.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "EVs aren't more likely to ignite, but Colorado firefighters are adapting to the challenge of burning batteries",
+  "url": "https://www.cpr.org/2024/08/29/colorado-firefighters-ev-fires",
+  "lang": "en",
+  "expected": "no",
+  "published": "2024-08-29T12:00:00+00:00",
+  "outlet": "www.cpr.org",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Firefighters Still Aren't Sure How to Quickly Defeat EV Fires",
+  "url": "https://autos.yahoo.com/firefighters-still-arent-sure-quickly-230000356.html",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "autos.yahoo.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Lucid Gravity Fire Required 6,000 Gallons to Extinguish - Why EV Blazes Challenge First Responders",
+  "url": "https://www.gadgetreview.com/lucid-gravity-fire-required-6000-gallons-to-extinguish-why-ev-blazes-challenge-first-responders",
+  "lang": "en",
+  "expected": "either",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.gadgetreview.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "NTSB says vehicle battery fires pose risks to 1st responders",
+  "url": "https://katu.com/news/nation-world/ntsb-says-vehicle-battery-fires-pose-risks-to-1st-responders",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "katu.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Electric car batteries can catch fire days after an accident",
+  "url": "https://www.heraldnet.com/business/electric-car-batteries-can-catch-fire-days-after-an-accident",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.heraldnet.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "E-Auto brennt: So löscht die Feuerwehr",
+  "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/info/e-auto-loeschen/",
+  "lang": "de",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.adac.de",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Faktencheck: Brennen E-Autos häufiger als Verbrenner?",
+  "url": "https://www.autobild.de/artikel/brennen-e-autos-haeufiger-als-verbrenner--18793633.html",
+  "lang": "de",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.autobild.de",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Brennendes E-Auto zerstört Haus",
+  "url": "https://t3n.de/news/brennendes-e-auto-zerstoert-haus-1482215/",
+  "lang": "de",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "t3n.de",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Trapped Tesla Driver's 911 Call: 'It's On Fire. Help Please'",
+  "url": "https://amp.insurancejournal.com/news/east/2026/02/05/856938.htm",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-02-05T12:00:00+00:00",
+  "outlet": "amp.insurancejournal.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Trapped Tesla driver pleads for help in 911 call as vehicle burns",
+  "url": "https://www.business-standard.com/world-news/trapped-tesla-driver-pleads-for-help-in-911-call-as-vehicle-burns-126020500141_1.html",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-02-05T15:00:00+00:00",
+  "outlet": "www.business-standard.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Tesla on Autopilot/FSD in fiery crash in El Dorado Hills",
+  "url": "https://electrek.co/2026/11/16/tesla-autopilot-fsd-fiery-crash-el-dorado-hills/",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-11-16T12:00:00+00:00",
+  "outlet": "electrek.co",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Police say burning Tesla battery prevented them from saving driver in fatal crash",
+  "url": "https://www.yahoo.com/news/police-burning-tesla-battery-prevented-002639493.html",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-10-01T12:00:00+00:00",
+  "outlet": "www.yahoo.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Lithium-ion battery fire prevents police from saving driver stuck in burning Tesla",
+  "url": "https://san.com/cc/lithium-ion-battery-fire-prevents-police-from-saving-driver-stuck-in-burning-tesla",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-10-01T18:00:00+00:00",
+  "outlet": "san.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Fiery Crash Kills Driver Trapped Inside Tesla Model 3",
+  "url": "https://www.carscoops.com/2025/10/tesla-driver-killed-after-being-trapped-in-miami-fire/",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2025-10-15T12:00:00+00:00",
+  "outlet": "www.carscoops.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Battery fire engulfs Tesla on I-280 in Daly City after crash, shutting down lanes for hours",
+  "url": "https://abc7news.com/amp/post/car-fire-shuts-down-northbound-280-daly-city/18933554/",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "abc7news.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Tesla ignites after highway crash, Li Auto driver helps rescue occupants",
+  "url": "https://carnewschina.com/2026/07/02/tesla-ignites-highway-crash-li-auto-rescue/",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-07-02T12:00:00+00:00",
+  "outlet": "carnewschina.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Four dead after being trapped inside burning Tesla",
+  "url": "https://www.carexpert.com.au/car-news/four-dead-after-being-trapped-inside-burning-tesla",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.carexpert.com.au",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Inside the fiery, deadly crashes involving the Tesla Cybertruck",
+  "url": "https://peopledaily.digital/news/inside-the-fiery-deadly-crashes-involving-the-tesla-cybertruck/amp",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "peopledaily.digital",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Cette Tesla prend feu à une station Superchargeur, voici ce qu'il en reste après l'incendie",
+  "url": "https://www.phonandroid.com/?p=2601274",
+  "lang": "fr",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.phonandroid.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Lutte contre les feux de voitures électriques : notre enquête auprès des sapeurs-pompiers",
+  "url": "https://www.mac4ever.com/mobilite/198823-lutte-contre-les-feux-de-voitures-electriques-notre-enquete-aupres-des-sapeurs-pompiers",
+  "lang": "fr",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.mac4ever.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Voiture électrique : les risques d'incendies",
+  "url": "https://www.automobile-propre.com/dossiers/voiture-electrique-risques-incendies/",
+  "lang": "fr",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.automobile-propre.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "新能源汽车起火事故:是发展阵痛还是安全警钟长鸣?",
+  "url": "https://www.zhihu.com/tardis/jm/ans/2050885767111632812",
+  "lang": "zh",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.zhihu.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "电池热失控引发火情!电动车安全隐患切勿大意",
+  "url": "https://m.gmw.cn/2026-07/27/content_1304538836.htm",
+  "lang": "zh",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "m.gmw.cn",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Half of 2025 EV fires in Singapore linked to high-voltage batteries",
+  "url": "https://e.vnexpress.net/news/tech/tech-news/half-of-2025-ev-fires-in-singapore-linked-to-high-voltage-batteries-5047463.html",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "e.vnexpress.net",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "'아파트 쑥대밭' 전기차 화재, 앞으론 100억원 보상…공포증도 사라질까",
+  "url": "https://v.daum.net/v/20260101140900165",
+  "lang": "ko",
+  "expected": "no",
+  "published": "2026-01-01T12:00:00+00:00",
+  "outlet": "v.daum.net",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "집중기획 [전기차 보급의 역설 ③] 충전기 탓 그만… 전기차 포비아 속 전문가들이 밝힌 진실 “화재 주범은 배터리”",
+  "url": "https://kgnews.co.kr/mobile/article.html?no=896108",
+  "lang": "ko",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "kgnews.co.kr",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "커지는 전기차 포비아…비전기차보다 화재·폭발 사고 얼마나 많나?",
+  "url": "https://www.ddaily.co.kr/page/view/2024081810322429015",
+  "lang": "ko",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.ddaily.co.kr",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "UPDATE: Hyundai Kona Electric Catches Fire While Charging In South Korea",
+  "url": "https://insideevs.com/news/427981/hyundai-kona-electric-fire-south-korea/",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2020-07-01T12:00:00+00:00",
+  "outlet": "insideevs.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Korea to reinforce EV safety coverage in 2026 amid rising fire risks",
+  "url": "https://www.koreatimes.co.kr/amp/business/banking-finance/20251231/korea-to-reinforce-ev-safety-coverage-in-2026-amid-rising-fire-risks",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.koreatimes.co.kr",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Analysis of 8 Electric Vehicle Fires in Seoul",
+  "url": "https://www.asiae.co.kr/en/article/2023111516243698055",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.asiae.co.kr",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "2 Tesla Cybertrucks destroyed in fire at Santa Monica parking garage",
+  "url": "https://electrek.co/2026/03/06/2-tesla-cybertrucks-destroyed-fire-santa-monica-parking-garage/",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-03-06T12:00:00+00:00",
+  "outlet": "electrek.co",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Lithium-ion battery fire prompts street closure in Woodland",
+  "url": "https://www.aol.com/articles/lithium-ion-battery-fire-prompts-044929395.html",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.aol.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Electrical Vehicle Charging Fire in the 1300 Block of Shorebird Way",
+  "url": "https://content.govdelivery.com/accounts/CAMOUNTAINVIEW/bulletins/3dead9c",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "content.govdelivery.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Fire in charging EV spread into a multiple car fire",
+  "url": "https://ctif.org/news/fire-charging-ev-spread-multiple-car-fire",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "ctif.org",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "EV catches fire while charging in Walnut Creek: CCFD",
+  "url": "https://www.aol.com/articles/ev-catches-fire-while-charging-041251570.html",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.aol.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Tesla catches fire in Rockville parking garage",
+  "url": "https://www.yahoo.com/news/tesla-catches-fire-rockville-parking-172351606.html",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.yahoo.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Adams County electric vehicle fire prompts warnings from crews about lithium-ion batteries",
+  "url": "https://www.denver7.com/news/local-news/in-your-community/north-metro/adams-county-electric-vehicle-fire-prompts-warnings-from-crews-about-lithium-ion-batteries",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.denver7.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Brooklyn Center gas station staff, cop act quickly after EV's battery catches fire next to pumps",
+  "url": "https://www.startribune.com/brooklyn-center-cops-swift-action-averts-larger-electric-vehicle-blaze-at-gas-station/601555918",
+  "lang": "en",
+  "expected": "incident",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.startribune.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Three recent EV fires receive wide media coverage",
+  "url": "https://apa.ca/en/?p=28384",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "apa.ca",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "How to prevent e-bike fires after exploded battery displaces East Las Vegas residents",
+  "url": "https://fox5vegas.com/2026/11/28/how-prevent-e-bike-fires-after-exploded-battery-displaces-east-las-vegas-residents",
+  "lang": "en",
+  "expected": "micro-either",
+  "published": "2026-11-28T12:00:00+00:00",
+  "outlet": "fox5vegas.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Sunset Park blaze kills 6 as lithium-ion battery fire crisis rages on",
+  "url": "https://nyc.streetsblog.org/2026/11/05/sunset-park-blaze-kills-6-as-lithium-ion-battery-fire-crisis-rages-on",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-11-05T12:00:00+00:00",
+  "outlet": "nyc.streetsblog.org",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "E-bike lithium-ion battery suspected of sparking Bronx fire",
+  "url": "https://www.yahoo.com/news/e-bike-lithium-ion-battery-230500750.html",
+  "lang": "en",
+  "expected": "micro",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.yahoo.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Fire sparked by exploding e-bike battery traps, kills Brooklyn grandfather",
+  "url": "https://uk.news.yahoo.com/fire-sparked-exploding-e-bike-214800558.html",
+  "lang": "en",
+  "expected": "micro",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "uk.news.yahoo.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "E-bike battery exploded inside apartment building in Ithaca",
+  "url": "https://www.yahoo.com/news/e-bike-battery-exploded-inside-194200381.html",
+  "lang": "en",
+  "expected": "micro",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.yahoo.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "100th e-bike battery fire sparks terrace blaze",
+  "url": "https://www.fire.nsw.gov.au/media/news/100th-e-bike-battery-fire-sparks-terrace-blaze",
+  "lang": "en",
+  "expected": "micro",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.fire.nsw.gov.au",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "E-bike Battery Fire in the Bronx Kills One, Injures Four Others",
+  "url": "https://www.fireengineering.com/?p=731891",
+  "lang": "en",
+  "expected": "micro",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.fireengineering.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "E-bike battery fire in Winooski injures 2, displaces 12",
+  "url": "https://www.wcax.com/2026/08/03/e-bike-battery-fire-winooski-injures-2-displaces-12/",
+  "lang": "en",
+  "expected": "micro",
+  "published": "2026-08-03T12:00:00+00:00",
+  "outlet": "www.wcax.com",
+  "source": "websearch-2026-12-14"
+ },
+ {
+  "title": "Fire officials offer reminder after e-bike fires",
+  "url": "https://www.mass.gov/news/fire-officials-offer-reminder-after-e-bike-fires",
+  "lang": "en",
+  "expected": "no",
+  "published": "2026-12-10T12:00:00+00:00",
+  "outlet": "www.mass.gov",
+  "source": "websearch-2026-12-14"
+ }
+]

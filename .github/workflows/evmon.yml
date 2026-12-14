@@ -1,0 +1,25 @@
+name: EV incident monitor
+on:
+  schedule:
+    - cron: "17 */6 * * *"    # every 6 hours
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: { group: evmon, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m evmon run
+      - name: Commit updated feed and database
+        run: |
+          git config user.name "evmon-bot"
+          git config user.email "evmon-bot@users.noreply.github.com"
+          git add docs data
+          git diff --cached --quiet || git commit -m "Update EV incident feed $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

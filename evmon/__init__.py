@@ -1,0 +1,1 @@
+"""Global EV incident monitor."""
