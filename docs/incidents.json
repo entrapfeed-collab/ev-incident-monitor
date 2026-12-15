@@ -1,7 +1,267 @@
 {
- "generated": "2026-12-15T14:05:18+00:00",
- "count": 32,
+ "generated": "2026-12-15T19:44:58+00:00",
+ "count": 42,
  "incidents": [
+  {
+   "id": 53,
+   "first_seen": "2026-12-15T16:39:05+00:00",
+   "last_seen": "2026-12-15T16:39:05+00:00",
+   "headline": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
+   "headline_orig": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
+     "title_en": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzNJTklKanNHNjJLOXNLVW9TenpSWThvRVFWbEk1blh5ckctVVJ3aEJycGd3Y0NiM0tWQThHUl94dk5qRThDelljZGdVZHBFVmx2Y3NSUmtUZ2Vic2pvWUJOWkhfejlhWmJiNWlhc1RHTHo0S0tIbFg4MkNfWlc3UDhjWTJWdnRVUUVlWjE0c3J6alNCR3hKai13?oc=5",
+     "outlet": "MLQ.ai",
+     "lang": "en",
+     "published": "2026-12-15T16:39:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "first_seen": "2026-12-15T15:58:03+00:00",
+   "last_seen": "2026-12-15T15:58:03+00:00",
+   "headline": "전남광주소방본부, 결빙 연쇄추돌부터 전기차 화재까지…백운광장 지하차도 실전 대응훈련",
+   "headline_orig": "전남광주소방본부, 결빙 연쇄추돌부터 전기차 화재까지…백운광장 지하차도 실전 대응훈련",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "전남광주소방본부, 결빙 연쇄추돌부터 전기차 화재까지…백운광장 지하차도 실전 대응훈련",
+     "title_en": "전남광주소방본부, 결빙 연쇄추돌부터 전기차 화재까지…백운광장 지하차도 실전 대응훈련",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvZUdWcENSMkNUR1NLcE9JTlppUGhnMmREWVVWVXREX016NVJEeUc4VnlBX08xTjVfenhnNmI4Vmo3dWxfd3U3dlhLSlZwaFJaWFNmWg?oc=5",
+     "outlet": "시사의창",
+     "lang": "ko",
+     "published": "2026-12-15T15:58:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "first_seen": "2026-12-15T15:56:53+00:00",
+   "last_seen": "2026-12-15T15:56:53+00:00",
+   "headline": "TramBus T1: Elektrobus brennt am ersten Betriebstag in Buenos Aires",
+   "headline_orig": "TramBus T1: Elektrobus brennt am ersten Betriebstag in Buenos Aires",
+   "lang": "de",
+   "category": "bus",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "TramBus T1: Elektrobus brennt am ersten Betriebstag in Buenos Aires",
+     "title_en": "TramBus T1: Elektrobus brennt am ersten Betriebstag in Buenos Aires",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ1ZmR0tjX3piUUN6MW1iWWZZd1JrX1B1UkRUQkxsMFJjTmFpRnBQWnR4Z01zTTY1YW1Gc3AxbHFXeXFFRC1Jdzk5VWtBQUR3VWpBekU3TXFDYlJ2UGR2SFRPM0pfajJ0Vy1lUEt1em1yM3JweWhxX2tEWVRNSDFNT1cwZGpOTXU3M2FWeXBDOG16ZTZFWnFMSnhLVjYzTWZfd0xrMG1USDltd3NxUXltNllzVk1CMzg?oc=5",
+     "outlet": "BILD",
+     "lang": "de",
+     "published": "2026-12-15T15:56:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "first_seen": "2026-12-15T15:30:07+00:00",
+   "last_seen": "2026-12-15T15:30:07+00:00",
+   "headline": "Feuerwehr und Elektroautos: Von Panik keine Spur",
+   "headline_orig": "Feuerwehr und Elektroautos: Von Panik keine Spur",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Feuerwehr und Elektroautos: Von Panik keine Spur",
+     "title_en": "Feuerwehr und Elektroautos: Von Panik keine Spur",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUwza2l5dzVUcERSVWF3VUIxX0hCWUlmTmNMMkNfYTk0Rkh4M0hzM0k0Qmo3aGdDUDZUNFFwaDhHNGJucGU5cTYzMFVwTlpkakxTRl9PdkRGR24tYVg4Ujd5c2hjbEluUS1zR1BhMEtocHZrMVhrYmJtQ2dhUkR1N1Z3Zmw3Y1pJMHBnbm9ibWsydkoxSWJXNlhzbGZjdVE4X2pVUjBpOGdQQQ?oc=5",
+     "outlet": "autohaus.de",
+     "lang": "de",
+     "published": "2026-12-15T15:30:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "first_seen": "2026-12-15T15:16:00+00:00",
+   "last_seen": "2026-12-15T15:16:00+00:00",
+   "headline": "27 ülkeyi ilgilendiren Tesla kararı! Tartışmalı teknolojiye yeşil ışık yandı",
+   "headline_orig": "27 ülkeyi ilgilendiren Tesla kararı! Tartışmalı teknolojiye yeşil ışık yandı",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "27 ülkeyi ilgilendiren Tesla kararı! Tartışmalı teknolojiye yeşil ışık yandı",
+     "title_en": "27 ülkeyi ilgilendiren Tesla kararı! Tartışmalı teknolojiye yeşil ışık yandı",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT1UteGZfUzJKWHpKYnlieFlPaHFsSGhvMlRvcnNEQmhHbWRUbno2RWZzM0I0Z2pIOHBoeTlUWDhXWlp3NEwwUUx4dFdrRy1mOEZ5dnBrLU1wNmhBU2pDV2lsWUFrNkszS3A3a05nWkFHX0lQZkVQemUzWW5aZ3o4Mk1ESnZCazRpc1NqcDYwdTY5YmhSQTVfVmxGNDE4T1ptd1VNVDFvbXVzY252eUdrczJMNk55ekp1R3VxM1RGN1DSAcMBQVVfeXFMTjRIeUEwZmw2Y0R5X09ualJ2M3dJMXpFSFAwMEZRT0xCaUVRVEZabjlUbWtISkZrYWlreFFOV3VNYU9QdW5HeVlPT3pwRm9EbWUzUmF1WXRMQWVDR0ViZnd4Q3cxS0JncTcza0xBMU9IN1BKSEZ4WnIxazg0cmxJdU9ScDNMU0w2TUtYYlJfVGdzbEZyQjFEeHZLWFRsREFGTVdILXBXUUVWRWZoVzVabXB4OXh1SExfVmRPT2NvTGtYU1Zv?oc=5",
+     "outlet": "Bursada Bugün",
+     "lang": "tr",
+     "published": "2026-12-15T15:16:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "first_seen": "2026-12-15T15:10:00+00:00",
+   "last_seen": "2026-12-15T18:51:24+00:00",
+   "headline": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+   "headline_orig": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+     "title_en": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5",
+     "outlet": "Electrek",
+     "lang": "en",
+     "published": "2026-12-15T15:10:00+00:00"
+    },
+    {
+     "title": "Tesla's Own Report Says Autopilot Or FSD Was Engaged In Crash That Killed A 12-Year-Old - And Not One Local Story Mentioned It - AutoSpies Auto News",
+     "title_en": "Tesla's Own Report Says Autopilot Or FSD Was Engaged In Crash That Killed A 12-Year-Old - And Not One Local Story Mentioned It - AutoSpies Auto News",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xNGhtZVR4UVF3dGdPbzQ0QmE5eEU3SzJrSnNiTS1QMkhnMHBMUkJqVk92SWtmVU42Q1A2N2QxNFpaNmNkRjZMVmZLMzJZMHJWSV9DUGd5RUJLd2ZNZElJU0lDX0ZuNkRaWjdOMU9B?oc=5",
+     "outlet": "AutoSpies",
+     "lang": "en",
+     "published": "2026-12-15T18:51:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "first_seen": "2026-12-15T15:00:00+00:00",
+   "last_seen": "2026-12-15T15:00:00+00:00",
+   "headline": "Princípio de incêndio em carro elétrico mobiliza bombeiros na Dutra",
+   "headline_orig": "Princípio de incêndio em carro elétrico mobiliza bombeiros na Dutra",
+   "lang": "pt",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Brazil",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Princípio de incêndio em carro elétrico mobiliza bombeiros na Dutra",
+     "title_en": "Princípio de incêndio em carro elétrico mobiliza bombeiros na Dutra",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUFFPRTJWbEstbjd0dHhzWlN3bnZoMjFhXzlDTnozUHpHRVNGajlCbXJkLVdhdUNJLWh1elV2RmI2ZWdMc1dlZk5IRERzOVdBdFRNMnEyYU0xRDRXdjBMYW1zdmF5VTVveEVjX092QnJId2xtWVZHNC1GRWhIcDB4bGNfM1J0aTc5Q2wwTzBSUWdLQnVWSkl5ZVVsY3dXU0xjb0VSejln?oc=5",
+     "outlet": "Diário do Vale",
+     "lang": "pt",
+     "published": "2026-12-15T15:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "first_seen": "2026-12-15T14:49:24+00:00",
+   "last_seen": "2026-12-15T14:49:24+00:00",
+   "headline": "Buenos Aires, il nuovo autobus elettrico prende fuoco poche ore dopo il debutto",
+   "headline_orig": "Buenos Aires, il nuovo autobus elettrico prende fuoco poche ore dopo il debutto",
+   "lang": "it",
+   "category": "bus",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Italy",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Buenos Aires, il nuovo autobus elettrico prende fuoco poche ore dopo il debutto",
+     "title_en": "Buenos Aires, il nuovo autobus elettrico prende fuoco poche ore dopo il debutto",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORjk0RGNjaFVlTklUcmFiSTE5M0QwdjJDVTFfVVBqSldkMWgyMFJIRWtXVExTSnVFRlVSZHRqYnBnLXZPTDFjSElsVEZLeldSYjBhWlEtaHRCaEZpZ3RkYjMybndDSDdYT3dZeko0SHZEMmVXSnh6NmtRd0FtYzgzMElvSFhUVk9KekJ1Mk9KV0sxNTlwOXpyR2NKZHU4UjdWMThXd2ZMd3I0YVd1R3Bpak5xazZNd3R4dmtCSllhZUlSTktPQllGZ2U2ZnV0YW5Ub21aVnloc1JUNkZSYVl4amVKb3VYdnczcGc?oc=5",
+     "outlet": "Corriere della Sera",
+     "lang": "it",
+     "published": "2026-12-15T14:49:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "first_seen": "2026-12-15T14:44:37+00:00",
+   "last_seen": "2026-12-15T14:44:37+00:00",
+   "headline": "Princípio de incêndio atinge Tesla transportado por guincho na Via Dutra, em BM",
+   "headline_orig": "Princípio de incêndio atinge Tesla transportado por guincho na Via Dutra, em BM",
+   "lang": "pt",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Brazil",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Princípio de incêndio atinge Tesla transportado por guincho na Via Dutra, em BM",
+     "title_en": "Princípio de incêndio atinge Tesla transportado por guincho na Via Dutra, em BM",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUk8zQjl1SkVRdm5iMmFCNkExX3ZPQmUyUkYweHNDUk9nZG9qUGxnUGR3aTNZWTRxbkRWVjd4MHd4dHcxVlZaU2NuVHFjQmRQN1JBR2dXNEQzaE9naVhnd1ppbUxibWpZbjhSZXM0Um9VTEEySFpYTXk4dEFFbUFBOWdUVlo5OTRpWGd0TmtNZDd3S0dtcGJxNVdvTzdNcTRmb1VJMTJncExlTXg2V2ZGYTg2S2tTdUE?oc=5",
+     "outlet": "Jornal Folha do Aço",
+     "lang": "pt",
+     "published": "2026-12-15T14:44:37+00:00"
+    }
+   ]
+  },
   {
    "id": 51,
    "first_seen": "2026-12-15T13:50:41+00:00",
@@ -31,8 +291,36 @@
    ]
   },
   {
+   "id": 57,
+   "first_seen": "2026-12-15T13:36:52+00:00",
+   "last_seen": "2026-12-15T13:36:52+00:00",
+   "headline": "¡Debut en llamas! Se incendia autobús eléctrico en Buenos Aires",
+   "headline_orig": "¡Debut en llamas! Se incendia autobús eléctrico en Buenos Aires",
+   "lang": "es",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Spain",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "¡Debut en llamas! Se incendia autobús eléctrico en Buenos Aires",
+     "title_en": "¡Debut en llamas! Se incendia autobús eléctrico en Buenos Aires",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZHVxclRWdU5menJrYTlZa0lZTkNEem9sVWY5akhuRUt5Y2tDeXBObTJKRFhjZk16cHJGRG1paE1QSGU2V2NuV0ltTm85WGRDMml5TGo2bVlEcEhRdHFud0JDLVhONFRFUUtEVlY4NFFQTV9qNEpWLWctdGhvM3dscmRBcWpmQ0NuV3BKSk92Qk15YXNRdGNNTQ?oc=5",
+     "outlet": "Vanguardia de Veracruz",
+     "lang": "es",
+     "published": "2026-12-15T13:36:52+00:00"
+    }
+   ]
+  },
+  {
    "id": 48,
-   "first_seen": "2026-12-15T13:29:10+00:00",
+   "first_seen": "2026-12-15T11:07:39+00:00",
    "last_seen": "2026-12-15T13:29:10+00:00",
    "headline": "Fiamme nella notte in un garage a Reggio Calabria, forse da un’auto elettrica: evacuate dieci famiglie",
    "headline_orig": "Fiamme nella notte in un garage a Reggio Calabria, forse da un’auto elettrica: evacuate dieci famiglie",
@@ -40,7 +328,8 @@
    "category": "passenger EV",
    "primary_type": "fire in structure/garage",
    "types": [
-    "fire in structure/garage"
+    "fire in structure/garage",
+    "fire (unspecified)"
    ],
    "make": "",
    "model": "",
@@ -48,8 +337,16 @@
    "suppression": [
     "evacuation: evacuate"
    ],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
+    {
+     "title": "Auto elettrica sospettata di aver innescato un incendio a Reggio Calabria: dieci famiglie evacuate nella notte (FOTO)",
+     "title_en": "Auto elettrica sospettata di aver innescato un incendio a Reggio Calabria: dieci famiglie evacuate nella notte (FOTO)",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWF4c2pNSEx3R0hnTTJleHZfZ19tekxXLW04Q3N6b29XSVZhNENOeDNTTW5nT21MRDg5VU5nbVAxLUtBdUlzblpmZ3BHOWFoQWM2SnBFQ1FiSkFIWE9jZTkxNHZrX1FtVVFhSmZ3WU5BWDV0LTRvNkVVZFBIUzI0UHdRYkV0OVp2SWxVM0xnX2pRT2diRVl5Y05mQjhOMlQzbEhZX0lPeFVubGVVbTNhWktiWWNXMENJZTd4QnE2V0RFUTUxb3ZlY3lueHpvT0NFM1dyZDR0bkxCQQ?oc=5",
+     "outlet": "Calabria 7",
+     "lang": "it",
+     "published": "2026-12-15T11:07:39+00:00"
+    },
     {
      "title": "Fiamme nella notte in un garage a Reggio Calabria, forse da un’auto elettrica: evacuate dieci famiglie",
      "title_en": "Fiamme nella notte in un garage a Reggio Calabria, forse da un’auto elettrica: evacuate dieci famiglie",
@@ -339,7 +636,7 @@
   {
    "id": 32,
    "first_seen": "2026-12-14T17:05:00+00:00",
-   "last_seen": "2026-12-14T17:59:34+00:00",
+   "last_seen": "2026-12-15T18:20:00+00:00",
    "headline": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "headline_orig": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "lang": "en",
@@ -355,7 +652,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 4,
    "sources": [
     {
      "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
@@ -380,6 +677,14 @@
      "outlet": "Howl.Link",
      "lang": "en",
      "published": "2026-12-14T17:59:34+00:00"
+    },
+    {
+     "title": "Dad, 14-year-old son killed after Tesla doors wouldn’t open following fiery crash, lawsuit says",
+     "title_en": "Dad, 14-year-old son killed after Tesla doors wouldn’t open following fiery crash, lawsuit says",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczY1QmRJTEV4YVM1dHRTOEdFaWhNMVVxY2tzV25tcTZOSkxFc0dsZmJWQ2lFUVkzWlhrLXpudG5KVE5iQkVFSXpNZEZNTm14aHlEaDVrUXlnUUlDSXpidFZidU4tWGgya1dWNlVsMlYtT0FOdWxxYkR5NE1rbnFVSm9qQkdSWnJaaWFqdVF0UUFWUFU3MFhwNHJhNjV3ZS13QlJXU3dMdEo1dzVXZVJVMmI5X1FDdEpmQ1d0VnBLczRNS3fSAdcBQVVfeXFMTUwtNTdkNE9BSldGdjRtdDhOUlMzXzM0anpwR0JTcFoyNFlhSXc5c2VnaFo2a2dLNng0R0tyRm1LNC1aam1PVF8wWVFEUld3VkNuREFjbUtQUG1kNGRzd0xLa3VuemtFOHluMDVZWU0wUUt4SGxPX09xYTFKOHhTRURjU01lUUNEeFlrdDNLNFVxS25ucElZbE9QXzY4SGhSR2xNLWQxS3AtLURUNjFoYng2RFdfMVVDT2FFdzF3STZYY015TUJ3czJuMzhqSndpd05WOU9ENU0?oc=5",
+     "outlet": "WLFI",
+     "lang": "en",
+     "published": "2026-12-15T18:20:00+00:00"
     }
    ]
   },
@@ -1102,7 +1407,7 @@
    "model": "EQB",
    "country": "United States",
    "suppression": [],
-   "n_reports": 6,
+   "n_reports": 7,
    "sources": [
     {
      "title": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
@@ -1135,6 +1440,14 @@
      "outlet": "Presseportal",
      "lang": "de",
      "published": "2026-12-14T16:04:36+00:00"
+    },
+    {
+     "title": "Mercedes droht US-Sammelklage wegen Brandgefahr beim EQB",
+     "title_en": "Mercedes droht US-Sammelklage wegen Brandgefahr beim EQB",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmpnLVdOb3d5LVRpMVA4TXBSY1pWVlpOYUdWSm1HaWpzbkpCUEFiQzJnRW9wVGdXUmpPanBFY2lESHJ6VXlRYnBOcVJ4bG95ZHV5YnhSd0EtUWRwb2xVdG9ob1IwaFNvS2hvaGJuWVh1R0JmQUxaOUpfWkR1NnZpQXNnQ0QxT2NGUmVnclllekxZM1pYWmJnY0RXc3B3Rkc5?oc=5",
+     "outlet": "Dosya Haber",
+     "lang": "de",
+     "published": "2026-12-14T22:52:00+00:00"
     },
     {
      "title": "Mercedes-Benz EQB Battery Fire Risk Lawsuit in the US",
@@ -1372,18 +1685,20 @@
   {
    "id": 17,
    "first_seen": "2026-12-11T14:42:41+00:00",
-   "last_seen": "2026-12-11T14:42:41+00:00",
+   "last_seen": "2026-12-15T14:26:15+00:00",
    "headline": "News, Regional, Thüringen: E-Bike-Fahrer bei Unfall in Caaschwitz schwer verletzt",
    "headline_orig": "News, Regional, Thüringen: E-Bike-Fahrer bei Unfall in Caaschwitz schwer verletzt",
    "lang": "de",
    "category": "micromobility",
    "primary_type": "crash (no fire reported)",
-   "types": [],
+   "types": [
+    "crash (no fire reported)"
+   ],
    "make": "",
    "model": "",
    "country": "Germany",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "News, Regional, Thüringen: E-Bike-Fahrer bei Unfall in Caaschwitz schwer verletzt",
@@ -1392,6 +1707,14 @@
      "outlet": "tixio - Nachrichten",
      "lang": "de",
      "published": "2026-12-11T14:42:41+00:00"
+    },
+    {
+     "title": "News, Regional, Rheinland-Pfalz: 14-jähriger E-Scooter-Fahrer bei Unfall in Neuwied-Rodenbach schwer verletzt",
+     "title_en": "News, Regional, Rheinland-Pfalz: 14-jähriger E-Scooter-Fahrer bei Unfall in Neuwied-Rodenbach schwer verletzt",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzBOUnhWdm0wd0VnRElVcmJVbUtzRHlWY0FMQXNObEEzSTdFa2ItWkxaN3BEXzJYRzNVSlEwWVVSNVkzMWE3X1ZySmtPRzZiNnhYeFk1bm82LWRiTTVINFE4b0ZGTjNlWXhJdW9wakQ0QTIwT1g4T3BrRFF2UFpVNXFUNlpyY1JTRUI1RmdTUFkteVB2dEFaclNWLVI3R21SVkhLOTNUYnpPSlNZRkNKdw?oc=5",
+     "outlet": "tixio - Nachrichten",
+     "lang": "de",
+     "published": "2026-12-15T14:26:15+00:00"
     }
    ]
   }
