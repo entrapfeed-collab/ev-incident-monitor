@@ -1,7 +1,35 @@
 {
- "generated": "2026-12-14T19:44:03+00:00",
- "count": 21,
+ "generated": "2026-12-15T02:00:22+00:00",
+ "count": 23,
  "incidents": [
+  {
+   "id": 39,
+   "first_seen": "2026-12-14T23:16:41+00:00",
+   "last_seen": "2026-12-14T23:16:41+00:00",
+   "headline": "강릉서 테슬라 빙판길 미끄러져 둔덕 충돌…30대 여성 2명 병원 이송",
+   "headline_orig": "강릉서 테슬라 빙판길 미끄러져 둔덕 충돌…30대 여성 2명 병원 이송",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "강릉서 테슬라 빙판길 미끄러져 둔덕 충돌…30대 여성 2명 병원 이송",
+     "title_en": "강릉서 테슬라 빙판길 미끄러져 둔덕 충돌…30대 여성 2명 병원 이송",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EN2s0X2g0RlhnaXBsSTJicVlsZl91US1GcWhRalpkejNJMHdxb0I1ejhWbXpnNk9XU2EzQmJGMkp2REd1VEhJRnJEQzVmSi1SMkx5LThHLVphOTVlYUU2UUljZU1qc2Juem9fM1Bn?oc=5",
+     "outlet": "국제뉴스",
+     "lang": "ko",
+     "published": "2026-12-14T23:16:41+00:00"
+    }
+   ]
+  },
   {
    "id": 32,
    "first_seen": "2026-12-14T17:05:00+00:00",
@@ -486,10 +514,10 @@
   {
    "id": 16,
    "first_seen": "2026-12-13T20:59:30+00:00",
-   "last_seen": "2026-12-14T05:42:42+00:00",
-   "headline": "Tesla Cybercab: Polizei schildert Unfall in Miami",
-   "headline_orig": "Tesla Cybercab: Polizei schildert Unfall in Miami",
-   "lang": "de",
+   "last_seen": "2026-12-14T13:38:00+00:00",
+   "headline": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
+   "headline_orig": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
+   "lang": "en",
    "category": "passenger EV",
    "primary_type": "crash (no fire reported)",
    "types": [],
@@ -497,7 +525,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 5,
    "sources": [
     {
      "title": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -522,6 +550,22 @@
      "outlet": "electrify.tw",
      "lang": "zh",
      "published": "2026-12-14T05:42:42+00:00"
+    },
+    {
+     "title": "討論牆 | 道路碰撞實測！特斯拉 Cybercab 邁阿密上線僅三天，遭皮卡違規左轉撞擊",
+     "title_en": "討論牆 | 道路碰撞實測！特斯拉 Cybercab 邁阿密上線僅三天，遭皮卡違規左轉撞擊",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iaW5pbkxGSGlxLUNxX1Y5UDc0aHVUSmlBYzNJWmFCQnN4elB5bGp5N0x5eElZb1M5MzhuS0NESXZIVWFXNVFhU3QycHN5Rm9tSW5BWUhmeU1OOFljMW44RmVScXk?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2026-12-14T09:39:25+00:00"
+    },
+    {
+     "title": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
+     "title_en": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4clVFMjNxbXRxTDJCM2FaRDdMLTBnMFE3bHBnbzdadk5WOGtpSHc1YV85U0xDUkFiVEZaQ1ZPcVF1emRtdHFWamlORHpray1jWnJ2VG1weV9yX25mREJ3dktUX1V1NEFLNWdKcVY2T1ZWRVR1Z1pzS1A2dEt4QQ?oc=5",
+     "outlet": "Drive Tesla Canada",
+     "lang": "en",
+     "published": "2026-12-14T13:38:00+00:00"
     }
    ]
   },
@@ -550,6 +594,34 @@
      "outlet": "polizei.news",
      "lang": "de",
      "published": "2026-12-13T12:23:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "first_seen": "2026-12-13T12:16:17+00:00",
+   "last_seen": "2026-12-13T12:16:17+00:00",
+   "headline": "自動駕駛最大考驗！特斯拉在中國釀車禍美國已發生兩起| 汽車",
+   "headline_orig": "自動駕駛最大考驗！特斯拉在中國釀車禍美國已發生兩起| 汽車",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "自動駕駛最大考驗！特斯拉在中國釀車禍美國已發生兩起| 汽車",
+     "title_en": "自動駕駛最大考驗！特斯拉在中國釀車禍美國已發生兩起| 汽車",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3QWNGaXhadXA4SUdWLVlaV2dFam9ScVJ6cG5nRFctbVlJM0VFQzlvaGhtOEhFa1cyU3FQWWM0bjc4YWNPeklR?oc=5",
+     "outlet": "三立新聞",
+     "lang": "zh",
+     "published": "2026-12-13T12:16:17+00:00"
     }
    ]
   },
