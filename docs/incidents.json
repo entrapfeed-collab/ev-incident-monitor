@@ -1,7 +1,193 @@
 {
- "generated": "2026-12-15T08:18:14+00:00",
- "count": 26,
+ "generated": "2026-12-15T14:05:18+00:00",
+ "count": 32,
  "incidents": [
+  {
+   "id": 51,
+   "first_seen": "2026-12-15T13:50:41+00:00",
+   "last_seen": "2026-12-15T13:50:41+00:00",
+   "headline": "테슬라 EU 승인 뒤, 유럽교통안전위 사고 공개·독립 조사 요구",
+   "headline_orig": "테슬라 EU 승인 뒤, 유럽교통안전위 사고 공개·독립 조사 요구",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "테슬라 EU 승인 뒤, 유럽교통안전위 사고 공개·독립 조사 요구",
+     "title_en": "테슬라 EU 승인 뒤, 유럽교통안전위 사고 공개·독립 조사 요구",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DRFNJeDRzRmFHaW0wSjVfWWttaWFlejFLVkF1cDNaVHZTNUhfNXhlYnVydTFDa0VHVEg0ZUI0eFpSSW0teEpBNVVXN1d3Snh2d2x4cWNR0gFbQVVfeXFMTnI2VzdWY0ZHWFhtSVNGNzRNc2N6N2pGQ1M4MnlFbkpZM1dycU0yUTdBNmtQU0JqTXpDa3Z4NF8tV1Z1X3NISG5xNGtabEVJWWRwZGl4OHdYZzRwOA?oc=5",
+     "outlet": "토큰포스트",
+     "lang": "ko",
+     "published": "2026-12-15T13:50:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "first_seen": "2026-12-15T13:29:10+00:00",
+   "last_seen": "2026-12-15T13:29:10+00:00",
+   "headline": "Fiamme nella notte in un garage a Reggio Calabria, forse da un’auto elettrica: evacuate dieci famiglie",
+   "headline_orig": "Fiamme nella notte in un garage a Reggio Calabria, forse da un’auto elettrica: evacuate dieci famiglie",
+   "lang": "it",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Italy",
+   "suppression": [
+    "evacuation: evacuate"
+   ],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Fiamme nella notte in un garage a Reggio Calabria, forse da un’auto elettrica: evacuate dieci famiglie",
+     "title_en": "Fiamme nella notte in un garage a Reggio Calabria, forse da un’auto elettrica: evacuate dieci famiglie",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYkVRRG1meWlNOUlkdlAyd3dzckZzX1JaTW04ZVNTZjY0ZjhOSVUyTFdMaTdUS0t6RjdVTko0VGR6SjRUaTAzSDZ1ZFFheWoxbjVZbzRvUzlNRnZ0aUhYS3ZkNF9BVkJMZS13VmhTUE0yN0d2MHBQbjN5RE8zMFJJRHM4aUd3VlZxLTJENVFMOWhfd21fVG5JcWlvSUxDRGZUOExIOHhEdW52SllCRGExVTFvWU1ISENiS3pJekV0R3VVSFF0SHpZc3RBY1pERmx4aXNDUHk3anUtczNSSWpoTQ?oc=5",
+     "outlet": "Calabria Diretta News",
+     "lang": "it",
+     "published": "2026-12-15T13:29:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "first_seen": "2026-12-15T10:35:02+00:00",
+   "last_seen": "2026-12-15T10:35:02+00:00",
+   "headline": "因應電動車普及趨勢 宜蘭縣消防局強化火災搶救量能",
+   "headline_orig": "因應電動車普及趨勢 宜蘭縣消防局強化火災搶救量能",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "因應電動車普及趨勢 宜蘭縣消防局強化火災搶救量能",
+     "title_en": "因應電動車普及趨勢 宜蘭縣消防局強化火災搶救量能",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHdkNRV1RZYjVGc3pYYV9zNEVTckNncjlLR0ZaeHJCZXFBRjJ6aFREMFJtUEhMcUtxcG5nU0tfd01haHZmakl2VEZPRzRGa3RzQWc?oc=5",
+     "outlet": "中華新聞雲／中華日報",
+     "lang": "zh",
+     "published": "2026-12-15T10:35:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "first_seen": "2026-12-15T09:54:00+00:00",
+   "last_seen": "2026-12-15T09:54:00+00:00",
+   "headline": "Unfall auf B85 in Oberfranken: Tesla pflügt durch Feld und landet im Graben",
+   "headline_orig": "Unfall auf B85 in Oberfranken: Tesla pflügt durch Feld und landet im Graben",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Unfall auf B85 in Oberfranken: Tesla pflügt durch Feld und landet im Graben",
+     "title_en": "Unfall auf B85 in Oberfranken: Tesla pflügt durch Feld und landet im Graben",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZy1HLWRmUWwyUjFpdzVOYjg3M3lFRmdtMFFTVUxpWl9YYWNPR0dQdjBqNEUwS0ZjMk45Rm9NclFIdnZFR19GMzZsVi1XeW1RUE5QcnhEUkxBQkRDNk93eVdVZE91Zkg2OExDRlgzd1dPVHZKZ3k2RnkyMkx3Z0VSTEx2SHV5MEJKQjZvSU9NeEwwWU5nQzcyOXdQYzJpX3ZfeHV1SVlhOElTdw?oc=5",
+     "outlet": "inFranken.de",
+     "lang": "de",
+     "published": "2026-12-15T09:54:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "first_seen": "2026-12-15T07:52:35+00:00",
+   "last_seen": "2026-12-15T08:15:23+00:00",
+   "headline": "지하차도 전기차 화재 가정 소방 훈련",
+   "headline_orig": "지하차도 전기차 화재 가정 소방 훈련",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 3,
+   "sources": [
+    {
+     "title": "지하차도 전기차 화재 가정 소방 훈련",
+     "title_en": "지하차도 전기차 화재 가정 소방 훈련",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16R2ZqaFFpS1hpNm5wcGFCMEJVNjRYUk5PQ21lMnY0aXg5aFRIajZhSGlnVmR4RGRHX25Dc09Pa3NpYk9sNlViaXlUSndnRVJ1R0NnYTZuU3RrRm42NFZyczVxSXhxUVhWMlVTM1FVcDFGeTV2eE80dtIBeEFVX3lxTE16R2ZqaFFpS1hpNm5wcGFCMEJVNjRYUk5PQ21lMnY0aXg5aFRIajZhSGlnVmR4RGRHX25Dc09Pa3NpYk9sNlViaXlUSndnRVJ1R0NnYTZuU3RrRm42NFZyczVxSXhxUVhWMlVTM1FVcDFGeTV2eE80dg?oc=5",
+     "outlet": "뉴시스",
+     "lang": "ko",
+     "published": "2026-12-15T07:52:35+00:00"
+    },
+    {
+     "title": "지하차도서 전기차 화재 진압하는 소방대원들",
+     "title_en": "지하차도서 전기차 화재 진압하는 소방대원들",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKbDlxVS1ra05iRjNzV20tTmZUODJ0dWwxUjZ6VVBCeW41bWJLQVpnVGYwV1plNFQyRE1uQU1xbTRnaTQwa1JvS29hYw?oc=5",
+     "outlet": "뉴스1",
+     "lang": "ko",
+     "published": "2026-12-15T08:14:39+00:00"
+    },
+    {
+     "title": "화재 발생한 전기차 견인 준비하는 소방대원",
+     "title_en": "화재 발생한 전기차 견인 준비하는 소방대원",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtMjV5WEVOR1lyR1FhUUdCbjVKQ2VndWJpYXlXa0hkRk0tbDVOa1BpMHNLd2NPQ2hpbC1qRl9RbVhKQWdhOVExb2ttOA?oc=5",
+     "outlet": "뉴스1",
+     "lang": "ko",
+     "published": "2026-12-15T08:15:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "first_seen": "2026-12-15T07:26:12+00:00",
+   "last_seen": "2026-12-15T07:26:12+00:00",
+   "headline": "Unfall bei Kulmbach: Tesla-Fahrer landet im Straßengraben",
+   "headline_orig": "Unfall bei Kulmbach: Tesla-Fahrer landet im Straßengraben",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Unfall bei Kulmbach: Tesla-Fahrer landet im Straßengraben",
+     "title_en": "Unfall bei Kulmbach: Tesla-Fahrer landet im Straßengraben",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeFZ2SzBjRVdyb3lEZGctOExzSUJBVHgxei1XWGdXZW5icExmWEJ4SDA5TTRKN3Z2OEZsZWR5Y1d4UUJmRVhTd3gtbUhSY3prZjlyS0FtVUlHaDBTSUlFNVM4Vk00RnQ5RjQ2WF9CWXpQM01YR09FZkduZWJGNG5UMDJfUkhUOWRTS3lIS3NLVjZ4TGk0ZGd4a2tJTDBjaTMyQ1dEeDZLRTZZMy1SNW9KYkxHQjdwYi1ramRNYkREY09PUQ?oc=5",
+     "outlet": "Frankenpost",
+     "lang": "de",
+     "published": "2026-12-15T07:26:12+00:00"
+    }
+   ]
+  },
   {
    "id": 40,
    "first_seen": "2026-12-15T07:13:28+00:00",
@@ -61,7 +247,7 @@
   {
    "id": 42,
    "first_seen": "2026-12-15T05:23:00+00:00",
-   "last_seen": "2026-12-15T05:23:00+00:00",
+   "last_seen": "2026-12-15T10:57:09+00:00",
    "headline": "電動車火災恐達千度高溫～宜蘭消防局強化專用裝備及搶救訓練",
    "headline_orig": "電動車火災恐達千度高溫～宜蘭消防局強化專用裝備及搶救訓練",
    "lang": "zh",
@@ -74,7 +260,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "電動車火災恐達千度高溫～宜蘭消防局強化專用裝備及搶救訓練",
@@ -83,6 +269,14 @@
      "outlet": "葛瑪蘭新聞網",
      "lang": "zh",
      "published": "2026-12-15T05:23:00+00:00"
+    },
+    {
+     "title": "電動車火災恐達千度高溫 宜蘭消防局強化專用裝備及搶救訓練",
+     "title_en": "電動車火災恐達千度高溫 宜蘭消防局強化專用裝備及搶救訓練",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9idUtudmk1TFFOWDJZeXNIVlNzLV9MTE51ei1jUWlKaG1leEpfQ0NQd2ZxbnJGY2F1ZXNKc016X3hoZw?oc=5",
+     "outlet": "墨新聞-MORE News",
+     "lang": "zh",
+     "published": "2026-12-15T10:57:09+00:00"
     }
    ]
   },
@@ -145,7 +339,7 @@
   {
    "id": 32,
    "first_seen": "2026-12-14T17:05:00+00:00",
-   "last_seen": "2026-12-14T17:05:11+00:00",
+   "last_seen": "2026-12-14T17:59:34+00:00",
    "headline": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "headline_orig": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "lang": "en",
@@ -154,13 +348,14 @@
    "types": [
     "entrapment/extrication",
     "post-crash fire",
-    "follow-up: lawsuit/legal"
+    "follow-up: lawsuit/legal",
+    "fire (unspecified)"
    ],
    "make": "Tesla",
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
@@ -177,6 +372,14 @@
      "outlet": "Yahoo",
      "lang": "en",
      "published": "2026-12-14T17:05:11+00:00"
+    },
+    {
+     "title": "Tesla accelerator jumps from 0% to 100% on autopilot before plowing into pecan tree and trapping dad and 14-year-old son inside burning car, lawsuit claims - NewsBreak",
+     "title_en": "Tesla accelerator jumps from 0% to 100% on autopilot before plowing into pecan tree and trapping dad and 14-year-old son inside burning car, lawsuit claims - NewsBreak",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xc2liRS1ZWERQWUdlR1YzcDFqdVNsajdFWWJ0X0JIQ2ljdmQ2WHZsYjVuN2VJR1c1OGdv?oc=5",
+     "outlet": "Howl.Link",
+     "lang": "en",
+     "published": "2026-12-14T17:59:34+00:00"
     }
    ]
   },
@@ -885,7 +1088,7 @@
   {
    "id": 34,
    "first_seen": "2026-12-11T23:01:00+00:00",
-   "last_seen": "2026-12-15T07:22:52+00:00",
+   "last_seen": "2026-12-15T13:02:35+00:00",
    "headline": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
    "headline_orig": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
    "lang": "en",
@@ -899,7 +1102,7 @@
    "model": "EQB",
    "country": "United States",
    "suppression": [],
-   "n_reports": 5,
+   "n_reports": 6,
    "sources": [
     {
      "title": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
@@ -940,6 +1143,14 @@
      "outlet": "KarloBag.eu",
      "lang": "en",
      "published": "2026-12-15T07:22:52+00:00"
+    },
+    {
+     "title": "Mercedes-Benz EQB: US-Klage wegen Brandgefahr der Akkus",
+     "title_en": "Mercedes-Benz EQB: US-Klage wegen Brandgefahr der Akkus",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVdDZmNKandUNW4zS1h5SFNkRU5qM1FIYWJCVnhRd3pUWndnNjgxNkFoa0pzSkpERzh0MVVOVjdCZmJZa0hIRG5MTzVCWUp3Ym4yNTB2cE5BZ0VLa0NheFRUa2VpbFRPWjQtaUxVRV9MNEYxWDQ0VXN5TWNwb3BVOFIyWEtWUDMzZmZBUmt6dTNoaHZXelZOY0hDTUowdHd1M0lmX2FzemtrbVlSTEtsQUQ5UHY4eVlDalE?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "de",
+     "published": "2026-12-15T13:02:35+00:00"
     }
    ]
   },
