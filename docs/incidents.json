@@ -1,7 +1,119 @@
 {
- "generated": "2026-12-15T02:00:22+00:00",
- "count": 23,
+ "generated": "2026-12-15T08:18:14+00:00",
+ "count": 26,
  "incidents": [
+  {
+   "id": 40,
+   "first_seen": "2026-12-15T07:13:28+00:00",
+   "last_seen": "2026-12-15T07:13:28+00:00",
+   "headline": "Tesla driver dies after crash with tractor turns into car fire near Elk Grove",
+   "headline_orig": "Tesla driver dies after crash with tractor turns into car fire near Elk Grove",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "post-crash fire",
+   "types": [
+    "post-crash fire"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "India",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla driver dies after crash with tractor turns into car fire near Elk Grove",
+     "title_en": "Tesla driver dies after crash with tractor turns into car fire near Elk Grove",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPejR0bHpWLW1Ma0U2Wjgzb21xVEU0LVZfT2N4QThmREI2c01WWU13SlhHbmF4RGdpUUtnQXhPa1d4YWNORjRmVjZNMVQweGkyWWFJTlVKTzFRLXhMYlAxdkZ6WmdmU29fcHdfMVZ2ZGlNSEkydjIxaHJUbHZXOG41OHhQcDNVZG5sNEtBOUVMeEI3LWZwVG9ZQ3pSVFhLVEoycENFSTlUeTRSNjIyb2YwaQ?oc=5",
+     "outlet": "FOX40",
+     "lang": "en",
+     "published": "2026-12-15T07:13:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "first_seen": "2026-12-15T06:00:00+00:00",
+   "last_seen": "2026-12-15T06:00:00+00:00",
+   "headline": "Deretan Hoaks Seputar Mobil Listrik, Bikin Gudang Terbakar hingga Urusan Pajak",
+   "headline_orig": "Deretan Hoaks Seputar Mobil Listrik, Bikin Gudang Terbakar hingga Urusan Pajak",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Deretan Hoaks Seputar Mobil Listrik, Bikin Gudang Terbakar hingga Urusan Pajak",
+     "title_en": "Deretan Hoaks Seputar Mobil Listrik, Bikin Gudang Terbakar hingga Urusan Pajak",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVFzTFBoMWtGcjdqTkJnamhUZGJod1B1UFlMd0swbWNtcFhvS2V6QTNBTEJHQm9YclFyeTltRVhYbC1BcWhpcG5MYW1XLTRjOXhFLUlxdTNOTDNhTjVCcV9GbDVVN1ExcEhhNUExNDE1d0hOOWlnN3dNY1RHWUZlYXYxUXcxd3NDOUIxSXluQ0JKWGZfZzRKSFc3Q0VOaFU5SzZ5bnFvbkpwVE5DV25ka3FFRWhzd1Zrc3Zvc0ZJR0dTblnSAbQBQVVfeXFMT25KdW8tU0FiMEJTVmcyVkc3bDRVYzZJMHlFUVRxb2ZIc0tZRWE0bjNZNFlGRmdZV3NWSWx0WjREMXNjeGZ1MGF6dFhzLUFZNkZpZ1Z5OXJrUzVIbWhod1JJSVZoVHdjbGNrOXB4bnFqSFFGbEZqcEstNmNnbzFpLUpPU2F2LXpBQ2tYOGpUM1JReThXSE5XVC1lQ3g3RlU5WkZBUjkwNG81RjVveE94VFp3RUhm?oc=5",
+     "outlet": "Liputan6.com",
+     "lang": "id",
+     "published": "2026-12-15T06:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "first_seen": "2026-12-15T05:23:00+00:00",
+   "last_seen": "2026-12-15T05:23:00+00:00",
+   "headline": "電動車火災恐達千度高溫～宜蘭消防局強化專用裝備及搶救訓練",
+   "headline_orig": "電動車火災恐達千度高溫～宜蘭消防局強化專用裝備及搶救訓練",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "電動車火災恐達千度高溫～宜蘭消防局強化專用裝備及搶救訓練",
+     "title_en": "電動車火災恐達千度高溫～宜蘭消防局強化專用裝備及搶救訓練",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5waWFPZTJiVEdpWlpBMXhqUXdWaDVXOTRCU1dWOGdOaHBDeGE2aWlhYWJMUVowbHQwOEJYaXpaaUprd2ZpeWtreGNuWGo4RnpSVkF1ZUd3?oc=5",
+     "outlet": "葛瑪蘭新聞網",
+     "lang": "zh",
+     "published": "2026-12-15T05:23:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "first_seen": "2026-12-15T04:00:00+00:00",
+   "last_seen": "2026-12-15T04:00:00+00:00",
+   "headline": "Nabrak Truk di Tol, BYD M6 Terbakar!",
+   "headline_orig": "Nabrak Truk di Tol, BYD M6 Terbakar!",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
+     "title_en": "Nabrak Truk di Tol, BYD M6 Terbakar!",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xclZIa21kR3Fhd0laWHFsWVlITUdwa3pjM0d4cjNwSVVhYXAtNFgzM1BjRWdvNWRUYWN1dENMNUc1aVdYQl9MalYycHloYVp0aHgzenc3QVpoMTZ6a0d1SA?oc=5",
+     "outlet": "Uzone.id",
+     "lang": "id",
+     "published": "2026-12-15T04:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": 39,
    "first_seen": "2026-12-14T23:16:41+00:00",
@@ -65,50 +177,6 @@
      "outlet": "Yahoo",
      "lang": "en",
      "published": "2026-12-14T17:05:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": 34,
-   "first_seen": "2026-12-14T15:47:00+00:00",
-   "last_seen": "2026-12-14T16:04:36+00:00",
-   "headline": "Brandgefahr beim Mercedes EQB: Sammelklage in den USA eingereicht / Verbraucherfreundliche Urteile in Deutschland",
-   "headline_orig": "Brandgefahr beim Mercedes EQB: Sammelklage in den USA eingereicht / Verbraucherfreundliche Urteile in Deutschland",
-   "lang": "de",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "Mercedes-Benz",
-   "model": "EQB",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 3,
-   "sources": [
-    {
-     "title": "Brandgefahr beim Mercedes EQB: Sammelklage in den USA eingereicht / Verbraucherfreundliche Urteile in Deutschland",
-     "title_en": "Brandgefahr beim Mercedes EQB: Sammelklage in den USA eingereicht / Verbraucherfreundliche Urteile in Deutschland",
-     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOa2RCSHFGUi1CRm9TRGUyOVIwc2tjVkNwTXBjMHN2VTdGb0pYMlpucU5Fa0huYTVoLVFRU3V6V0tTS0IzcHF6ZkpoYzluTnhjaU9icXc5UGI1cnpxUHBRTXRyTXNNWXVrckRHLTJwRDVpVU00NTVkcUJ2VjJ2ek04V2h3ZFA0UEdIS2N3Z1lhSEhBOE4tYy1iSXJnSHFRN1hFdHdDSUpobW1OV1F1THRCZDZiMEloNGlIblk1Ym5rRmlhblkybm53M2hvTzByc3g0cnpsSUZvSEliUmU3bTcyQnFIcHIwSjB5aktDNGtxNEtpX29CTWx1eThCZERLMjdLdDJzMlVPOUVDUWJSM2FfOG9XQUtVLTNrRWplYnh5REgyaHRhR3V4elNTR1dXQk9oeVE?oc=5",
-     "outlet": "lifePR",
-     "lang": "de",
-     "published": "2026-12-14T15:47:00+00:00"
-    },
-    {
-     "title": "Mercedes EQB: Sammelklage in den USA wegen Brandgefahr / Vier Urteile in Deutschland von Dr. Stoll & Sauer erstritten.",
-     "title_en": "Mercedes EQB: Sammelklage in den USA wegen Brandgefahr / Vier Urteile in Deutschland von Dr. Stoll & Sauer erstritten.",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMFlXYVY5VlhiUzBReVlOa3BSd3ZqWTA2dHd0S2tfTVdRZy1uRl9vNTNSTm5WcTc3NkhteU52djBPNG04R2M2bUIzMW1wTV9Lb3U0SFJwMlRaYUloQTl0WGc5Z3paNGtrSng0bmlxWVZQNk10Szl2Mzg1REhrNGZKQUZ3T2Z3SFFtdFRTd29LWEJPeG9tN1hIb1huc0JON1hmeE92UE5KSEwzU2liMTlGS3cySDdkSjZ5Y09MNEtaUzFqQkViSF9KT3U4TGQ2cmpScXZQYzVOaF8wUW45TlJzbGFQektSbXBVV2ZEdmNSZklBLTA?oc=5",
-     "outlet": "Anwalt.de",
-     "lang": "de",
-     "published": "2026-12-14T15:54:22+00:00"
-    },
-    {
-     "title": "Mercedes EQB: Sammelklage in den USA wegen Brandgefahr / Vier Urteile in Deutschland ...",
-     "title_en": "Mercedes EQB: Sammelklage in den USA wegen Brandgefahr / Vier Urteile in Deutschland ...",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93R1E0clVUZXhTZ1Ftbi1COVFIa2xGQTRoVHcyRFJFcWZ5eVRtaTRXRlVHdlZPSVliUjhpMjFCS1k0V0xUR2NFOGQ0ZTU2aGY2UjQ2SlRBLXA?oc=5",
-     "outlet": "Presseportal",
-     "lang": "de",
-     "published": "2026-12-14T16:04:36+00:00"
     }
    ]
   },
@@ -225,7 +293,7 @@
   {
    "id": 31,
    "first_seen": "2026-12-14T07:26:00+00:00",
-   "last_seen": "2026-12-14T17:12:00+00:00",
+   "last_seen": "2026-12-15T03:17:00+00:00",
    "headline": "Gaziantep Şehitkamil'de Park Halindeki Elektrikli Araç Yandı",
    "headline_orig": "Gaziantep Şehitkamil'de Park Halindeki Elektrikli Araç Yandı",
    "lang": "tr",
@@ -238,7 +306,7 @@
    "model": "",
    "country": "Turkey",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 5,
    "sources": [
     {
      "title": "Gaziantep Şehitkamil'de Park Halindeki Elektrikli Araç Yandı",
@@ -271,13 +339,21 @@
      "outlet": "Aydın Ses Gazetesi",
      "lang": "tr",
      "published": "2026-12-14T17:12:00+00:00"
+    },
+    {
+     "title": "Şehitkamil'de park halindeki elektrikli araç yandı",
+     "title_en": "Şehitkamil'de park halindeki elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbXFzWTBtUjRRblBfTmJmcTNMakxVY1RrcWZYTjRFbXBIMDZhcnBxUTI1SEdrODNwckFjSjQyOEJNa2JGMnIxTlJvNXlVNXVmR2wxRW9XTXRjajBzZ0ZELWFrd0Q2Qlc2Q1ZuN01IWGJ3NTRaQXFiZHpISnVKV0cwTjdwZ3pIaUpHZExsNVlkb216M0wzdmc?oc=5",
+     "outlet": "Saray Medya",
+     "lang": "tr",
+     "published": "2026-12-15T03:17:00+00:00"
     }
    ]
   },
   {
    "id": 30,
    "first_seen": "2026-12-14T02:49:39+00:00",
-   "last_seen": "2026-12-14T15:26:38+00:00",
+   "last_seen": "2026-12-15T04:07:14+00:00",
    "headline": "Kronologi BYD Terbakar Usai Tabrak Truk di Tol Dalkot, Pengemudi Luka",
    "headline_orig": "Kronologi BYD Terbakar Usai Tabrak Truk di Tol Dalkot, Pengemudi Luka",
    "lang": "id",
@@ -290,7 +366,7 @@
    "model": "",
    "country": "Indonesia",
    "suppression": [],
-   "n_reports": 10,
+   "n_reports": 11,
    "sources": [
     {
      "title": "Kronologi BYD Terbakar Usai Tabrak Truk di Tol Dalkot, Pengemudi Luka",
@@ -371,6 +447,14 @@
      "outlet": "Tribunlampung.co.id",
      "lang": "id",
      "published": "2026-12-14T15:26:38+00:00"
+    },
+    {
+     "title": "BYD M6 Terbakar Usai Menabrak Truk Hino Di Tol Dalam Kota, Pengemudi Alami Luka Ringan",
+     "title_en": "BYD M6 Terbakar Usai Menabrak Truk Hino Di Tol Dalam Kota, Pengemudi Alami Luka Ringan",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMXVTRkp4Q2lwdTczWnBLWk9JTWlhMVRXNk9nWkRvWHZIUVZQU3JST2NjVTZlSFlzNFdndHlzejZyenppel84RmozelFXQXFRMWZ0X1ItM3RHejduS0I4MTNYOWtIOElhNktvQS1YS1dfNHVqZjhTd0NwbkQ4OHl2M3lfZldpM2JWTVFhQ0pIblc4TEFnMFg2Y3B0M1BuZ25SUHByc0QtSnhsb1ZDU3o3MEQwekVRbERjNFM0TGdCMzZVakpvaURPRUJpVVA?oc=5",
+     "outlet": "Newest Indonesia",
+     "lang": "id",
+     "published": "2026-12-15T04:07:14+00:00"
     }
    ]
   },
@@ -525,7 +609,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 5,
+   "n_reports": 6,
    "sources": [
     {
      "title": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -538,6 +622,14 @@
     {
      "title": "À seulement trois jours de sa première à Miami, ils entrent en collision avec un robotaxi de Tesla et la police précise qui a provoqué l'accident",
      "title_en": "À seulement trois jours de sa première à Miami, ils entrent en collision avec un robotaxi de Tesla et la police précise qui a provoqué l'accident",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcVlNLW1xVmdPdmJDVHYtYVpqeVk0YWpjOWZheFItNmc3TUp6LXg4OXJBb05TcWtwN3NVUjdzQmNhWDNtX2ZQUVR4eURCMVFxeXotY3BNcXMxZ016aVZQaHlFcWZkWDViZ3p2X1ZnenBJWVR2NXZhTFd2U2djU1JKSG1memdtTnQ5b3JibmtBa2pRaDZ6cmxMUUt4M0cwdENWR1h6cXlKc0JLaDEyU2FxRFRESFQtYnBHbVNBN19Xd0duZw?oc=5",
+     "outlet": "CiberCuba",
+     "lang": "fr",
+     "published": "2026-12-13T21:58:33+00:00"
+    },
+    {
+     "title": "À seulement trois jours de sa première à Miami, ils entrent en collision avec un robotaxi Tesla et la police précise qui est responsable de l'accident",
+     "title_en": "À seulement trois jours de sa première à Miami, ils entrent en collision avec un robotaxi Tesla et la police précise qui est responsable de l'accident",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcVlNLW1xVmdPdmJDVHYtYVpqeVk0YWpjOWZheFItNmc3TUp6LXg4OXJBb05TcWtwN3NVUjdzQmNhWDNtX2ZQUVR4eURCMVFxeXotY3BNcXMxZ016aVZQaHlFcWZkWDViZ3p2X1ZnenBJWVR2NXZhTFd2U2djU1JKSG1memdtTnQ5b3JibmtBa2pRaDZ6cmxMUUt4M0cwdENWR1h6cXlKc0JLaDEyU2FxRFRESFQtYnBHbVNBN19Xd0duZw?oc=5",
      "outlet": "CiberCuba",
      "lang": "fr",
@@ -791,9 +883,9 @@
    ]
   },
   {
-   "id": 3,
+   "id": 34,
    "first_seen": "2026-12-11T23:01:00+00:00",
-   "last_seen": "2026-12-11T23:01:00+00:00",
+   "last_seen": "2026-12-15T07:22:52+00:00",
    "headline": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
    "headline_orig": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
    "lang": "en",
@@ -804,10 +896,10 @@
     "follow-up: lawsuit/legal"
    ],
    "make": "Mercedes-Benz",
-   "model": "",
+   "model": "EQB",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 5,
    "sources": [
     {
      "title": "Mercedes-Benz Sued Over EV High-Voltage Battery Fire Risk",
@@ -816,6 +908,38 @@
      "outlet": "Law360",
      "lang": "en",
      "published": "2026-12-11T23:01:00+00:00"
+    },
+    {
+     "title": "Brandgefahr beim Mercedes EQB: Sammelklage in den USA eingereicht / Verbraucherfreundliche Urteile in Deutschland",
+     "title_en": "Brandgefahr beim Mercedes EQB: Sammelklage in den USA eingereicht / Verbraucherfreundliche Urteile in Deutschland",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOa2RCSHFGUi1CRm9TRGUyOVIwc2tjVkNwTXBjMHN2VTdGb0pYMlpucU5Fa0huYTVoLVFRU3V6V0tTS0IzcHF6ZkpoYzluTnhjaU9icXc5UGI1cnpxUHBRTXRyTXNNWXVrckRHLTJwRDVpVU00NTVkcUJ2VjJ2ek04V2h3ZFA0UEdIS2N3Z1lhSEhBOE4tYy1iSXJnSHFRN1hFdHdDSUpobW1OV1F1THRCZDZiMEloNGlIblk1Ym5rRmlhblkybm53M2hvTzByc3g0cnpsSUZvSEliUmU3bTcyQnFIcHIwSjB5aktDNGtxNEtpX29CTWx1eThCZERLMjdLdDJzMlVPOUVDUWJSM2FfOG9XQUtVLTNrRWplYnh5REgyaHRhR3V4elNTR1dXQk9oeVE?oc=5",
+     "outlet": "lifePR",
+     "lang": "de",
+     "published": "2026-12-14T15:47:00+00:00"
+    },
+    {
+     "title": "Mercedes EQB: Sammelklage in den USA wegen Brandgefahr / Vier Urteile in Deutschland von Dr. Stoll & Sauer erstritten.",
+     "title_en": "Mercedes EQB: Sammelklage in den USA wegen Brandgefahr / Vier Urteile in Deutschland von Dr. Stoll & Sauer erstritten.",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMFlXYVY5VlhiUzBReVlOa3BSd3ZqWTA2dHd0S2tfTVdRZy1uRl9vNTNSTm5WcTc3NkhteU52djBPNG04R2M2bUIzMW1wTV9Lb3U0SFJwMlRaYUloQTl0WGc5Z3paNGtrSng0bmlxWVZQNk10Szl2Mzg1REhrNGZKQUZ3T2Z3SFFtdFRTd29LWEJPeG9tN1hIb1huc0JON1hmeE92UE5KSEwzU2liMTlGS3cySDdkSjZ5Y09MNEtaUzFqQkViSF9KT3U4TGQ2cmpScXZQYzVOaF8wUW45TlJzbGFQektSbXBVV2ZEdmNSZklBLTA?oc=5",
+     "outlet": "Anwalt.de",
+     "lang": "de",
+     "published": "2026-12-14T15:54:22+00:00"
+    },
+    {
+     "title": "Mercedes EQB: Sammelklage in den USA wegen Brandgefahr / Vier Urteile in Deutschland ...",
+     "title_en": "Mercedes EQB: Sammelklage in den USA wegen Brandgefahr / Vier Urteile in Deutschland ...",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93R1E0clVUZXhTZ1Ftbi1COVFIa2xGQTRoVHcyRFJFcWZ5eVRtaTRXRlVHdlZPSVliUjhpMjFCS1k0V0xUR2NFOGQ0ZTU2aGY2UjQ2SlRBLXA?oc=5",
+     "outlet": "Presseportal",
+     "lang": "de",
+     "published": "2026-12-14T16:04:36+00:00"
+    },
+    {
+     "title": "Mercedes-Benz EQB Battery Fire Risk Lawsuit in the US",
+     "title_en": "Mercedes-Benz EQB Battery Fire Risk Lawsuit in the US",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdU01UTZCZ3YxcmdFUi1Eb0pGQ2pzY1hTMTdyTHBJQ1hRYmt4enpULV9INDhwcGF1R29mLWhKWWQ0TXZJTzd5MWsyNDYzQjRfYkR5dTVOTFNKYk5rMFVidUNGclR6bEF1ZE9LTGt1UGZCX2hXbEJPVFNBOHJ2b29yVXJzLUxCUDJ5MWtRMzVMOVZrNXRDaE5ZX3U1bGV6QjIyc0xXYmJFaUFvOWNkWWZSQTQ5YmoyZ0UwWWh1cUh3?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "en",
+     "published": "2026-12-15T07:22:52+00:00"
     }
    ]
   },
