@@ -1,40 +1,172 @@
 {
- "generated": "2026-12-16T13:18:45+00:00",
- "count": 58,
+ "generated": "2026-12-16T19:06:37+00:00",
+ "count": 64,
  "incidents": [
   {
-   "id": 74,
-   "first_seen": "2026-12-16T13:00:06+00:00",
-   "last_seen": "2026-12-16T13:00:06+00:00",
-   "headline": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
-   "headline_orig": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
-   "lang": "en",
+   "id": 87,
+   "first_seen": "2026-12-16T18:13:00+00:00",
+   "last_seen": "2026-12-16T18:13:00+00:00",
+   "headline": "Tesla admet qu'un enfant a perdu la vie dans un accident survenu sous aide à la conduite autonome",
+   "headline_orig": "Tesla admet qu'un enfant a perdu la vie dans un accident survenu sous aide à la conduite autonome",
+   "lang": "fr",
    "category": "passenger EV",
    "primary_type": "crash (no fire reported)",
    "types": [
     "crash (no fire reported)"
    ],
    "make": "Tesla",
-   "model": "Model Y",
-   "country": "United States",
+   "model": "",
+   "country": "France",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 1,
    "sources": [
     {
-     "title": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
-     "title_en": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGVCcUhRcncwUkhwTW9KYklJdkU3dThsZ0pKcmFNOC02UkxXOV9qSGxubGRFMzlKd0pkS0RCeHR2YTZrTXE2T21OWldBNHpnanRZRWdjOU5Oa2pweXBCdjU1b3hXXzZ0bWw2c0RZT3R2Z0tlaHVZeklOUllYMUhrbG5ka2hMVERRanRGb3hpVHlGbzc3RjB5eGw2cmJSSXc1RFptZkQ2c1F5QlpSUjZDZnhrNlV0cUVwdm1kNkdn?oc=5",
-     "outlet": "KarloBag.eu",
-     "lang": "en",
-     "published": "2026-12-16T13:00:06+00:00"
-    },
+     "title": "Tesla admet qu'un enfant a perdu la vie dans un accident survenu sous aide à la conduite autonome",
+     "title_en": "Tesla admet qu'un enfant a perdu la vie dans un accident survenu sous aide à la conduite autonome",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlEwclcwb20yY3lSTG1oXzFoUVJycHZGUGR4c2gtcmJ0cDh6SmplR19LN2ZHOGJPUVEzRjV0Y3g0OUF1RDNuNnY0QVoxMnFYUF9fU1AwRU12WVdkeGphSW1pMW5fYkVpWWl6UE5iRktLYk51TlVUQXM1S0hxUVlxS2dXdnZ3UUMzSHR1X1JZc3JTYlo4WXZfN0IxLW5vTkE5ZjRQdEk3V0o3ZkU1djhz?oc=5",
+     "outlet": "Le Tribunal du Net",
+     "lang": "fr",
+     "published": "2026-12-16T18:13:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "first_seen": "2026-12-16T17:45:44+00:00",
+   "last_seen": "2026-12-16T17:45:44+00:00",
+   "headline": "Incêndio em garagem de edifício no Centro de Passo Fundo é controlado; carro híbrido fica destruído",
+   "headline_orig": "Incêndio em garagem de edifício no Centro de Passo Fundo é controlado; carro híbrido fica destruído",
+   "lang": "pt",
+   "category": "hybrid/PHEV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Brazil",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
     {
-     "title": "Tesla Autopilot bei tödlichem Model-Y-Unfall in Florida aktiv",
-     "title_en": "Tesla Autopilot bei tödlichem Model-Y-Unfall in Florida aktiv",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjBXQlFjN2NNbGFzZTNKdEVzV1ZOQjhTZTFvMXhkYmZ4b0VyLW13R3prZ3RYekRVZmJkeDFlN2tmNGdVd0lyVnRJV2k0ZG9iSlEzNi1FLVUyVW03VjBJUG5CYWRQYm9GWk9ERVpNWmRJUE5qYlhnVWVvSW9CRWhyY2RaQVhrSTZJNER0X0xtWDZuN0I4bVB1WmVQT3dXY2FVSUxwdlUya1Y4bW9KN2hxYnlCS1c4MU1MWlE?oc=5",
-     "outlet": "KarloBag.eu",
-     "lang": "de",
-     "published": "2026-12-16T13:00:06+00:00"
+     "title": "Incêndio em garagem de edifício no Centro de Passo Fundo é controlado; carro híbrido fica destruído",
+     "title_en": "Incêndio em garagem de edifício no Centro de Passo Fundo é controlado; carro híbrido fica destruído",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWDZFWlU3Vk5kZVBMaTBOQ19fQ0FnUGk5ZmpxdDBRRzJwTU1TSVh6XzQ0cEtwTEFDZ1NGMUJMX2N1SEpWa3FITWZGbGc0Q2U3R3psUkRnempxNmNwSzhnZ1dYaGstTmhieThNaW5ONXQ4RFpFekhtV3YxM0h4MlNzb2d4SUd6OHRybkl5RjA2MG16SXltN202bXYxQ2lEbUFCZVFVenpNM09zNTZsTzY0?oc=5",
+     "outlet": "Rádio Uirapuru",
+     "lang": "pt",
+     "published": "2026-12-16T17:45:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "first_seen": "2026-12-16T17:00:00+00:00",
+   "last_seen": "2026-12-16T17:00:00+00:00",
+   "headline": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
+   "headline_orig": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
+   "lang": "es",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "China",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
+     "title_en": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWJRTGFURVVkMlBVR1h6QTJlWk1hVDd5bVZSQmFTVVk5M0d4YXlXTnZQcHNvS2VPRjdlcWRDV2lEeEJEWGNuYlhxYjhfNTlLTERBYkFuVTdnNjN6aG9ySm85SzA5aGtwNFhwQVBuRGJsT2FPZHJtWHR1RWR1MXdWckNfZ0ZzdDJkVW5SUzVqN1o?oc=5",
+     "outlet": "Motor.es",
+     "lang": "es",
+     "published": "2026-12-16T17:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "first_seen": "2026-12-16T17:00:00+00:00",
+   "last_seen": "2026-12-16T17:00:00+00:00",
+   "headline": "Xe điện bốc cháy ở trạm sạc siêu nhanh",
+   "headline_orig": "Xe điện bốc cháy ở trạm sạc siêu nhanh",
+   "lang": "vi",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Vietnam",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Xe điện bốc cháy ở trạm sạc siêu nhanh",
+     "title_en": "Xe điện bốc cháy ở trạm sạc siêu nhanh",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JMWg2bC1VWFZndjdKYzU2ZGM4Y2l2N2FVdnh0V19fX3JveVFVVlFGN0NUYi1weHBOUS1pOWJFNlhMNm54UFRraUpyM3d4dlprb1FEcXRQUGwxdWpRb0Z1RVJCS3RFaE0wV2taelM1aDNteU11cE9qdVNxU1FZZw?oc=5",
+     "outlet": "VnExpress",
+     "lang": "vi",
+     "published": "2026-12-16T17:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "first_seen": "2026-12-16T15:24:54+00:00",
+   "last_seen": "2026-12-16T15:24:54+00:00",
+   "headline": "Tragedy in Prachuap Khiri Khan as three die in early morning EV road crash including two year old boy",
+   "headline_orig": "Tragedy in Prachuap Khiri Khan as three die in early morning EV road crash including two year old boy",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tragedy in Prachuap Khiri Khan as three die in early morning EV road crash including two year old boy",
+     "title_en": "Tragedy in Prachuap Khiri Khan as three die in early morning EV road crash including two year old boy",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcHQtR3YwcVF5OC1BZjVuRnVnY1kwUktxeGtTaDZ1N1EyMFJ0Q0JCS0g4eDNXYmg3Rlh4OW5xNFJnVTRUVDhEY2xYcjNDcW9kcFJNRHZJdnpvOVgtb0dIZXFid1diOXpYM0NKSWFKdDBTb0ZPZHcxcWFhMTZMYURQQmQ0QV9YTklBWVFJSGNOaHd2Y19FdUdINTNFR3B2b0N2QmNuenpLQS1SZ2VLejUzTUNCZnRteUdsRktDSXMtV0pieUtEekJEYzNPcjF3SW9jSGNZQmh4Wjc2UURwdXRKNzZORTZkV18zVHd3dThMR20yTFlwOUE?oc=5",
+     "outlet": "Thai Examiner",
+     "lang": "en",
+     "published": "2026-12-16T15:24:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "first_seen": "2026-12-16T13:45:00+00:00",
+   "last_seen": "2026-12-16T13:45:00+00:00",
+   "headline": "Paura alla colonnina Flash Charging: BYD prende fuoco durante la ricarica [VIDEO]",
+   "headline_orig": "Paura alla colonnina Flash Charging: BYD prende fuoco durante la ricarica [VIDEO]",
+   "lang": "it",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Italy",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Paura alla colonnina Flash Charging: BYD prende fuoco durante la ricarica [VIDEO]",
+     "title_en": "Paura alla colonnina Flash Charging: BYD prende fuoco durante la ricarica [VIDEO]",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0F5OFQ3VlpJOXNZeEN5TnpWZjZpTFJDdjVUOGU3UzFIR2V5cmNRS1RBYjQwUTl3c0ctb3Y1bTllQmEwR0JLZzl1djVBVEIyT0s1T3AyYTN6STFzVGF2SkxVMENpYlBnV05yai1kUGFXRmlRR3RCMWFULWRYQmdnbFU2cVRZWDhPTzBLNER0N19IMnZVTlVNV2RlTnlNbG9rWkR1cXdHaklEOEk?oc=5",
+     "outlet": "Everyeye Auto",
+     "lang": "it",
+     "published": "2026-12-16T13:45:00+00:00"
     }
    ]
   },
@@ -69,7 +201,7 @@
   {
    "id": 81,
    "first_seen": "2026-12-16T12:41:00+00:00",
-   "last_seen": "2026-12-16T12:41:00+00:00",
+   "last_seen": "2026-12-16T12:47:39+00:00",
    "headline": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
    "headline_orig": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
    "lang": "id",
@@ -82,7 +214,7 @@
    "model": "",
    "country": "Indonesia",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 4,
    "sources": [
     {
      "title": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
@@ -91,6 +223,30 @@
      "outlet": "Kompas.com",
      "lang": "id",
      "published": "2026-12-16T12:41:00+00:00"
+    },
+    {
+     "title": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik Halaman 3",
+     "title_en": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik Halaman 3",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZE5DcVBINlZoQ1RyaWlMc1dKS1FvVl9ZQWpKM0lPS2tOTkpvUGtQZFM5bmdhZmRfM3g1aTlJMHR4OEFUN0FzZEg2QWF1WnYzYnV5bjA1LW5pU1hZbWZCQUJEWG1XWGh1LUd4MndDdWgwdU81WDBITUNrRmphVTRrUDFIQWdDdlBGYW5QdVpsTVlGSEw1WDc0YzliVFNWblRzMFQ2Q1VjTU1nMHRnX0dyZlJMY2tYZmZNZHY1N0FPdWNsR1Ewa2UwYg?oc=5",
+     "outlet": "Kompas.com",
+     "lang": "id",
+     "published": "2026-12-16T12:47:39+00:00"
+    },
+    {
+     "title": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik Halaman 2",
+     "title_en": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik Halaman 2",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWW9JSVRVWVptYllBUnNKNkRkYy0zdVNzQ3BfYndxb2I1bFlSUzRNSFdXZnhuZG1LQkctbFFUblhjTTlkczBFTnFJdWRaSEF4RnYtWDlhM0wzbGl5SWc4WXRRek5zQkZfSFF2RFVLdkpYRUJwSEhWdVo1dW5fQlQySlJfbWRka1JJcTF2dUU3NkFJeFJsTGVSdE5Ic0N0VmlWVTV5S1Nqd2RsaS05OUxGeGFFU1JjVnBjQXhYU0pCdXRLdlJlb05xYw?oc=5",
+     "outlet": "Kompas.com",
+     "lang": "id",
+     "published": "2026-12-16T12:47:39+00:00"
+    },
+    {
+     "title": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik Halaman 1",
+     "title_en": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik Halaman 1",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0pmVV9SQzZxTm9DQ3RkbE55YWQ3MFJTS2FRd1NHTGpOal8wZGVfR284bUs1RGdEdHlqUVNOSVg0MXdFLXgyYXdFUHlySkhxNElQN1ZFdGszazlPUVNKMFVwUWFMaXBxVHl5Z1FlckEzNks2RzlpMVhCUDVYcndFN0NFMWpNTzNJbkhSYWtjNnlDWHNKenVONnZPcFFQdTNnd3hDckZwR2FvY1oyb0lSS1M2WC0zVzl0VTRQZ2tKZDJoekFCM3l4cg?oc=5",
+     "outlet": "Kompas.com",
+     "lang": "id",
+     "published": "2026-12-16T12:47:39+00:00"
     }
    ]
   },
@@ -411,22 +567,23 @@
    ]
   },
   {
-   "id": 64,
+   "id": 90,
    "first_seen": "2026-12-16T04:42:00+00:00",
-   "last_seen": "2026-12-16T04:42:00+00:00",
+   "last_seen": "2026-12-16T17:41:42+00:00",
    "headline": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "headline_orig": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "lang": "en",
    "category": "passenger EV",
    "primary_type": "fire while charging",
    "types": [
-    "fire while charging"
+    "fire while charging",
+    "fire (unspecified)"
    ],
    "make": "BYD",
-   "model": "",
-   "country": "United States",
+   "model": "SEAL",
+   "country": "China",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 9,
    "sources": [
     {
      "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
@@ -435,6 +592,70 @@
      "outlet": "CarNewsChina.com",
      "lang": "en",
      "published": "2026-12-16T04:42:00+00:00"
+    },
+    {
+     "title": "BYD Seal 06 Diduga Terbakar saat Isi Daya di Stasiun Flash Charging",
+     "title_en": "BYD Seal 06 Diduga Terbakar saat Isi Daya di Stasiun Flash Charging",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaUlkenYxT2k4b0d5NkdJM3IwLWplVE9JcEx6LWJXTWZsLXBDSkdoTXpBS0VYZTR3OE9RdlpLdGVCSElIOG1Pb2dxYUtRdUJ0TlczS01KejJRLXpZUWNqZjRXb2lRSjNuVEZZUjAxeF9OVTluN2JjZWtVNGl2WEY5Q00teHNqT01vUWNTdGhNa29yU1Y1TWZodG1uZTZobWp5ajRBY3lMOW9CZ0pkeUpB?oc=5",
+     "outlet": "OWRITE",
+     "lang": "id",
+     "published": "2026-12-16T11:18:21+00:00"
+    },
+    {
+     "title": "Carro da BYD pega fogo durante recarga Flash Charging na China",
+     "title_en": "Carro da BYD pega fogo durante recarga Flash Charging na China",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnBzMkxZU0c1cXA5R1ZNWW5IMzF6d0xETnktcG5YUXNzOGplc1d0aDhnbmRBdThONFByTS0xS25ZN3JHWjNYWkVlNElzd1ptejYwRlZ3b09IVGRHbFVDdmRPLUJJQWNTWlZRdExhWGNKQm84T2Y3MThqY0ZMaTVyYVZTclIzUQ?oc=5",
+     "outlet": "EpicGeek",
+     "lang": "pt",
+     "published": "2026-12-16T15:09:00+00:00"
+    },
+    {
+     "title": "Carro elétrico da BYD pega fogo durante recarga ultrarrápida na China",
+     "title_en": "Carro elétrico da BYD pega fogo durante recarga ultrarrápida na China",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUFwVUlXU3lKejJLWlNwcnpDMjRmdEN4Q1FJbHZ3Rl9KR2YxN01SaVc4UWVpNVVXa1NXTTNmMGJjTThRYlVPdUNnWVMwR2FvTG4ybzBwQ0R6MTFXa1VnUU8wRGhEampnbjRJMVgxLWw2TjZHVjNtZmxCRGpYbUh4cGc0MFl1aUg5ZUtLYmlUelRoY0NQeTZ6Ry05VEVmdkRReVd4bmcwZnRCX1UxcW4xbm1IVjlqX0hDQXZZ?oc=5",
+     "outlet": "Jornal Opção",
+     "lang": "pt",
+     "published": "2026-12-16T16:26:00+00:00"
+    },
+    {
+     "title": "Carro elétrico da BYD pega fogo durante carregamento ultrarrápido na China",
+     "title_en": "Carro elétrico da BYD pega fogo durante carregamento ultrarrápido na China",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdzlGNUV2NlZlbktLZEFnZ01MQ1dyMEIxVkZ0ZnBSVTJCVVZBOURmSnVUc0NnUTNFV3ZWd19ock5HWW4xeWoyZjIyX2lvZGdleWNrb3VOSG1wUEM1Q3FYQk5jdFhDUmtvcEd6NV9ScWppcFgtQ0NtQUFQckw0VkFTUXpFTmlSUHdaXzU5UGVpb1NFZTh3ODkzNV83UlE2YW44ekJhMnZZS3c5UU5aQ1d6aFRFa3ZMeHZHWEFJeG5LY3ZlbUt3X3BlR3A1Ni1fcVJoSWNKbC1CSTBzRjNBbEHSAewBQVVfeXFMTjhuSktfOE04YUlZUVk4WlhaVFhzeklSLUwzckcxZ1VDX0ZWQmhHSlZhTU1tRVV1TW44eklGSm93QjVXVVBmeE1IdWlXeW11ekNtS041amhJelhrSDZtTjVqZ2V4NVA5alh2QU1WeWtqVF9uRWc0RWE4Y2c3TWtLMkItREJTVXU4djBEU2NxeWEzN1ZuTFlpd0JoZmk0NlQybWpydE9xVm5oZ0cxTHhaLUx2N0I1VGFLT1h6RWlrRWhOUlczQnBuQlVER05KdHhzbHFHd1REN3pKbXFscmJxcFdMNDFCX0dWb3VxMzg?oc=5",
+     "outlet": "Autoesporte",
+     "lang": "pt",
+     "published": "2026-12-16T16:26:22+00:00"
+    },
+    {
+     "title": "BYD pega fogo durante recarga ultrarrápida; tecnologia já é utilizada no Brasil",
+     "title_en": "BYD pega fogo durante recarga ultrarrápida; tecnologia já é utilizada no Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaFFvTlpRLUo4eEZyYk40M1FDMHZ5R3pCcnJYQjRmSnd0Z2NJc3hNMnRBal9yWGdsZUI2TTBXaUJlNGVFTDVzZ0NCdDJUTVJMekJ6dzV0TkdiZENfekU0RWU2anJmZ0VPdXZmUDFvSFlSamREeHVmVGYyZHRVZWZmRjNZa0hQUUszSjJSSGdoUG9wRzFEYnFOelplRlBKRU5hUDNOMmVpd3Z5SnNEdV8tUk9pQjNIdE5RdGNKRzhrM1g4SHlRODFaVzJRZzF3WkhhWUVfcjBYY1Uwd0nSAeABQVVfeXFMUGd3U3c1c2ZFOElYdUxwZkI5Q0pqWVJqSGw2YnFwN0xwZExYUEl3dS1pWm1tNDdsU095a19ubklTSXlTUDc5TXVueWxSMXRYN01CNGl4YjdWQlhQeFlBaDZHTVFkMFNtaXAyNFAwTGc2cjV5eHFrQzRVeDlCQWlTSE80dXJsZDh1R0Zac3VnS2lHTVY4M25qMGtqdUVsejBGZUY5U1JDYmF1ek9UQlYtZzJnZWRWNk55UGhQcWdJV1UtMW9XamM3VEVnOXJLUXhjVVNyX0VoWlBhcHFiUUdyQzc?oc=5",
+     "outlet": "Estadão",
+     "lang": "pt",
+     "published": "2026-12-16T16:51:15+00:00"
+    },
+    {
+     "title": "BYD pega fogo durante recarga ultrarrápida na China",
+     "title_en": "BYD pega fogo durante recarga ultrarrápida na China",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdXRNdFpUaUZZSFM5VGU2RWhoSDB0WDVTc05PeUhpaVdoN3BfWF8wU09PSDF6QmJndFdDT04tbFhDbWxGRDRsQnhSRVlJUGVJdVVKNFQ3b2JMd0V0dmk0Vk5YMlEwU0J0NkxDdl9rZURELUlnVzBDM3U1NlRQc2RPVVV0Sy1jT0ZSXzJGU2x0M2tOSFdKVkhaZjV0Y0laejdLOG9mZUw1RHgwOE1JNUFKSERuc0dmYzFCbzJ6WE1QNVl1dExKRHY4eGwwMmFMYUs4aGNmQXlDSGdLT0RfelJOajVteXpBQQ?oc=5",
+     "outlet": "Estadão",
+     "lang": "pt",
+     "published": "2026-12-16T16:58:59+00:00"
+    },
+    {
+     "title": "Incêndio atinge carro elétrico da BYD durante recarga ultrarrápida na China",
+     "title_en": "Incêndio atinge carro elétrico da BYD durante recarga ultrarrápida na China",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIQ2oxLVFRNGxJQ2hRMzdhSDhPU3RrNERhdE9ISXNPamQ4d3JSeUxGUE05ZFlRTnB1N0cxQzZ5M05ObXNrUUlpQzlSbng5Q0hzQ2x6cFp4bk1ES3JPb0FvZktKT182ajdrbHlKVmlwV3NPVnpGaDIza25sOTc?oc=5",
+     "outlet": "Jornal Metropolitan",
+     "lang": "pt",
+     "published": "2026-12-16T17:21:34+00:00"
+    },
+    {
+     "title": "Sedã elétrico BYD Seal 06 pega fogo durante recarga ultrarrápida na China e acende alerta sobre estresse térmico em baterias de megawatt",
+     "title_en": "Sedã elétrico BYD Seal 06 pega fogo durante recarga ultrarrápida na China e acende alerta sobre estresse térmico em baterias de megawatt",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0Sk5RTGJYUlhNZmg3djFDaGd1dWFBSG9yU1plY0RTTjhaY0JqNnE1TGFHeVZWeVdyVmcyQmhtODFNWldkOFhhUElPcFF5bXpqZ2VGcFhWbjBaSkRTY0xqVUlFc1kxbU5QN2ZwbmlDeHZEdHl4WG04?oc=5",
+     "outlet": "www.brasileirao.com.br",
+     "lang": "pt",
+     "published": "2026-12-16T17:41:42+00:00"
     }
    ]
   },
@@ -579,6 +800,96 @@
      "outlet": "BILD",
      "lang": "de",
      "published": "2026-12-15T15:56:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "first_seen": "2026-12-15T15:35:05+00:00",
+   "last_seen": "2026-12-16T17:45:00+00:00",
+   "headline": "Tesla reported an active driver-assistance system before fatal crash in Florida — Electrek",
+   "headline_orig": "Tesla reported an active driver-assistance system before fatal crash in Florida — Electrek",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [],
+   "make": "Tesla",
+   "model": "Model Y",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 9,
+   "sources": [
+    {
+     "title": "Tesla reported an active driver-assistance system before fatal crash in Florida — Electrek",
+     "title_en": "Tesla reported an active driver-assistance system before fatal crash in Florida — Electrek",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc1dEMDhyZk5RUi1aV0JoeWFQazJwQ1dybDJLV24wX0V3NVp4SDJFNDFLRWtRNjN4YUNqZkRvQmJDM1VZTVFZb2U2RkpuNGpubXVwS25hc09oVzFYWk1kVFdXVnozM01qVkFLMnRyMWlQSFhkMHBXNS14NDk2dGkxRG5heGZsTGEtN29HSnBWQmNGbzJTX2xOSTdoMnQzM0Q0LVNISldLWEdacjY5Z3BlZTUzcENVVTNjZXlISzlLYzJsY0t4UTFj?oc=5",
+     "outlet": "UA.NEWS",
+     "lang": "en",
+     "published": "2026-12-15T15:35:05+00:00"
+    },
+    {
+     "title": "Tesla Autopilot Engaged in Fatal Florida Crash, NHTSA Filing Shows",
+     "title_en": "Tesla Autopilot Engaged in Fatal Florida Crash, NHTSA Filing Shows",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlU5d000Z0NwRWhBSkhvRVNieGxOaTdrLVRLUXcwNGZhbnlPRTI0RFpreHpOY1BKZmJQT3ZmRWEySmVhSEREZlptaWx6M3ZUWVhrNGJkc3IwWDlGOWRyQ084M3BJenFTeUtkM1NVSWJKXzNSUGhGSTVLdUN2dnhTdXQ1WnRmVWdFdmV4dmU4eVFHell0WFZ5cFRQRzlpWmg5OXEzdUd5bElidjZt?oc=5",
+     "outlet": "Dosya Haber",
+     "lang": "en",
+     "published": "2026-12-15T15:42:49+00:00"
+    },
+    {
+     "title": "Tesla Filing Puts Autopilot or FSD On Before Crash That Killed Boy, 12",
+     "title_en": "Tesla Filing Puts Autopilot or FSD On Before Crash That Killed Boy, 12",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVBlXzgtekVNMXdKcVNCdVN4ZmMtYVE0T1lBSlNKblFlamo4ZW1BVGVZckFCMGJNYThrT0p3dTIxX0s0bl9CTE42STJaQjEyOXZfREt3dnp0dFhIM21CZVVfaEpOZXpYREZtUTNGSlVPeXRUZDc0SzdXUTloNXJIOU9CMklSVC1rN21sOTdPbnpKRHpvRmFmWXdJcw?oc=5",
+     "outlet": "EVXL.co",
+     "lang": "en",
+     "published": "2026-12-16T11:15:00+00:00"
+    },
+    {
+     "title": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
+     "title_en": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGVCcUhRcncwUkhwTW9KYklJdkU3dThsZ0pKcmFNOC02UkxXOV9qSGxubGRFMzlKd0pkS0RCeHR2YTZrTXE2T21OWldBNHpnanRZRWdjOU5Oa2pweXBCdjU1b3hXXzZ0bWw2c0RZT3R2Z0tlaHVZeklOUllYMUhrbG5ka2hMVERRanRGb3hpVHlGbzc3RjB5eGw2cmJSSXc1RFptZkQ2c1F5QlpSUjZDZnhrNlV0cUVwdm1kNkdn?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "en",
+     "published": "2026-12-16T13:00:06+00:00"
+    },
+    {
+     "title": "Tesla Autopilot bei tödlichem Model-Y-Unfall in Florida aktiv",
+     "title_en": "Tesla Autopilot bei tödlichem Model-Y-Unfall in Florida aktiv",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjBXQlFjN2NNbGFzZTNKdEVzV1ZOQjhTZTFvMXhkYmZ4b0VyLW13R3prZ3RYekRVZmJkeDFlN2tmNGdVd0lyVnRJV2k0ZG9iSlEzNi1FLVUyVW03VjBJUG5CYWRQYm9GWk9ERVpNWmRJUE5qYlhnVWVvSW9CRWhyY2RaQVhrSTZJNER0X0xtWDZuN0I4bVB1WmVQT3dXY2FVSUxwdlUya1Y4bW9KN2hxYnlCS1c4MU1MWlE?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "de",
+     "published": "2026-12-16T13:00:06+00:00"
+    },
+    {
+     "title": "Tesla Reports Driver Assistance Active in Fatal Florida Crash",
+     "title_en": "Tesla Reports Driver Assistance Active in Fatal Florida Crash",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jVnlLSU9lTHdMaVBPVjhySmFnR2xDSHVGdEFkbWZSTE5QcFpGMHR2Y0lzR0gwaUZHMG02TUl0c0w2TnVpdFFHa0FzQ25RdXdmMDNYNXl5RUZZVDVhQ1MtdFBYbTZKWVU?oc=5",
+     "outlet": "Peradaban.id",
+     "lang": "en",
+     "published": "2026-12-16T13:43:16+00:00"
+    },
+    {
+     "title": "Tesla Crash Report Raises Safety Questions After Florida Fatality",
+     "title_en": "Tesla Crash Report Raises Safety Questions After Florida Fatality",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wbG1iOHlYMXRIN2ZDRHNOU2NndFZEU0ExTjl2S0k0cUk2LTc5S2hyYk13UUpwZm1KOW1ZcDZBdl95RHZseXJnckMzU2pqX0gwQ21WQmstX2FzX0RsNDlLVDVBMUtnaTJ1MGhUcUdtZ2g?oc=5",
+     "outlet": "Demokratis.co.id",
+     "lang": "en",
+     "published": "2026-12-16T13:44:48+00:00"
+    },
+    {
+     "title": "Tesla Crash Report Reveals Driver Assist Before Fatal Florida Collision",
+     "title_en": "Tesla Crash Report Reveals Driver Assist Before Fatal Florida Collision",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQcFhBRml0Tjc5azVuS2FMT1JPWEUyR3dpZGJBQXVZTTktNWhkdzBOUWo0cmV1ejZxRGc3WWllRGRCLVFuOUFxNFNrN3EzejlvVUR5Z3R4U2VwcGRLUGRvZnExM2tZclg0Y2tQZmxqRzRianM?oc=5",
+     "outlet": "BeritaJejaring.co.id",
+     "lang": "en",
+     "published": "2026-12-16T13:47:34+00:00"
+    },
+    {
+     "title": "Tesla Logged Driver Assist On in Fatal Florida Crash, Details Redacted",
+     "title_en": "Tesla Logged Driver Assist On in Fatal Florida Crash, Details Redacted",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcmRCTnVobWNHbjVZWW9Bb3dncVRuOFNJWnZsYi1FSGlqenAtWWZoZ2RPbElfakQ0anBMRjJiNU1fbUxRTjZsRTdYcjJ3NV9QQWt0ZVhvTGJYV2h2ZjZPdFpwQ1UyNm9WVjBOMVhGbS1lM1MwUDBQYkg4SjctczN4elBCMjdISGJEY1hTXzlMamcxMlhTUVpEdjhR?oc=5",
+     "outlet": "EVXL.co",
+     "lang": "en",
+     "published": "2026-12-16T17:45:00+00:00"
     }
    ]
   },
