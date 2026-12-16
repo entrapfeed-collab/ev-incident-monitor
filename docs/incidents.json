@@ -1,24 +1,66 @@
 {
- "generated": "2026-12-15T19:44:58+00:00",
- "count": 42,
+ "generated": "2026-12-16T01:34:09+00:00",
+ "count": 43,
  "incidents": [
+  {
+   "id": 62,
+   "first_seen": "2026-12-15T21:32:04+00:00",
+   "last_seen": "2026-12-16T01:00:24+00:00",
+   "headline": "Electric vehicle catches fire at charging station in South Philadelphia",
+   "headline_orig": "Electric vehicle catches fire at charging station in South Philadelphia",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 3,
+   "sources": [
+    {
+     "title": "Electric vehicle catches fire at charging station in South Philadelphia",
+     "title_en": "Electric vehicle catches fire at charging station in South Philadelphia",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkhKVWx0RHRrSHZhVkV1UVhZSHhjdUNlVmllY2V1S2xWSjVaaDBmc3ZRN2lLcEpzN2E4d0IyQmZmX2R5S29wOUtMU09lN1lRbGZ3ckdHeElJMFhLc0taNkdVZGplZFpCOWowaXVvY0gyempaMFFEQW81QjNzdnZPc01QOFdIZkZsUm9jcnFEbVhBbl9aR1FmX1UxdWdLd9IBowFBVV95cUxNRzFGUkpfX21aWWpJVVVMTjRWQ0ZvZk1FSGkyY3c0SHdqLTRHQUQwR1ZBMEZwTXNwemFkWGxONGRBb1BvOUF1VTBvamdOdHdRbG1ZbFFxcEN6VFBjM1JMY1p0X1cxUVFLMXRCTnl0dVo3WEdNZTJ0NUwzV2tUSUhnenBBeHdwUkNIRGRrS1plbWxZZWhMUGNzY1RZVENFQjQ1SDJr?oc=5",
+     "outlet": "6abc Philadelphia",
+     "lang": "en",
+     "published": "2026-12-15T21:32:04+00:00"
+    },
+    {
+     "title": "Electric truck fire shuts down charging stations in South Philadelphia",
+     "title_en": "Electric truck fire shuts down charging stations in South Philadelphia",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGdKYjRlS2RZZFljS3lFcWxnczVidzl5V25wTVY4ZFBJNV9CYWszR3FOYnBsaEZhV08tM0hVSFp3XzZRQWQwM1RoZThqaERuaDc0cVNvSzZNVktqLWdiMDlnZzlHMm9vS0dsbDJCa19qc1huYmYwWXVaY0hRWUx3SjgzRF9ic2ZqVzNvdF9wSGh6M1ltaFd4dkF30gGfAUFVX3lxTE5uTUstMXUyMERQcHZnVkkyR3hHMTBzSy1KMWxLYmlGczBwRnJfTUZoUTV0WUVlYmhlX1h0NEZqZmMxRU1BRFJfTUlrSFVyMnpOaF9HZk1WTFB2VmxjejZfTEo2MUpzdGFWS0d0ZmNpVk9RVHBQXzJjNnZuSFBfVk4zWG42WkZTeWkwMWxaQUc0TmV3N1FNMGV4blY4R0FQOA?oc=5",
+     "outlet": "FOX 29 Philadelphia",
+     "lang": "en",
+     "published": "2026-12-15T22:27:29+00:00"
+    },
+    {
+     "title": "Electric pickup truck catches fire at South Philadelphia charging station",
+     "title_en": "Electric pickup truck catches fire at South Philadelphia charging station",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcktaa1lwbzVoTDRzb3BxbzdkNFViMF9xZmxpZUdab3BablE3bGZjNER2UUxCVW0xdEI5Z0g4SnRkUThpR0FxTkZjNzh6ekpzNjNYNmV6Uy02czd6N3BOeWZoTzNKTXpEanFyc2NZczFFQ2xyODRvSHlZb1U0ZTBDQmczNUlSME5XN0wwb0NnZHY3NEdpdklPclF6aFhHZw?oc=5",
+     "outlet": "CBS News",
+     "lang": "en",
+     "published": "2026-12-16T01:00:24+00:00"
+    }
+   ]
+  },
   {
    "id": 53,
    "first_seen": "2026-12-15T16:39:05+00:00",
-   "last_seen": "2026-12-15T16:39:05+00:00",
+   "last_seen": "2026-12-15T20:13:47+00:00",
    "headline": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
    "headline_orig": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
    "lang": "en",
    "category": "passenger EV",
    "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)"
-   ],
+   "types": [],
    "make": "Tesla",
    "model": "",
-   "country": "United States",
+   "country": "France",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
@@ -27,6 +69,14 @@
      "outlet": "MLQ.ai",
      "lang": "en",
      "published": "2026-12-15T16:39:05+00:00"
+    },
+    {
+     "title": "Tesla reconnaît qu'un enfant de 12 ans est mort dans un accident sous aide à la conduite autonome",
+     "title_en": "Tesla reconnaît qu'un enfant de 12 ans est mort dans un accident sous aide à la conduite autonome",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmFNbGo5cGl5d3ZfWmdnVFpLNXpIWGI3NjhScmdhMUNZeU8zNjd3NVNIenNzd3AteVNPdTgwX3oycldUN1dIWlhvOTdQMzh2dUtGWHV6cUFxbk9ERXNiYlZJOGp0em1HYzJOSkVHOW1PazhwQmxndV85blUyaW01YkdaaHByeXhzeTNkaWlHaDUzU3RWYzBZZlh4UHdFcnI4ZGtjNG44QW5NMk1oeDMxM2twMmNIZkFkLUJxbkxmWldxcUlYc1RLdXdoZ2laazNJUUlTMV9wRGxmQjBJ?oc=5",
+     "outlet": "Frandroid",
+     "lang": "fr",
+     "published": "2026-12-15T20:13:47+00:00"
     }
    ]
   },
