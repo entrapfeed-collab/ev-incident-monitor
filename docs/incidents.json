@@ -1,11 +1,123 @@
 {
- "generated": "2026-12-16T01:34:09+00:00",
- "count": 43,
+ "generated": "2026-12-16T07:21:11+00:00",
+ "count": 46,
  "incidents": [
+  {
+   "id": 71,
+   "first_seen": "2026-12-16T06:44:21+00:00",
+   "last_seen": "2026-12-16T06:44:21+00:00",
+   "headline": "Membuka penutup lubang got menyebabkan sebuah bus listrik terbakar; diperlukan peninjauan infrastruktur.",
+   "headline_orig": "Membuka penutup lubang got menyebabkan sebuah bus listrik terbakar; diperlukan peninjauan infrastruktur.",
+   "lang": "id",
+   "category": "bus",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Membuka penutup lubang got menyebabkan sebuah bus listrik terbakar; diperlukan peninjauan infrastruktur.",
+     "title_en": "Membuka penutup lubang got menyebabkan sebuah bus listrik terbakar; diperlukan peninjauan infrastruktur.",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3FTa3VOVUFWOVlFRTNUWXgzSHBqYzdXQ0FwTGlJeEw4M1hhX1Jxb0E4S0V0SU1LZDFaeGdnZHFJQnlKSXIwVzFZLXh3V05WcTNYX2xsVEZjM3ZUSzljd0JqdUs3SkJtb2ZiVVRWZG5CVVp0MGQzR0FWSXc1WllGeXJ3ZWlqY0lla2pHNjlB?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "id",
+     "published": "2026-12-16T06:44:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "first_seen": "2026-12-16T05:30:08+00:00",
+   "last_seen": "2026-12-16T05:30:08+00:00",
+   "headline": "Elektrobus brennt lichterloh – auf erster Fahrt",
+   "headline_orig": "Elektrobus brennt lichterloh – auf erster Fahrt",
+   "lang": "de",
+   "category": "bus",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Elektrobus brennt lichterloh – auf erster Fahrt",
+     "title_en": "Elektrobus brennt lichterloh – auf erster Fahrt",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0htWXp0UjR3b3pjdmFYdzlBSW02TkJCdi1nbFJJc0dHNnRIQ1EwTEx1cm94YTRqcWg2Mm9CNFJkRnVIN1BzQWpfQUtZR3JJNHpNdEZJbVNxN2lzMGZoMTJkMl9Tb0hTUy1EeDBFY2RoQ0FxVjl1UVJ0Yk5rd1lLSVdHb0pPTXd2cEtkR3I4SlRqSFFMajR4eHRWX2lMQ3pIZ3FyMmJnaGlwVVBNZTBvbGhQdXUtUzRVbjVnNg?oc=5",
+     "outlet": "T-Online",
+     "lang": "de",
+     "published": "2026-12-16T05:30:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "first_seen": "2026-12-16T04:42:00+00:00",
+   "last_seen": "2026-12-16T04:42:00+00:00",
+   "headline": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
+   "headline_orig": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
+     "title_en": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSU8yOTBZTE94enJ4azVJZHZjX0prY0tDRzdWcFEtU0o4V1dSMEdfQldPNkl4VEdqcXB5T0paVzhfT3hqUDBZLU9sZENmaU5DU1UyUTlFeXNuYVJ2bVYwWjZGWUI3czFSTXhMcU1mUERiSU45NFNjTjZKNEhlUHNqUDdlYkhoZTRHLXRCcWMzWkY0WE11TWFTYWJGMmRtTkRYTDloME5xM1o1Zi1UcjlBbkhZOGJjbUVESFR1cUFR?oc=5",
+     "outlet": "CarNewsChina.com",
+     "lang": "en",
+     "published": "2026-12-16T04:42:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "first_seen": "2026-12-16T03:00:00+00:00",
+   "last_seen": "2026-12-16T03:00:00+00:00",
+   "headline": "Bad Rappenau: Zwei Jahre Bewährung für Tesla-Brandstifter",
+   "headline_orig": "Bad Rappenau: Zwei Jahre Bewährung für Tesla-Brandstifter",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Bad Rappenau: Zwei Jahre Bewährung für Tesla-Brandstifter",
+     "title_en": "Bad Rappenau: Zwei Jahre Bewährung für Tesla-Brandstifter",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlNtYndmdzlhSWxvOV9CbHFkYmFmbE80TlQwMlBLcUxDM1o4RU02a1d6N0JSZUFYa0N6T3plcW4yTmRjUG5tcG12a3JvbGU0TVAwdW5xSFNpcFZyajlVSGx5WGs0TVVwYmJXQ0ZhdzZYTFFSOENHbnROcS1zQkMyZ0VReE9KZE44UjU1N0g0TUxySFlCTHhRc0FucTZuQzFab3B2WVNLdUI4bFF4TlVzMU9VOElFWWdnLV9ienp3THZQblVPVGJ3djJ2TQ?oc=5",
+     "outlet": "Rhein-Neckar-Zeitung",
+     "lang": "de",
+     "published": "2026-12-16T03:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": 62,
    "first_seen": "2026-12-15T21:32:04+00:00",
-   "last_seen": "2026-12-16T01:00:24+00:00",
+   "last_seen": "2026-12-16T03:22:29+00:00",
    "headline": "Electric vehicle catches fire at charging station in South Philadelphia",
    "headline_orig": "Electric vehicle catches fire at charging station in South Philadelphia",
    "lang": "en",
@@ -18,7 +130,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 4,
    "sources": [
     {
      "title": "Electric vehicle catches fire at charging station in South Philadelphia",
@@ -43,40 +155,14 @@
      "outlet": "CBS News",
      "lang": "en",
      "published": "2026-12-16T01:00:24+00:00"
-    }
-   ]
-  },
-  {
-   "id": 53,
-   "first_seen": "2026-12-15T16:39:05+00:00",
-   "last_seen": "2026-12-15T20:13:47+00:00",
-   "headline": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
-   "headline_orig": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [],
-   "make": "Tesla",
-   "model": "",
-   "country": "France",
-   "suppression": [],
-   "n_reports": 2,
-   "sources": [
-    {
-     "title": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
-     "title_en": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzNJTklKanNHNjJLOXNLVW9TenpSWThvRVFWbEk1blh5ckctVVJ3aEJycGd3Y0NiM0tWQThHUl94dk5qRThDelljZGdVZHBFVmx2Y3NSUmtUZ2Vic2pvWUJOWkhfejlhWmJiNWlhc1RHTHo0S0tIbFg4MkNfWlc3UDhjWTJWdnRVUUVlWjE0c3J6alNCR3hKai13?oc=5",
-     "outlet": "MLQ.ai",
-     "lang": "en",
-     "published": "2026-12-15T16:39:05+00:00"
     },
     {
-     "title": "Tesla reconnaît qu'un enfant de 12 ans est mort dans un accident sous aide à la conduite autonome",
-     "title_en": "Tesla reconnaît qu'un enfant de 12 ans est mort dans un accident sous aide à la conduite autonome",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmFNbGo5cGl5d3ZfWmdnVFpLNXpIWGI3NjhScmdhMUNZeU8zNjd3NVNIenNzd3AteVNPdTgwX3oycldUN1dIWlhvOTdQMzh2dUtGWHV6cUFxbk9ERXNiYlZJOGp0em1HYzJOSkVHOW1PazhwQmxndV85blUyaW01YkdaaHByeXhzeTNkaWlHaDUzU3RWYzBZZlh4UHdFcnI4ZGtjNG44QW5NMk1oeDMxM2twMmNIZkFkLUJxbkxmWldxcUlYc1RLdXdoZ2laazNJUUlTMV9wRGxmQjBJ?oc=5",
-     "outlet": "Frandroid",
-     "lang": "fr",
-     "published": "2026-12-15T20:13:47+00:00"
+     "title": "Electric truck catches fire with driver inside at charging station in South Philadelphia",
+     "title_en": "Electric truck catches fire with driver inside at charging station in South Philadelphia",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zZUFXUjl2OHFnc3dmTndmZnZTdmZycWtQTGdvdEIwQVQwXzJKVzhwSlpWOFd1a1ZCOHJhb0p1ekJ2c2pmQl9lU251cXVEN0Y4ejlUZ1dPdUtpbVcz0gFiQVVfeXFMTnpkMS0xcGxqQ1Z5cDMtSmlaOHYtSS1mUHd4akJmWjk5b1lGU2hhVHdxWXR3OHVIemtITVJscWhpMGtEUm9OUERaS1JwY21SbGxhZG9yTWhvOFpKTHJkM2xGbHc?oc=5",
+     "outlet": "FOX 29 Philadelphia",
+     "lang": "en",
+     "published": "2026-12-16T03:22:29+00:00"
     }
    ]
   },
@@ -189,42 +275,6 @@
      "outlet": "Bursada Bugün",
      "lang": "tr",
      "published": "2026-12-15T15:16:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 52,
-   "first_seen": "2026-12-15T15:10:00+00:00",
-   "last_seen": "2026-12-15T18:51:24+00:00",
-   "headline": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-   "headline_orig": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 2,
-   "sources": [
-    {
-     "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-     "title_en": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5",
-     "outlet": "Electrek",
-     "lang": "en",
-     "published": "2026-12-15T15:10:00+00:00"
-    },
-    {
-     "title": "Tesla's Own Report Says Autopilot Or FSD Was Engaged In Crash That Killed A 12-Year-Old - And Not One Local Story Mentioned It - AutoSpies Auto News",
-     "title_en": "Tesla's Own Report Says Autopilot Or FSD Was Engaged In Crash That Killed A 12-Year-Old - And Not One Local Story Mentioned It - AutoSpies Auto News",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xNGhtZVR4UVF3dGdPbzQ0QmE5eEU3SzJrSnNiTS1QMkhnMHBMUkJqVk92SWtmVU42Q1A2N2QxNFpaNmNkRjZMVmZLMzJZMHJWSV9DUGd5RUJLd2ZNZElJU0lDX0ZuNkRaWjdOMU9B?oc=5",
-     "outlet": "AutoSpies",
-     "lang": "en",
-     "published": "2026-12-15T18:51:24+00:00"
     }
    ]
   },
@@ -410,7 +460,7 @@
   {
    "id": 49,
    "first_seen": "2026-12-15T10:35:02+00:00",
-   "last_seen": "2026-12-15T10:35:02+00:00",
+   "last_seen": "2026-12-15T10:52:36+00:00",
    "headline": "因應電動車普及趨勢 宜蘭縣消防局強化火災搶救量能",
    "headline_orig": "因應電動車普及趨勢 宜蘭縣消防局強化火災搶救量能",
    "lang": "zh",
@@ -423,7 +473,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "因應電動車普及趨勢 宜蘭縣消防局強化火災搶救量能",
@@ -432,6 +482,14 @@
      "outlet": "中華新聞雲／中華日報",
      "lang": "zh",
      "published": "2026-12-15T10:35:02+00:00"
+    },
+    {
+     "title": "因應電動車普及趨勢 宜蘭縣消防局強化火災搶救量能 | 中華日報",
+     "title_en": "因應電動車普及趨勢 宜蘭縣消防局強化火災搶救量能 | 中華日報",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ucGNGV3N3TUJhN3padVVuMXBRS3hwMmFQVURNT0stWmEyaFpXcVhGdlJTeFVUbFVxREptdV8tOG1hVWNTRzRCRGhBN0VBVnlQWFBtVkFR?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2026-12-15T10:52:36+00:00"
     }
    ]
   },
@@ -656,6 +714,34 @@
    ]
   },
   {
+   "id": 70,
+   "first_seen": "2026-12-15T03:13:55+00:00",
+   "last_seen": "2026-12-15T03:13:55+00:00",
+   "headline": "음성경찰서, 3번 국도 삼륜 전기차 사망사고 지점 합동점검",
+   "headline_orig": "음성경찰서, 3번 국도 삼륜 전기차 사망사고 지점 합동점검",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "음성경찰서, 3번 국도 삼륜 전기차 사망사고 지점 합동점검",
+     "title_en": "음성경찰서, 3번 국도 삼륜 전기차 사망사고 지점 합동점검",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Y0hCNlVYNDM4TXZZOVZHODhlbXVBcVZiVEhFUVBEcmFUZFdVc3dyUEE3NU5sWUhwYW1ad21HaVc3NFFoMGtTQnA2azBFTGlDR0pKYzlnTUs1Um1SdGRVcmJobzloVE9a?oc=5",
+     "outlet": "충청타임즈",
+     "lang": "ko",
+     "published": "2026-12-15T03:13:55+00:00"
+    }
+   ]
+  },
+  {
    "id": 39,
    "first_seen": "2026-12-14T23:16:41+00:00",
    "last_seen": "2026-12-14T23:16:41+00:00",
@@ -702,7 +788,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 5,
    "sources": [
     {
      "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
@@ -727,6 +813,14 @@
      "outlet": "Howl.Link",
      "lang": "en",
      "published": "2026-12-14T17:59:34+00:00"
+    },
+    {
+     "title": "Father and 14-year-old son survived Tesla crash but burned to death after doors allegedly trapped them inside, lawsuit says",
+     "title_en": "Father and 14-year-old son survived Tesla crash but burned to death after doors allegedly trapped them inside, lawsuit says",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcDRuZ0hTSzB3cWtURjlSS2JiQXlnc2NlbThkVGk1cnVqakZOV1o4TjlXWkxxVWFIa3pFdXl1Y3hmSVJEdVp5ZjZOWEQzTmZkMURlcmNSNlFCLWIzck1wWERxS29oTGdlMVdLb1FTdHo4aVFjb2hjUnVPdFFBdHBaVE9IQnA1XzczUHZiMGdPa19uQm11RkI5QnU0ckYteWMwdkdzUWhkY3FPNzJUTWVrRHB3YTY2Mkd1NG5Id3ZfZi1yeE5CUktSWU8yR0czekZES3hpUXZCM3hteVdZRF9IdGhQZnVqYmpLdTlLNmNMRWxjZmZOUWxQZVc3eVNqOFhWamlaRVZ1Unl2YzNKZUF0R0EtQkp2cktKWUo1aXJVRQ?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-15T17:35:52+00:00"
     },
     {
      "title": "Dad, 14-year-old son killed after Tesla doors wouldn’t open following fiery crash, lawsuit says",
@@ -1520,7 +1614,7 @@
   {
    "id": 26,
    "first_seen": "2026-12-11T22:25:00+00:00",
-   "last_seen": "2026-12-14T17:12:00+00:00",
+   "last_seen": "2026-12-16T05:19:37+00:00",
    "headline": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
    "headline_orig": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
    "lang": "en",
@@ -1536,7 +1630,7 @@
    "model": "Model 3",
    "country": "United States",
    "suppression": [],
-   "n_reports": 24,
+   "n_reports": 33,
    "sources": [
     {
      "title": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
@@ -1729,6 +1823,78 @@
      "outlet": "The Times of India",
      "lang": "en",
      "published": "2026-12-14T17:12:00+00:00"
+    },
+    {
+     "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+     "title_en": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0l1U1RMUVZ0T2VIVnlCb0FzS19lVmVlajJWX1BRLXJNa0FrOFdtOFV0VWYzRDdDRGhBbTFhQ3lfVzhGeExwMUgzVzNwYmRxN0t5dzVRRUs0clZ0OWo1bkVyZGpYSFlpVU1EWlpJcDdZcFNRbUhxd3pTdkVkY05odVhVS1FxNHlnWGRTbnVxYnJxNXc4WmNv?oc=5",
+     "outlet": "Electrek",
+     "lang": "en",
+     "published": "2026-12-15T15:10:00+00:00"
+    },
+    {
+     "title": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
+     "title_en": "Tesla tells NHTSA driver assist was engaged in crash that killed a boy, 12",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzNJTklKanNHNjJLOXNLVW9TenpSWThvRVFWbEk1blh5ckctVVJ3aEJycGd3Y0NiM0tWQThHUl94dk5qRThDelljZGdVZHBFVmx2Y3NSUmtUZ2Vic2pvWUJOWkhfejlhWmJiNWlhc1RHTHo0S0tIbFg4MkNfWlc3UDhjWTJWdnRVUUVlWjE0c3J6alNCR3hKai13?oc=5",
+     "outlet": "MLQ.ai",
+     "lang": "en",
+     "published": "2026-12-15T16:39:05+00:00"
+    },
+    {
+     "title": "Tesla's Own Report Says Autopilot Or FSD Was Engaged In Crash That Killed A 12-Year-Old - And Not One Local Story Mentioned It - AutoSpies Auto News",
+     "title_en": "Tesla's Own Report Says Autopilot Or FSD Was Engaged In Crash That Killed A 12-Year-Old - And Not One Local Story Mentioned It - AutoSpies Auto News",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xNGhtZVR4UVF3dGdPbzQ0QmE5eEU3SzJrSnNiTS1QMkhnMHBMUkJqVk92SWtmVU42Q1A2N2QxNFpaNmNkRjZMVmZLMzJZMHJWSV9DUGd5RUJLd2ZNZElJU0lDX0ZuNkRaWjdOMU9B?oc=5",
+     "outlet": "AutoSpies",
+     "lang": "en",
+     "published": "2026-12-15T18:51:24+00:00"
+    },
+    {
+     "title": "Tesla reconnaît qu'un enfant de 12 ans est mort dans un accident sous aide à la conduite autonome",
+     "title_en": "Tesla reconnaît qu'un enfant de 12 ans est mort dans un accident sous aide à la conduite autonome",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmFNbGo5cGl5d3ZfWmdnVFpLNXpIWGI3NjhScmdhMUNZeU8zNjd3NVNIenNzd3AteVNPdTgwX3oycldUN1dIWlhvOTdQMzh2dUtGWHV6cUFxbk9ERXNiYlZJOGp0em1HYzJOSkVHOW1PazhwQmxndV85blUyaW01YkdaaHByeXhzeTNkaWlHaDUzU3RWYzBZZlh4UHdFcnI4ZGtjNG44QW5NMk1oeDMxM2twMmNIZkFkLUJxbkxmWldxcUlYc1RLdXdoZ2laazNJUUlTMV9wRGxmQjBJ?oc=5",
+     "outlet": "Frandroid",
+     "lang": "fr",
+     "published": "2026-12-15T20:13:47+00:00"
+    },
+    {
+     "title": "Tesla Admits Autopilot or FSD Active in Accident that Killed a 12-Year-Old Child",
+     "title_en": "Tesla Admits Autopilot or FSD Active in Accident that Killed a 12-Year-Old Child",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HdTlldml1VXBFeXBrajhoektWQW9uRFNYVVAzcTFoZXJKVS1hNWFCcHo3ZFM0aHhyTDhKSXhwX21pdmE4?oc=5",
+     "outlet": "VOI.ID",
+     "lang": "en",
+     "published": "2026-12-15T20:44:47+00:00"
+    },
+    {
+     "title": "Tesla admet que l'autopilot ou FSD était actif dans l'accident qui a tué un enfant de 12 ans",
+     "title_en": "Tesla admet que l'autopilot ou FSD était actif dans l'accident qui a tué un enfant de 12 ans",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxWlZDR3V2YjRpMWtDQThua2xpUHZtTk5CZXJRZHhuUFNZRGJiMVEtOHRqVXRPOUhyWHJYNWJFd29KXzNm?oc=5",
+     "outlet": "VOI.ID",
+     "lang": "fr",
+     "published": "2026-12-15T23:39:27+00:00"
+    },
+    {
+     "title": "불타는 테슬라에 갇혀 숨진 14세 아들…“문 안 열려 탈출 못해, 오토파일럿도 오작동”",
+     "title_en": "불타는 테슬라에 갇혀 숨진 14세 아들…“문 안 열려 탈출 못해, 오토파일럿도 오작동”",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aa2tKX2g3OE9ra3RkV1RpX1luUGR5bFlNanJWS09xbl85WlN1bXMzOXBFU2hlc29qOUdFN1VqWDJxdkQtcVRvUEduanRFbU5xb1HSAVNBVV95cUxPZHVBVEs2S2M5ZlN3X01iUzFEMVBKUzdjU1F0YWRRS2o3YVdsTUdTWWJaYjhrYWFYYkNDRkZJMFBuUjNkdkc3WTVPY2JxQ3VFN1dmSQ?oc=5",
+     "outlet": "서울경제",
+     "lang": "ko",
+     "published": "2026-12-16T00:12:27+00:00"
+    },
+    {
+     "title": "Boy, 14, Dies Trapped in Burning Tesla; Family Sues Over Doors, Autopilot",
+     "title_en": "Boy, 14, Dies Trapped in Burning Tesla; Family Sues Over Doors, Autopilot",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTUZVMzRneVhSaVhkQktQQVhNd0xlUi1vdXVqdDJYLTFaVDlxY3pvRU0xajliZUI1c3duTTdhR0hmZ0tKOU5wWjk3LXp6UFFzQnFjMkNiTV9fU29ZaXNrelNlRUdOSXNlQk0waXR3NDNIb3djUTh5aFZaajBJMWZxN3FydmdrYVNkR3RzN2VFTktPYkhjZEdMSjc2QXk0MXpF?oc=5",
+     "outlet": "Seoul Economic Daily",
+     "lang": "en",
+     "published": "2026-12-16T00:12:43+00:00"
+    },
+    {
+     "title": "테슬라, 12세 아들을 죽인 사고에서 오토파일럿 또는 FSD 활성화 인정",
+     "title_en": "테슬라, 12세 아들을 죽인 사고에서 오토파일럿 또는 FSD 활성화 인정",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ITmEzRnFxNnlwRW54TFgybi14TWUtQzZKTmtTTWlmTlJPdkhwSE5RYkJZVlo3VzIwUk5tYlNaN2FSYnpC?oc=5",
+     "outlet": "VOI.ID",
+     "lang": "ko",
+     "published": "2026-12-16T05:19:37+00:00"
     }
    ]
   },
