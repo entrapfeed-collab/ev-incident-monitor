@@ -1,7 +1,331 @@
 {
- "generated": "2026-12-16T07:21:11+00:00",
- "count": 46,
+ "generated": "2026-12-16T13:18:45+00:00",
+ "count": 58,
  "incidents": [
+  {
+   "id": 74,
+   "first_seen": "2026-12-16T13:00:06+00:00",
+   "last_seen": "2026-12-16T13:00:06+00:00",
+   "headline": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
+   "headline_orig": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "Model Y",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
+     "title_en": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGVCcUhRcncwUkhwTW9KYklJdkU3dThsZ0pKcmFNOC02UkxXOV9qSGxubGRFMzlKd0pkS0RCeHR2YTZrTXE2T21OWldBNHpnanRZRWdjOU5Oa2pweXBCdjU1b3hXXzZ0bWw2c0RZT3R2Z0tlaHVZeklOUllYMUhrbG5ka2hMVERRanRGb3hpVHlGbzc3RjB5eGw2cmJSSXc1RFptZkQ2c1F5QlpSUjZDZnhrNlV0cUVwdm1kNkdn?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "en",
+     "published": "2026-12-16T13:00:06+00:00"
+    },
+    {
+     "title": "Tesla Autopilot bei tödlichem Model-Y-Unfall in Florida aktiv",
+     "title_en": "Tesla Autopilot bei tödlichem Model-Y-Unfall in Florida aktiv",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjBXQlFjN2NNbGFzZTNKdEVzV1ZOQjhTZTFvMXhkYmZ4b0VyLW13R3prZ3RYekRVZmJkeDFlN2tmNGdVd0lyVnRJV2k0ZG9iSlEzNi1FLVUyVW03VjBJUG5CYWRQYm9GWk9ERVpNWmRJUE5qYlhnVWVvSW9CRWhyY2RaQVhrSTZJNER0X0xtWDZuN0I4bVB1WmVQT3dXY2FVSUxwdlUya1Y4bW9KN2hxYnlCS1c4MU1MWlE?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "de",
+     "published": "2026-12-16T13:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "first_seen": "2026-12-16T13:00:06+00:00",
+   "last_seen": "2026-12-16T13:00:06+00:00",
+   "headline": "Tesla: Autopilot actif avant un accident mortel en Floride, selon un rapport",
+   "headline_orig": "Tesla: Autopilot actif avant un accident mortel en Floride, selon un rapport",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla: Autopilot actif avant un accident mortel en Floride, selon un rapport",
+     "title_en": "Tesla: Autopilot actif avant un accident mortel en Floride, selon un rapport",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmpLaURsWFhpM1ZNWU01SzgtRjg0NXdib3NhM00ySmZBZXdfeW9aY0NST3VFcXppbDJVUGlzZ1BYM2c0cHY0MFlrTVI5Skx2VFEwamhraVI2QTloTWRXdnVJYndBN3lpRVZRaC1QVVJraldVcWhudXItZE1uODlsbVBhbjdkbWRXVmlHRmZMZzdFNnhrWHBVRW9ZcmhSTXkxUHM3a1hnMHZyZ01XNG1ORm92S1RLTFV4RnVqcTl3?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "fr",
+     "published": "2026-12-16T13:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "first_seen": "2026-12-16T12:41:00+00:00",
+   "last_seen": "2026-12-16T12:41:00+00:00",
+   "headline": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
+   "headline_orig": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
+     "title_en": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSE11U2xPcFI2NUZxalg5WnVqb0xGX3lXSjJFWVRFYi0yN3ozSXBqbUFTQmZtSlNQcm5Zcm51SDhfRERpZkxjRlVMLXRWNGNYVlVyZFU5S095X2U1MnF1WDVITUJzTldKTnRvNzRSSFY4ank0bVJFakZ1X0ZLS3UxUGxBaUFINXoxVXFGU0JJX3o2dWJXUE03RzFfcEwzVmJMTVJzajlEckx1bkdzcjZwYzJTYUJ1bllLTUtnLVBB?oc=5",
+     "outlet": "Kompas.com",
+     "lang": "id",
+     "published": "2026-12-16T12:41:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "first_seen": "2026-12-16T12:40:53+00:00",
+   "last_seen": "2026-12-16T12:40:53+00:00",
+   "headline": "Giảm gần 55 triệu, VinFast VF 5 \"cháy hàng\" dịp cận Tết",
+   "headline_orig": "Giảm gần 55 triệu, VinFast VF 5 \"cháy hàng\" dịp cận Tết",
+   "lang": "vi",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "VinFast",
+   "model": "VF 5",
+   "country": "Vietnam",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Giảm gần 55 triệu, VinFast VF 5 \"cháy hàng\" dịp cận Tết",
+     "title_en": "Giảm gần 55 triệu, VinFast VF 5 \"cháy hàng\" dịp cận Tết",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0g4RE5EZkczWWpRQ0hyZ19zNEd0NEpjSU9zb0VISWxnVTN4YXl3czhaSlA1MHVFVWVCRkZTSWFhY1JhMkN0b0lXNnlLajkyenVpSlpDVFNhSmM4ZTZ3RzhrNEpNblg0V25FOFBZX29RMFA3VFk1Uy1SbGVVTjdJSldoR01tZTF1aldCUw?oc=5",
+     "outlet": "AutoBikes.vn",
+     "lang": "vi",
+     "published": "2026-12-16T12:40:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "first_seen": "2026-12-16T12:32:00+00:00",
+   "last_seen": "2026-12-16T12:32:00+00:00",
+   "headline": "BYD marka otomobil 1.500 kW güçle şarj olurken alev aldı: Megawatt şarjda ilk yangın",
+   "headline_orig": "BYD marka otomobil 1.500 kW güçle şarj olurken alev aldı: Megawatt şarjda ilk yangın",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BYD marka otomobil 1.500 kW güçle şarj olurken alev aldı: Megawatt şarjda ilk yangın",
+     "title_en": "BYD marka otomobil 1.500 kW güçle şarj olurken alev aldı: Megawatt şarjda ilk yangın",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbGlMUXlrelp3cDdpMTYzVjVNemdWUWJWQWk5T2NaTGZwRG5ZVGpjU1hQVmZydEVyOTFlWU5wTUFVTFNMSVhnWlA0eEhzNmhQeWR0V09sLVJDUi1xbHBSYkoyM3owTXRjTElwQmZlSlUyLTJ0M1NWMDhwaGhsWW1aT0k3bFV5RGYzV3luNXVVMFVGNkhHVDZ0bw?oc=5",
+     "outlet": "DonanımHaber",
+     "lang": "tr",
+     "published": "2026-12-16T12:32:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "first_seen": "2026-12-16T11:26:15+00:00",
+   "last_seen": "2026-12-16T11:26:15+00:00",
+   "headline": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
+   "headline_orig": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
+   "lang": "es",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Spain",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
+     "title_en": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVlNwZEFxZm5jbmEwQzdYaElhN1hLQWtqZE9UdkZDZHF2RDNTa2c0dGkyZVZYRVA1Q1dVLTNNLTh2TTR4UHpydXU3M213RVphQl9JN2d1M0JHU29UVWl5RHM0bVQzOVBwNjRvTjI3dDlncFJ5dnV1c0lR?oc=5",
+     "outlet": "Planeta Red",
+     "lang": "es",
+     "published": "2026-12-16T11:26:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "first_seen": "2026-12-16T11:02:00+00:00",
+   "last_seen": "2026-12-16T11:02:00+00:00",
+   "headline": "Three killed as EV crashes in Prachuap Khiri Khan",
+   "headline_orig": "Three killed as EV crashes in Prachuap Khiri Khan",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Three killed as EV crashes in Prachuap Khiri Khan",
+     "title_en": "Three killed as EV crashes in Prachuap Khiri Khan",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnJDTWtxZ3Rid2w3VFE0amc0TEo3T3VrNFhZWGx5Y1o0Q0lWWV9IbUtFQ3Fnb1hNamp5SFQtV2dmZmZsWTludVRHT1hIWFZmTFVVUFFqX1plTzNPUzF3NEtLVmZCa1JsWFVIYk5nWS15Y1VpT0pFVVgxTFhWLUVNT1FMU3hoQmpVeDMwa21XVmlwYS05XzJlWEJoZWtOVkMtLTBXNw?oc=5",
+     "outlet": "Bangkok Post",
+     "lang": "en",
+     "published": "2026-12-16T11:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "first_seen": "2026-12-16T10:50:00+00:00",
+   "last_seen": "2026-12-16T10:50:00+00:00",
+   "headline": "BYD Elektroauto brennt an Megawatt-Ladestation ab",
+   "headline_orig": "BYD Elektroauto brennt an Megawatt-Ladestation ab",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BYD Elektroauto brennt an Megawatt-Ladestation ab",
+     "title_en": "BYD Elektroauto brennt an Megawatt-Ladestation ab",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWx0ZVRMclJTWFdrNENRM3VSRGZkNVdETnQ0NG14a3NHVENOZzJwNzd1SGVGYnpSUzI3amZCUDFOQld2aHNmajdsSHVUb2FwelNWZm5uVHVqX3lLbDFPZ3FmajlkU2U2WTBneDZoZVk3NFJIWm9MU0tQZnZnWGVxc0FOQ3FodEo5QkF6bWdGRU42YW9QcUVUb3dzeVc1VEkxdHFkbzBIMnhTcjBq0gGyAUFVX3lxTE5KQUpBSU9jc0V0dHg0ZmoxSEZxdWN4VFJQdWtyV2tIWDQxQTN6aGtITTZVWXNGYkdFejFUdDBiREVfOTdFUmFpQVBpeVlPQkxFM0todnF0NmNXRnN4d3pNSWRlZWIwbjZQZzMwWEJ5bmNNYmV5R1V4dF9BWUJBWnNhd1NRNHJhbVNMekV6Szl4TnVQOFdhaVRsSW9KZjAzMzMtcW9MU0Q0NWtxM3p2cC1ZWlE?oc=5",
+     "outlet": "Futurezone",
+     "lang": "de",
+     "published": "2026-12-16T10:50:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "first_seen": "2026-12-16T08:51:51+00:00",
+   "last_seen": "2026-12-16T10:08:28+00:00",
+   "headline": "Two killed as electric bus crashes into pharmacy in Egypt's Alexandria",
+   "headline_orig": "Two killed as electric bus crashes into pharmacy in Egypt's Alexandria",
+   "lang": "en",
+   "category": "bus",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Two Dead After Electric Bus Crashes into Alexandria Pharmacy",
+     "title_en": "Two Dead After Electric Bus Crashes into Alexandria Pharmacy",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHhQVkpqQ0szNWFaVlJ6VWE5cTZkeEFFNk5obzEyejdzRTZGZjdKbFM5MU1rbFlBQVhoZktoNkxrMTJiYnd6SUs4LThTSmRVWVhDUEJzUXVEZEJ5OVdyMngxZlZ2dy1WRThueER0RDhCZzYxa2tHR1BMVEZ4eVJkTGJ3cG9ZemZVRE1ndU9McTVuREs1U083cDF2OVJaYzY1V1MybA?oc=5",
+     "outlet": "Daily Beirut",
+     "lang": "en",
+     "published": "2026-12-16T08:51:51+00:00"
+    },
+    {
+     "title": "Two killed as electric bus crashes into pharmacy in Egypt's Alexandria",
+     "title_en": "Two killed as electric bus crashes into pharmacy in Egypt's Alexandria",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGdQWUVaMVhWNENwam9YQU1yd1JzVDBpQlgzTEd0MjFXX1JobHlRS1JMWWtKd0NuVWtOT3gwMlQ3OHplMk5EZ2poUkhGbC1LOHoxVzRfM2xzVnM3R1FqRDJnVmJlVjVrLWRwcWhqRDNlWWpUM3ByT3M5ZjAzU0FLTHlFQl96b2lDMkREMF9hcmM3WWE0RWNjZVlrdWZzZGwxN1BmLS04RUlwdE5sT0hZRE5WONIBxgFBVV95cUxQekZSdjR6cHRnT3Z3ZndJNV9TLWw1ZmhLbUM5NHdlUklfUVk1OGVZT2tNZmdGbmFIUmxqUm9ZVXg0ekE4cDRyWWRnMEJ3dmF2bnNpblhkTldqYVhtRm8zMWJINTRCUXZUeVVrUnpfeldac0JXUkc0YmtnZi1GT2pLU1RMeG5weFdBTmZjVHQ4Z05JUmZHeXNoRUFCeExLcTIwM2JmMnZ1UFIxa0NoMWhqY0FOaDE3SjQySGJUNUpPNFBzSFFlbEE?oc=5",
+     "outlet": "Gulf News",
+     "lang": "en",
+     "published": "2026-12-16T10:08:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "first_seen": "2026-12-16T08:21:27+00:00",
+   "last_seen": "2026-12-16T08:21:27+00:00",
+   "headline": "EV battery catches fire at car workshop in Sin Ming; 2 taken to hospital",
+   "headline_orig": "EV battery catches fire at car workshop in Sin Ming; 2 taken to hospital",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "EV battery catches fire at car workshop in Sin Ming; 2 taken to hospital",
+     "title_en": "EV battery catches fire at car workshop in Sin Ming; 2 taken to hospital",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NLTBHWDQ0MWc0UVJPcGpaTkZKdjVSMndXelo0SGFtSTBnQS1nVkRqQTFVdUdIdnZwMDRQZjBrandlclJIbEg5VHBueFgyc0hkZzVLTjhJVzVLeWl5SkE?oc=5",
+     "outlet": "The Straits Times",
+     "lang": "en",
+     "published": "2026-12-16T08:21:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "first_seen": "2026-12-16T07:00:00+00:00",
+   "last_seen": "2026-12-16T07:00:00+00:00",
+   "headline": "Funcionários chineses da BYD relatam ameaças e acidentes de trabalho",
+   "headline_orig": "Funcionários chineses da BYD relatam ameaças e acidentes de trabalho",
+   "lang": "pt",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Brazil",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Funcionários chineses da BYD relatam ameaças e acidentes de trabalho",
+     "title_en": "Funcionários chineses da BYD relatam ameaças e acidentes de trabalho",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3lrcHZKMG1ISVE4cDF4UjNQdFdTSHFrLXY4eTlPU3BSdDN6NHBlZURMZ19ZQUpVcjFjSnBuTW1LVmhvYjl6Mm9uanlFblJhNUlMcERxbVB5S1R2UTJFamxDSlhmaF8xMkM1ZUVPMnMySjhMTkNyQU90ZGxFVFYzcTBZd1NHN3hwS0pIQ3hOVngxNzNHbW5MWVZSQW5jQUs4WlJKUEozUC0tcFdNY0FrU092bHVMSHAxVEFj0gHKAUFVX3lxTE1UalFGM1B6R01BbS10c2NjV09hOGN6Z3hpX0dLVk41UmZMbkFiSUp1OGdXOGtnZjFSSzB2OGdnUFpZbkxidjVVT1ZCeWR0eXNZbG5tRWRjTFZ6cEJMeGloU0dVWnRoTDVMd0M4d3JVaTBXZzU4T2trZUhKTTBxaXgzcDQxb2FLR3ZLTG1aOFpxSTctd2xRdTh3TWw4cTB5dTFFcEtWUG1iVWZJeDlwbVFOSEJnellaZEhqam1hV3ZLSXk3WC12U2ZNOGc?oc=5",
+     "outlet": "G1",
+     "lang": "pt",
+     "published": "2026-12-16T07:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": 71,
    "first_seen": "2026-12-16T06:44:21+00:00",
@@ -27,6 +351,34 @@
      "outlet": "Vietnam.vn",
      "lang": "id",
      "published": "2026-12-16T06:44:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "first_seen": "2026-12-16T05:59:15+00:00",
+   "last_seen": "2026-12-16T05:59:15+00:00",
+   "headline": "'작동은 확인, 사고 원인은 미궁' 테슬라 주행보조 안전성 다시 도마 위",
+   "headline_orig": "'작동은 확인, 사고 원인은 미궁' 테슬라 주행보조 안전성 다시 도마 위",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "'작동은 확인, 사고 원인은 미궁' 테슬라 주행보조 안전성 다시 도마 위",
+     "title_en": "'작동은 확인, 사고 원인은 미궁' 테슬라 주행보조 안전성 다시 도마 위",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hbVB4elh3Ykl5elVBWm40WEdoNWpqUmRKOFY1S1VUcy0zM29pSWdQQm5VOF8xSTlVdHlBZzdSX3pPTGVza2RIaVN3QXloMzM0eW1fNkdPc3BxMGI4NG1pNlladjZUSm1OTENpRG5n0gFyQVVfeXFMT2pIQnRMMDNDMHRhLWVpRGIzM0wzQjM3enF3Wm9aeER1WVRHbXpkaGZENk5WRFA5dlEwQVpKa1Q2SkxkY2FRS2JHM2laNVM2WHBtTFRZYUMxclhlcndJWFpxeHlGWFBZR3h3Vm5HNzl5WUl3?oc=5",
+     "outlet": "오토헤럴드",
+     "lang": "ko",
+     "published": "2026-12-16T05:59:15+00:00"
     }
    ]
   },
@@ -117,7 +469,7 @@
   {
    "id": 62,
    "first_seen": "2026-12-15T21:32:04+00:00",
-   "last_seen": "2026-12-16T03:22:29+00:00",
+   "last_seen": "2026-12-16T13:09:14+00:00",
    "headline": "Electric vehicle catches fire at charging station in South Philadelphia",
    "headline_orig": "Electric vehicle catches fire at charging station in South Philadelphia",
    "lang": "en",
@@ -130,7 +482,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 5,
    "sources": [
     {
      "title": "Electric vehicle catches fire at charging station in South Philadelphia",
@@ -163,6 +515,14 @@
      "outlet": "FOX 29 Philadelphia",
      "lang": "en",
      "published": "2026-12-16T03:22:29+00:00"
+    },
+    {
+     "title": "EV Fire at South Philadelphia Charging Station on Oregon Ave",
+     "title_en": "EV Fire at South Philadelphia Charging Station on Oregon Ave",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnQ0cEs5QmIwaEtQV0QtbmlGZmt3a3JNOUkzZFl6SDRUSFlMSTVjTWgxY1FxazRIV0hCQm9RMWJURk1udjJkU19EMUxmSVR0d1A4QUFqY01qVi1EZWFwN28wVURSWWR6Z09XRWtxMGZnMFVyZWFGVDNLQXdDam5aVGxhQ1dRSzNVRWpDSElabkROVFFneHFMa3VTSms0Nng2bjNyM280OWY2bHlfN1hFQ1pqZ19PbXBzMEJQejRXMA?oc=5",
+     "outlet": "Hoodline",
+     "lang": "en",
+     "published": "2026-12-16T13:09:14+00:00"
     }
    ]
   },
