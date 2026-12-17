@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:06:37+00:00",
- "count": 64,
+ "generated": "2026-12-17T01:27:13+00:00",
+ "count": 63,
  "incidents": [
   {
    "id": 87,
@@ -55,34 +55,6 @@
      "outlet": "Rádio Uirapuru",
      "lang": "pt",
      "published": "2026-12-16T17:45:44+00:00"
-    }
-   ]
-  },
-  {
-   "id": 89,
-   "first_seen": "2026-12-16T17:00:00+00:00",
-   "last_seen": "2026-12-16T17:00:00+00:00",
-   "headline": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
-   "headline_orig": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
-   "lang": "es",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "BYD",
-   "model": "",
-   "country": "China",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
-     "title_en": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWJRTGFURVVkMlBVR1h6QTJlWk1hVDd5bVZSQmFTVVk5M0d4YXlXTnZQcHNvS2VPRjdlcWRDV2lEeEJEWGNuYlhxYjhfNTlLTERBYkFuVTdnNjN6aG9ySm85SzA5aGtwNFhwQVBuRGJsT2FPZHJtWHR1RWR1MXdWckNfZ0ZzdDJkVW5SUzVqN1o?oc=5",
-     "outlet": "Motor.es",
-     "lang": "es",
-     "published": "2026-12-16T17:00:00+00:00"
     }
    ]
   },
@@ -583,7 +555,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 9,
+   "n_reports": 10,
    "sources": [
     {
      "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
@@ -640,6 +612,14 @@
      "outlet": "Estadão",
      "lang": "pt",
      "published": "2026-12-16T16:58:59+00:00"
+    },
+    {
+     "title": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
+     "title_en": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWJRTGFURVVkMlBVR1h6QTJlWk1hVDd5bVZSQmFTVVk5M0d4YXlXTnZQcHNvS2VPRjdlcWRDV2lEeEJEWGNuYlhxYjhfNTlLTERBYkFuVTdnNjN6aG9ySm85SzA5aGtwNFhwQVBuRGJsT2FPZHJtWHR1RWR1MXdWckNfZ0ZzdDJkVW5SUzVqN1o?oc=5",
+     "outlet": "Motor.es",
+     "lang": "es",
+     "published": "2026-12-16T17:00:00+00:00"
     },
     {
      "title": "Incêndio atinge carro elétrico da BYD durante recarga ultrarrápida na China",
