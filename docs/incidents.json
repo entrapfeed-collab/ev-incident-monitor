@@ -1,11 +1,39 @@
 {
- "generated": "2026-12-18T01:20:00+00:00",
- "count": 83,
+ "generated": "2026-12-18T07:24:51+00:00",
+ "count": 84,
  "incidents": [
+  {
+   "id": 125,
+   "first_seen": "2026-12-18T05:03:00+00:00",
+   "last_seen": "2026-12-18T05:03:00+00:00",
+   "headline": "BYD-Elektroauto brennt an Flash-Charging-Station",
+   "headline_orig": "BYD-Elektroauto brennt an Flash-Charging-Station",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BYD-Elektroauto brennt an Flash-Charging-Station",
+     "title_en": "BYD-Elektroauto brennt an Flash-Charging-Station",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMy0xTEFHZXhQQk9aZ2ZsRUVWb3BQRlBLbm5aQ0hGeHkxN1VVdDN4eEE0aVBRUWZQcmoybXZJclVsLXlKSXdERHFMUUZ1aEFjM21GYzJtSW5scUdGZ3NhNEFDenlfN0NjU2l4VE11UVRDaGxuOHJwSkNCSDhsSjBSSDRkQXBMRVlTcnVoeUYyYUlQT1lyR1lhQjhn?oc=5",
+     "outlet": "Autobild.de",
+     "lang": "de",
+     "published": "2026-12-18T05:03:00+00:00"
+    }
+   ]
+  },
   {
    "id": 124,
    "first_seen": "2026-12-18T00:02:00+00:00",
-   "last_seen": "2026-12-18T00:29:52+00:00",
+   "last_seen": "2026-12-18T05:31:00+00:00",
    "headline": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China",
    "headline_orig": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China",
    "lang": "id",
@@ -18,7 +46,7 @@
    "model": "",
    "country": "China",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 7,
    "sources": [
     {
      "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China",
@@ -45,12 +73,36 @@
      "published": "2026-12-18T00:14:45+00:00"
     },
     {
+     "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 5",
+     "title_en": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 5",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmRHUHUyQzN3QU9QTUtWenNpd1N5Z0ZOY0ZidlVxeUs0Q2VyYzdqR1k1YVMyQ1hjMnhNdEwtVk1jN3hiZzBpT1YtUlY1ZGZOdjRpdmR6RFdnc3E2aEdjZS1sTHhSQm1obGdFV3MtVU1ldVBSZUdNck9sYi1DYVo1YlNUb00yeENSZTF5X0dER21vV0lBaUJfQ0dmSXc0VWE3X0ZndDcwVmt0dHBteVNKX3JTdFhkVzZZb01IVmtWQTJvS25L?oc=5",
+     "outlet": "Kompas.com",
+     "lang": "id",
+     "published": "2026-12-18T00:14:46+00:00"
+    },
+    {
+     "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 3",
+     "title_en": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 3",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOURLWndCXzA3SFEtdDBKTkdqZjA2QkU0MldQRThZT0h1dXc3SlJtREhoTkZtb2Q5N0x4TWFqc1FrYUNFVFpQNWpCVDE4TkxxbUpCWkVUUEhxQkRHWlZpeDUxWE5nMXRlUVNvUTZ3aXVWaFo3UlgzVUdFRElOeVA2S2R3bV9HSXJFMHdyUXFSVi00U1NOT3Iwdk5NUkhSZWp2WDViSXVJLUdkazBKUXRkcjlzOGhhTDJlUDdpZ0swd0NYQlhG?oc=5",
+     "outlet": "Kompas.com",
+     "lang": "id",
+     "published": "2026-12-18T00:14:47+00:00"
+    },
+    {
      "title": "Mobil BYD Diduga Terbakar Saat Mengisi Daya Flash Charging",
      "title_en": "Mobil BYD Diduga Terbakar Saat Mengisi Daya Flash Charging",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11bTZwb18xdk1HYUFCRTRXWVJMaVMxUng1QV9KT1VGSE1pb2pPbkRvbm5nTkYyaUdWRm9ILUIyUTI0LWRoNzhyX0pEcE1iNDI2WXRNRDRxVFp3MkVjWUQ3QWRWWkVndFR0?oc=5",
      "outlet": "Limapagi",
      "lang": "id",
      "published": "2026-12-18T00:29:52+00:00"
+    },
+    {
+     "title": "Mobil Listrik BYD Diduga Terbakar di Stasiun Flash Charging China",
+     "title_en": "Mobil Listrik BYD Diduga Terbakar di Stasiun Flash Charging China",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaU9SLUJCaTZVOXZSbGR0TnEzZkRyMlZaVTZSWEFXdVl5dlJPVWxuR25FYzlRdjdXb0lxYmRwVWJEaVMxR3k0dzB3NlNfUDg5OHZsbWREVU0zVmdQZ3hhTHdwRFhGYW11VWx1aUl2WU9IREVwWHo3Um1tWGNnS3dUTWlOQ29abEQtdzQ5MlZLM3c5N2ZyazcybTgwbERNSXJGcm9DM0E2STZTZw?oc=5",
+     "outlet": "Berita Nasional - Media Pencerah Bangsa",
+     "lang": "id",
+     "published": "2026-12-18T05:31:00+00:00"
     }
    ]
   },
@@ -139,30 +191,58 @@
    ]
   },
   {
-   "id": 123,
-   "first_seen": "2026-12-17T15:48:36+00:00",
-   "last_seen": "2026-12-17T15:48:36+00:00",
-   "headline": "Um carro elétrico da BYD pegou fogo enquanto estava sendo carregado rapidamente na China.",
-   "headline_orig": "Um carro elétrico da BYD pegou fogo enquanto estava sendo carregado rapidamente na China.",
-   "lang": "pt",
+   "id": 126,
+   "first_seen": "2026-12-17T16:00:00+00:00",
+   "last_seen": "2026-12-17T16:00:00+00:00",
+   "headline": "Tesla hat sein Robotaxi-Netzwerk mehr als verdoppelt. Ein Unfall hat es verkleinert",
+   "headline_orig": "Tesla hat sein Robotaxi-Netzwerk mehr als verdoppelt. Ein Unfall hat es verkleinert",
+   "lang": "de",
    "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
+   "primary_type": "crash (no fire reported)",
    "types": [
-    "fire (unspecified)"
+    "crash (no fire reported)"
    ],
-   "make": "BYD",
+   "make": "Tesla",
    "model": "",
-   "country": "China",
+   "country": "Germany",
    "suppression": [],
    "n_reports": 1,
    "sources": [
     {
-     "title": "Um carro elétrico da BYD pegou fogo enquanto estava sendo carregado rapidamente na China.",
-     "title_en": "Um carro elétrico da BYD pegou fogo enquanto estava sendo carregado rapidamente na China.",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX25IeUZsaXVSYVdTa3QxWnEtb2g1WUtzaEJPVlNPWVF1TVVueWhfWGI0RGg2SlN2RFIzOVprbW9nZWdINkxQaG4wV3B0UEdoWUY2dW5fRm1sMzBlVE4wS3BhN2ljZUZ4UmVKN0dhUDd2b2Y3UUxaSXNOTzVIVHZ4WHBYeU1jbmFoMjhHR003dDA?oc=5",
-     "outlet": "Vietnam.vn",
-     "lang": "pt",
-     "published": "2026-12-17T15:48:36+00:00"
+     "title": "Tesla hat sein Robotaxi-Netzwerk mehr als verdoppelt. Ein Unfall hat es verkleinert",
+     "title_en": "Tesla hat sein Robotaxi-Netzwerk mehr als verdoppelt. Ein Unfall hat es verkleinert",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ3FSSWJvY01XcVZ3UGt5aE1rcnlqUUVWLTNhOEpJYmJfS0tPNmtudjFyVmlLLTExSFRHb1NTazB6d2ZmVUpEaXppdUx4YXVWQmU2UUtUcm1ZOFRKU2VtekJBNWlfYms0OU41aFBqV1hrMWxUQmI2Zmo3RzhFZ1FIU0M4WEd2ZnZJaXlv?oc=5",
+     "outlet": "Business Model Analyst",
+     "lang": "de",
+     "published": "2026-12-17T16:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "first_seen": "2026-12-17T16:00:00+00:00",
+   "last_seen": "2026-12-17T16:00:00+00:00",
+   "headline": "Tesla a plus que doublé la carte de ses robotaxis. Un accident l'a réduite",
+   "headline_orig": "Tesla a plus que doublé la carte de ses robotaxis. Un accident l'a réduite",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla a plus que doublé la carte de ses robotaxis. Un accident l'a réduite",
+     "title_en": "Tesla a plus que doublé la carte de ses robotaxis. Un accident l'a réduite",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2lQZ0JBREtkeXJIVEpma1RaWjE0VURTVU9UVEtVRjhxVWdCazkxNjRfVVltZHRRQ3QwNVVaT19oWFh2b2txWFE3OTBCS3BGQ3BfSWMxQmlfdURjcHhzREFTRVlpNThXUFFGZmZvVXBjcVJqNUZ3UU5nR1AxRWtVaTRRcDBzWEtzQWtoSVRrWGt6azBtX3VxeGxMVjVCdw?oc=5",
+     "outlet": "Business Model Analyst",
+     "lang": "fr",
+     "published": "2026-12-17T16:00:00+00:00"
     }
    ]
   },
@@ -353,7 +433,7 @@
   {
    "id": 106,
    "first_seen": "2026-12-17T08:13:11+00:00",
-   "last_seen": "2026-12-17T15:02:12+00:00",
+   "last_seen": "2026-12-18T07:16:58+00:00",
    "headline": "Une voiture électrique prend feu pendant qu'elle se recharge à une borne de recharge rapide.",
    "headline_orig": "Une voiture électrique prend feu pendant qu'elle se recharge à une borne de recharge rapide.",
    "lang": "fr",
@@ -367,7 +447,7 @@
    "model": "",
    "country": "France",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "Une voiture électrique prend feu pendant qu'elle se recharge à une borne de recharge rapide.",
@@ -384,6 +464,14 @@
      "outlet": "Vietnam.vn",
      "lang": "fr",
      "published": "2026-12-17T15:02:12+00:00"
+    },
+    {
+     "title": "Incendie d'une BYD pendant une recharge rapide en Chine",
+     "title_en": "Incendie d'une BYD pendant une recharge rapide en Chine",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDJRT2w3a2Z1VUtJMnBqamE0SjhVM3NnanhtaXIwcU9mZ2didHlBRHZmVjJIMi02MXFnZE83cEpwdko3bHhBTDNTcjl1MldFQ04zeEVLdFVBWkU2cVdJcS1zSHVlVUNmUmpYQU4zVGJZTWRXVUgtXzlyRHJkLUNYSUhyWUlabHlMZldfOUNxNDNocDFvQlVtemdIVWtHcExsYVlaV0cwWU1maHZPU2Y3RUdybzk3LVBYbC1iaUs5bw?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "fr",
+     "published": "2026-12-18T07:16:58+00:00"
     }
    ]
   },
@@ -434,7 +522,7 @@
   {
    "id": 111,
    "first_seen": "2026-12-17T07:58:40+00:00",
-   "last_seen": "2026-12-17T10:24:00+00:00",
+   "last_seen": "2026-12-18T05:16:00+00:00",
    "headline": "테슬라 사이버캡, 가드레일 충돌 뒤 로보택시 운행 중단",
    "headline_orig": "테슬라 사이버캡, 가드레일 충돌 뒤 로보택시 운행 중단",
    "lang": "ko",
@@ -447,7 +535,7 @@
    "model": "",
    "country": "South Korea",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 4,
    "sources": [
     {
      "title": "테슬라 사이버캡 가드레일 충돌…美 오스틴 북부 로보택시 중단",
@@ -472,6 +560,14 @@
      "outlet": "재경일보",
      "lang": "ko",
      "published": "2026-12-17T10:24:00+00:00"
+    },
+    {
+     "title": "테슬라 무인택시, ‘회피 기동’ 뒤 방호벽 충돌…사고 지역 운행 중단",
+     "title_en": "테슬라 무인택시, ‘회피 기동’ 뒤 방호벽 충돌…사고 지역 운행 중단",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EWFNlRE83WElqOE5PMWlha0ljVVVoTzF0V2FYajJ2YVBxdFJzdzc1ekJxUkRyOTBQLVQ4eF9PNVJOakFZRVE1WDQxQzFFd29jV1FBb3BTQ3lldzd1MVRDRDh3?oc=5",
+     "outlet": "한겨레",
+     "lang": "ko",
+     "published": "2026-12-18T05:16:00+00:00"
     }
    ]
   },
@@ -568,6 +664,34 @@
    ]
   },
   {
+   "id": 128,
+   "first_seen": "2026-12-17T07:04:07+00:00",
+   "last_seen": "2026-12-17T07:04:07+00:00",
+   "headline": "Smontano la BYD Blade Battery 2 per 8 ore: non prende fuoco mai",
+   "headline_orig": "Smontano la BYD Blade Battery 2 per 8 ore: non prende fuoco mai",
+   "lang": "it",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Italy",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Smontano la BYD Blade Battery 2 per 8 ore: non prende fuoco mai",
+     "title_en": "Smontano la BYD Blade Battery 2 per 8 ore: non prende fuoco mai",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yZjFlSHNyRzZjM2tvckg2V09wbGw1M3loNGR5dzZwMDY2TkU5a2QtQnhRM2tpbkhlYWRUUjVCc0ViTmVSa2x4cVFLcDdjb3VOSld4bWlHRXVyZ3Z0LVBWV3AzZFJLTzFWUExaUkR3UQ?oc=5",
+     "outlet": "InsideEVs Italia",
+     "lang": "it",
+     "published": "2026-12-17T07:04:07+00:00"
+    }
+   ]
+  },
+  {
    "id": 99,
    "first_seen": "2026-12-17T04:24:11+00:00",
    "last_seen": "2026-12-17T04:24:11+00:00",
@@ -628,42 +752,6 @@
      "outlet": "FPN-소방방재신문",
      "lang": "ko",
      "published": "2026-12-17T04:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 96,
-   "first_seen": "2026-12-16T23:26:45+00:00",
-   "last_seen": "2026-12-16T23:26:45+00:00",
-   "headline": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
-   "headline_orig": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
-   "lang": "de",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 2,
-   "sources": [
-    {
-     "title": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
-     "title_en": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbExaUVNucnVnRF8tQ0tFU2FjN2RhQnVWN0ZPcmdBWUpPOEZIUUNKbkhkUWNsRFItZGNIM1NLNzJUbTloRzZ5UTZFZjY5ZDVvT21oU28wbGJ3ZW5SR0NPZUFWY0szRnFjeVk3YXZ1VmZDUFJEVWxlMHNnbVE5WjZpSThnNG1pODlwTy01Nzk4dHI4dWVIUUNNVXV0T2IxS1RIWlVSbF9aR0Q3WVhOb3JoUGZBR0xCQlVVdVE?oc=5",
-     "outlet": "KarloBag.eu",
-     "lang": "de",
-     "published": "2026-12-16T23:26:45+00:00"
-    },
-    {
-     "title": "Tesla suspend Robotaxi au Texas après un accident de Cybercab et renforce les restrictions de conduite autonome",
-     "title_en": "Tesla suspend Robotaxi au Texas après un accident de Cybercab et renforce les restrictions de conduite autonome",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVNfNElROFV3cUlSelJJVmhHUmlqUGVPajFEcVQwcHo5MWYzY2ZfUlptQ2tVWklvaUJEUTh0STA2UldUZEtrZ3Bzc2xkaTBwVS15ZmZab1NncjdTRFRCNU9nSVVqbm5VUlctdGttZllKeHJUY0Y1dFlSMnJpVUJfdnZuNlFwbjByUEh0NEdxQkJqZ2g1RURTOVItY0h2dE80bndQdDQ5MXd2OXBaOUhGTTY2d2wtTEpUR000T0lNMA?oc=5",
-     "outlet": "KarloBag.eu",
-     "lang": "fr",
-     "published": "2026-12-16T23:26:45+00:00"
     }
    ]
   },
@@ -771,7 +859,7 @@
   {
    "id": 93,
    "first_seen": "2026-12-16T17:00:00+00:00",
-   "last_seen": "2026-12-17T14:24:00+00:00",
+   "last_seen": "2026-12-18T06:47:00+00:00",
    "headline": "Xe điện bốc cháy ở trạm sạc siêu nhanh",
    "headline_orig": "Xe điện bốc cháy ở trạm sạc siêu nhanh",
    "lang": "vi",
@@ -781,10 +869,10 @@
     "fire (unspecified)"
    ],
    "make": "BYD",
-   "model": "",
+   "model": "SEAL",
    "country": "Vietnam",
    "suppression": [],
-   "n_reports": 6,
+   "n_reports": 8,
    "sources": [
     {
      "title": "Xe điện bốc cháy ở trạm sạc siêu nhanh",
@@ -833,6 +921,22 @@
      "outlet": "Báo Dân trí",
      "lang": "vi",
      "published": "2026-12-17T14:24:00+00:00"
+    },
+    {
+     "title": "Xe điện bốc cháy khi đang cắm sạc siêu nhanh ở Trung Quốc",
+     "title_en": "Xe điện bốc cháy khi đang cắm sạc siêu nhanh ở Trung Quốc",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWl3amtpWVNBem9oRVprYmJoVkxtRHhiM2l2MXUzRVpxc3k0cVg0SzVHZ2NQdVRqcmszVGRLc3ZJYWx1RVpmemdIc2RCemd4QUFXNzR3cS1GcVEzeF8yRDI5Z1FnOWpZd3NjSFVfc3dsMEtPclNvXy16T2xJNS1semxwTHlfb19wdnRhNWE1Q1BPNVE4X21fY1hn?oc=5",
+     "outlet": "Báo Tiền Phong",
+     "lang": "vi",
+     "published": "2026-12-18T06:09:24+00:00"
+    },
+    {
+     "title": "Ô tô điện BYD Seal 06 bốc khói rồi cháy khi đang sạc siêu nhanh",
+     "title_en": "Ô tô điện BYD Seal 06 bốc khói rồi cháy khi đang sạc siêu nhanh",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWZCdl8yN1NOUFFNMGEwZHZFbnljcHBBUUg5TjJ2Njh6alFhczJEbUdoZmNPNmZVTHA3bHR3VlBnU2tvRnJqTWF4U0pjMXVKS0RDU2xZOU5pakVobWVCOXZ3QTZlRDZDb0JyNUlPR3cwSGd6bUtVOW5KbTlsSjZlWldGZnprNFRvNnE2R3NSSE1YeE5r?oc=5",
+     "outlet": "Báo VietNamNet",
+     "lang": "vi",
+     "published": "2026-12-18T06:47:00+00:00"
     }
    ]
   },
@@ -1057,34 +1161,6 @@
      "outlet": "Vietnam.vn",
      "lang": "tr",
      "published": "2026-12-17T15:44:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": 78,
-   "first_seen": "2026-12-16T11:26:15+00:00",
-   "last_seen": "2026-12-16T11:26:15+00:00",
-   "headline": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
-   "headline_orig": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
-   "lang": "es",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "BYD",
-   "model": "",
-   "country": "Spain",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
-     "title_en": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVlNwZEFxZm5jbmEwQzdYaElhN1hLQWtqZE9UdkZDZHF2RDNTa2c0dGkyZVZYRVA1Q1dVLTNNLTh2TTR4UHpydXU3M213RVphQl9JN2d1M0JHU29UVWl5RHM0bVQzOVBwNjRvTjI3dDlncFJ5dnV1c0lR?oc=5",
-     "outlet": "Planeta Red",
-     "lang": "es",
-     "published": "2026-12-16T11:26:15+00:00"
     }
    ]
   },
@@ -2034,7 +2110,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 46,
+   "n_reports": 50,
    "sources": [
     {
      "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
@@ -2043,6 +2119,14 @@
      "outlet": "Uzone.id",
      "lang": "id",
      "published": "2026-12-15T04:00:00+00:00"
+    },
+    {
+     "title": "Incendio de un BYD durante una carga ultrarrápida en China",
+     "title_en": "Incendio de un BYD durante una carga ultrarrápida en China",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWZkSm8xbmk2bzFBVjBKYzBwYWkwY096Q2tvNWJkbmJzSUNvejB1ZUFNY25wcHBUNV9nNGNtYVJ0alc5UjdsaGJrYWNMRkFkWjRHWmhhVFZyY2c3Q1JMaVRHNFBkeTZfSVFDcERPSkVTTjByNXRxWkU1VW1VbWRMcDBPZFl3SGpiWlRqZnhIQzI4S1ZHREFuWlRyZVB1UE5BdVBoRXJzeThrbFFSamVScmFkOUNqMEFETThmaA?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "es",
+     "published": "2026-12-15T08:00:00+00:00"
     },
     {
      "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
@@ -2059,6 +2143,14 @@
      "outlet": "OWRITE",
      "lang": "id",
      "published": "2026-12-16T11:18:21+00:00"
+    },
+    {
+     "title": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
+     "title_en": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVlNwZEFxZm5jbmEwQzdYaElhN1hLQWtqZE9UdkZDZHF2RDNTa2c0dGkyZVZYRVA1Q1dVLTNNLTh2TTR4UHpydXU3M213RVphQl9JN2d1M0JHU29UVWl5RHM0bVQzOVBwNjRvTjI3dDlncFJ5dnV1c0lR?oc=5",
+     "outlet": "Planeta Red",
+     "lang": "es",
+     "published": "2026-12-16T11:26:15+00:00"
     },
     {
      "title": "Carro da BYD pega fogo durante recarga Flash Charging na China",
@@ -2371,6 +2463,22 @@
      "outlet": "Vietnam.vn",
      "lang": "id",
      "published": "2026-12-17T15:34:59+00:00"
+    },
+    {
+     "title": "Um carro elétrico da BYD pegou fogo enquanto estava sendo carregado rapidamente na China.",
+     "title_en": "Um carro elétrico da BYD pegou fogo enquanto estava sendo carregado rapidamente na China.",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX25IeUZsaXVSYVdTa3QxWnEtb2g1WUtzaEJPVlNPWVF1TVVueWhfWGI0RGg2SlN2RFIzOVprbW9nZWdINkxQaG4wV3B0UEdoWUY2dW5fRm1sMzBlVE4wS3BhN2ljZUZ4UmVKN0dhUDd2b2Y3UUxaSXNOTzVIVHZ4WHBYeU1jbmFoMjhHR003dDA?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "pt",
+     "published": "2026-12-17T15:48:36+00:00"
+    },
+    {
+     "title": "Viral Mobil Sedan Ganteng BYD Seal Terbakar saat Ngecas dengan Flash Charging Buatan Pabrikan - Konteks.co.id",
+     "title_en": "Viral Mobil Sedan Ganteng BYD Seal Terbakar saat Ngecas dengan Flash Charging Buatan Pabrikan - Konteks.co.id",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTkYyZHVNeV8zUExENDdMSWkyaU1nSWpRX0QxWmUxZkJpZ29LbW1rRFhmUm5jYWZrOVlYU3ZMcHQ0ak9PMHY1U1VmV3hJUHkwQW84TmN4V0pMbGN4bGtNM095LWY2aFpPUnJUMzJMY1FhMjl3dHU4MHNYTnFSY1pzdEdDVjdoc01qSEdacXNIZi1OTWpfQVpRYnk1bkVGb1drRklZWndRaXl5cm1XR0tBQnY3cTJLOG1UdGtJYmgyY1VJZWRzX0pYckJFYW9iTTRDOVVOVlpR0gHbAUFVX3lxTE5LcHo3Vnd0ekJROXlUR1JwcUJaM3FJc0JoQ0FiR2k0WEoxbGN0ZTdZVThPVjJvV0R4QmI0QWltWVB4c0RRNXFMTE9pamxaTU1KRUVILUhZai1ydGVBd3FkYV82dzItVG9Mc1o0V0RQSklWRTZGbktob3N6M2FrbDFXamNKdkxWZGdrOXFlRE15ZGs2VTUzVTlFMl9OdDN3QmNYNWtFRHNFazJhYVU0MUhVYnNub1RMZWU1NzFXM2ozYXRiNzQ5Skt2czFyMUpwXy1oemJaMXlmbVNqZw?oc=5",
+     "outlet": "Konteks.co.id",
+     "lang": "id",
+     "published": "2026-12-17T15:58:15+00:00"
     },
     {
      "title": "BYD Seal 06 pega fogo durante carregamento ultrarápido no China; assista",
@@ -2959,7 +3067,7 @@
   {
    "id": 16,
    "first_seen": "2026-12-13T20:59:30+00:00",
-   "last_seen": "2026-12-14T13:54:32+00:00",
+   "last_seen": "2026-12-18T04:42:44+00:00",
    "headline": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
    "headline_orig": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
    "lang": "en",
@@ -2970,7 +3078,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 7,
+   "n_reports": 12,
    "sources": [
     {
      "title": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -3027,6 +3135,46 @@
      "outlet": "LINE TODAY",
      "lang": "zh",
      "published": "2026-12-14T13:54:32+00:00"
+    },
+    {
+     "title": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
+     "title_en": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbExaUVNucnVnRF8tQ0tFU2FjN2RhQnVWN0ZPcmdBWUpPOEZIUUNKbkhkUWNsRFItZGNIM1NLNzJUbTloRzZ5UTZFZjY5ZDVvT21oU28wbGJ3ZW5SR0NPZUFWY0szRnFjeVk3YXZ1VmZDUFJEVWxlMHNnbVE5WjZpSThnNG1pODlwTy01Nzk4dHI4dWVIUUNNVXV0T2IxS1RIWlVSbF9aR0Q3WVhOb3JoUGZBR0xCQlVVdVE?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "de",
+     "published": "2026-12-16T23:26:45+00:00"
+    },
+    {
+     "title": "Tesla suspend Robotaxi au Texas après un accident de Cybercab et renforce les restrictions de conduite autonome",
+     "title_en": "Tesla suspend Robotaxi au Texas après un accident de Cybercab et renforce les restrictions de conduite autonome",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVNfNElROFV3cUlSelJJVmhHUmlqUGVPajFEcVQwcHo5MWYzY2ZfUlptQ2tVWklvaUJEUTh0STA2UldUZEtrZ3Bzc2xkaTBwVS15ZmZab1NncjdTRFRCNU9nSVVqbm5VUlctdGttZllKeHJUY0Y1dFlSMnJpVUJfdnZuNlFwbjByUEh0NEdxQkJqZ2g1RURTOVItY0h2dE80bndQdDQ5MXd2OXBaOUhGTTY2d2wtTEpUR000T0lNMA?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "fr",
+     "published": "2026-12-16T23:26:45+00:00"
+    },
+    {
+     "title": "Tesla Cybercab: Unfall in Texas und App-Sperren",
+     "title_en": "Tesla Cybercab: Unfall in Texas und App-Sperren",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUxiZzdjZkxvV0xMbDdfakt4c3FZTVhpdnAyd2NQc2FKRG1BM1QwYWU3WWVROWhxUnROLWVobWxzcnVvSTJEbG5Xd3BmOERrRkJGNEJVWVRRZnVBS1RiellESWlzU0pMOHJNR2J6Y29vaUVGRFdZOWZBS2J5R2M4ZXFJVDhzcGEtMlVRcjJSQXo3REhIV2p0N0xHVQ?oc=5",
+     "outlet": "NeoTeo",
+     "lang": "de",
+     "published": "2026-12-18T03:18:33+00:00"
+    },
+    {
+     "title": "Accident du Cybercab de Tesla au Texas, à Round Rock",
+     "title_en": "Accident du Cybercab de Tesla au Texas, à Round Rock",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOczhJcno1RGEyQ21CWUVWTG5KTmh6N3pZZkt3azBUVUpDc25qMGp3MllpQkx0Mllpb0NhU1pGcGlHZzJoc3RRTHg3Mi1nWElyeTN5YnpvWHBSQl8teFlESkFNTndON182TDJ1ZnlVb1ZIUVktVktyNW8yYW1aMmVfWWNYamdZSW04Y1VjZExzeWdQOHBOUVVCNmsybDBaYVpOWUZHdXVLbk8xN0po?oc=5",
+     "outlet": "NeoTeo",
+     "lang": "fr",
+     "published": "2026-12-18T03:18:35+00:00"
+    },
+    {
+     "title": "테슬라 사이버캡 텍사스서 방호벽 충돌 : 자율주행 기술 안전성 시험대 올라",
+     "title_en": "테슬라 사이버캡 텍사스서 방호벽 충돌 : 자율주행 기술 안전성 시험대 올라",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5RSnFOWC1tNU9DbVg5czZ6akY3eHlQdmZudjh6bndUUXNGaHo0YVlYWXJIZ0Z5b3hrRTgw?oc=5",
+     "outlet": "Howl.Link",
+     "lang": "ko",
+     "published": "2026-12-18T04:42:44+00:00"
     }
    ]
   },
