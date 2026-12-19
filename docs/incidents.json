@@ -1,7 +1,128 @@
 {
- "generated": "2026-12-19T07:08:41+00:00",
- "count": 106,
+ "generated": "2026-12-19T13:06:04+00:00",
+ "count": 110,
  "incidents": [
+  {
+   "id": 166,
+   "first_seen": "2026-12-19T11:02:00+00:00",
+   "last_seen": "2026-12-19T12:28:12+00:00",
+   "headline": "國道3號追撞特斯拉翻落邊坡冒煙 2駕駛受傷1人受困",
+   "headline_orig": "國道3號追撞特斯拉翻落邊坡冒煙 2駕駛受傷1人受困",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "entrapment/extrication",
+   "types": [
+    "entrapment/extrication",
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "國道恐怖車禍！特斯拉遭撞墜邊坡 駕駛一度受困送醫",
+     "title_en": "國道恐怖車禍！特斯拉遭撞墜邊坡 駕駛一度受困送醫",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IdVBSREhtMHhCcTFUVVhlZkNpcklDdXpZdnRkLWgwamJLT2luWERPUV9SdXVrVjJtd1VZLUdoeldSQXdlMHBReDZZcXY1MVFzak03c0dR?oc=5",
+     "outlet": "東森新聞",
+     "lang": "zh",
+     "published": "2026-12-19T11:02:00+00:00"
+    },
+    {
+     "title": "國道3號追撞特斯拉翻落邊坡冒煙 2駕駛受傷1人受困",
+     "title_en": "國道3號追撞特斯拉翻落邊坡冒煙 2駕駛受傷1人受困",
+     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZGp3dDBSNThGNjVpS2RqcUtvWENBQ3A1b3NvS0Eta1d6WHg2UE5aUmRzcjNRMVBhRDdYNDJObkJmTmZGX3hHdTY1cmNwank3Ti1zbTlVNVhNNndaWTRuNlIzZlZycmxnYWcxYlBFWEkweUpjSW4xZ3pIQTlGWk9NUmVoQ0hZUlJDUUp3RVJCcDBfS3pCMXBBV0hUaS01ekxxMTFuU3hPOHpPeS10TTlsZmd5NC14M2FLTWdCejRiYVB2V1A5MFZDVlB5Unk2MjlxSkFWbk0tWEtudEtBWDhNWDBUUWN4QzlNYVNqdkxYT0ZIeENkbWZwb1BoYld4TjVpcTF2UXF5X1QxZGExYjBlODhCSUxwOElLSTJyT0R4dlpUV2s4Z2N5SXlvX2Z3YTVRY2ktYXoxV2hjUFYzcGFPZmlvcFVCc1RrdC1rWmFuZjZOcWUt?oc=5",
+     "outlet": "Yahoo新聞",
+     "lang": "zh",
+     "published": "2026-12-19T12:28:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "first_seen": "2026-12-19T10:50:13+00:00",
+   "last_seen": "2026-12-19T10:50:13+00:00",
+   "headline": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+   "headline_orig": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+     "title_en": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+     "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQWGFFOWJaOUtOT0xxTHFnMDNOQnhIMEQ1U0lfVVV6WW11TUNjNVR4SkNOa1BYSk5XQWxpcjVQT1QzWlpzMTlPMVd0TE1XQlBKYzU5UkpMRGRPeGdQbks2ZV9pUzI1WHVFVWhGTHhpUC02WkR0SUw1WjNYQWQ4TjI2cllBTU5SYVhkZGFiWFNVRVRLV1RqLV9SUV9laUpaZHBBZDRNR1IyeWM2cTZUcFRRX01jRm52bm83bFJPckh5SmhUWm9oM3gzbWlRQzJVdFpYb1h0NDIwRTN0UE9Nd1dKUHBDRG9NdHdXTVpOWHZUZ1dvcHpZSlhIOF9KdGVyLThIUlQ3Nk5YX2lyelZ5WHdVWVA2dnFLa2RHMmlncUxaSHQyRDFfdU9rMTNLak9YMzFDbTA5RE1XRU16dVVRWDhpSkhsREJjOWQ0M0JWRS04UXY0Uk1iaVNfN2ppR21oUm9UOXA0aGdnMFFVVC0wVlZMdFpaTGlLT3p6ZEtNcHBLX0xkM2pyWVRxWlB4aUxEc3JYVlFDSGwwaE44RTRjeWgyUnZMUFVIUTQ4R1piSnBZcjNzaXl2Y1B5dDJGa2h5dEM0?oc=5",
+     "outlet": "Yahoo新聞",
+     "lang": "zh",
+     "published": "2026-12-19T10:50:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "first_seen": "2026-12-19T10:35:00+00:00",
+   "last_seen": "2026-12-19T10:35:00+00:00",
+   "headline": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+   "headline_orig": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+     "title_en": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tblFzcXptYUo2ZHVEczQ1VDhLUENRRkN0YUlXbjlscEZ3NDZab1JrMmo2THJPdEpBV25rd3hwTDJ6TnpUWnlKWNIBTEFVX3lxTE9LbVc1WkZRX212TTFHVXdXekFSWjltYlR3TVB4bDM0UkxZVHg2aVJnMjVBSTNkOFdnSEttX1dqYjgydzZxdm9zd2phTXU?oc=5",
+     "outlet": "三立新聞",
+     "lang": "zh",
+     "published": "2026-12-19T10:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "first_seen": "2026-12-19T10:08:00+00:00",
+   "last_seen": "2026-12-19T10:08:00+00:00",
+   "headline": "Tesla, maniglie delle portiere di nuovo sotto accusa: padre e figlio intrappolati nelle fiamme",
+   "headline_orig": "Tesla, maniglie delle portiere di nuovo sotto accusa: padre e figlio intrappolati nelle fiamme",
+   "lang": "it",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Italy",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla, maniglie delle portiere di nuovo sotto accusa: padre e figlio intrappolati nelle fiamme",
+     "title_en": "Tesla, maniglie delle portiere di nuovo sotto accusa: padre e figlio intrappolati nelle fiamme",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlB6TXBFTTE3UlViWS03VE5KeVlOZ1JmWUpQbUNhSXJFZkRjSGgxN0dSLXBvUGVkLUlXVHprVzVydzFxcFBmay1hV3ZXRW50VGJHdjBMZEhEdzZzblplaDY4ai1hOTZPQ3JwNnlIeGhVb1hoaEdBRVZMLU93a0dyZTk1RHBqTUM5QmwyMmxRMU15ZU5fTzExVFBBTkJZci1KNlFGTVBTcno3Y0VM?oc=5",
+     "outlet": "Everyeye Auto",
+     "lang": "it",
+     "published": "2026-12-19T10:08:00+00:00"
+    }
+   ]
+  },
   {
    "id": 162,
    "first_seen": "2026-12-19T06:59:59+00:00",
@@ -115,30 +236,30 @@
    ]
   },
   {
-   "id": 158,
-   "first_seen": "2026-12-18T21:00:00+00:00",
-   "last_seen": "2026-12-18T21:00:00+00:00",
-   "headline": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
-   "headline_orig": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
-   "lang": "ko",
+   "id": 164,
+   "first_seen": "2026-12-18T21:26:16+00:00",
+   "last_seen": "2026-12-18T21:26:16+00:00",
+   "headline": "Foton EV Hiace catches fire while traveling from Kohalpur to Dhangadhi; no human casualties reported.",
+   "headline_orig": "Foton EV Hiace catches fire while traveling from Kohalpur to Dhangadhi; no human casualties reported.",
+   "lang": "en",
    "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
+   "primary_type": "fire (unspecified)",
    "types": [
-    "crash (no fire reported)"
+    "fire (unspecified)"
    ],
-   "make": "Tesla",
+   "make": "",
    "model": "",
-   "country": "South Korea",
+   "country": "United Kingdom",
    "suppression": [],
    "n_reports": 1,
    "sources": [
     {
-     "title": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
-     "title_en": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtM1Fyb09vYzlNR1dsRnJqeUpWNlB0QzJRdFNCcGR0QzJZeE9EbnZfOFpqcG91azExVTJDcUJSSTNlcXF4TG84X1RqWDMxNUFqQVIw0gFTQVVfeXFMUC0zUXJvT29jOU1HV2xGcmp5SlY2UHRDMlF0U0JwZHRDMll4T0Rudl84Wmpwb3VrMTFVMkNxQlJJM2VxcXhMbzhfVGpYMzE1QWpBUjA?oc=5",
-     "outlet": "서울경제",
-     "lang": "ko",
-     "published": "2026-12-18T21:00:00+00:00"
+     "title": "Foton EV Hiace catches fire while traveling from Kohalpur to Dhangadhi; no human casualties reported.",
+     "title_en": "Foton EV Hiace catches fire while traveling from Kohalpur to Dhangadhi; no human casualties reported.",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1Bhd01kcVBJQi1hbTJUb210NWI5akhzdlpRNFJLdFk3Yk1KdTFybnZMa1VtMjBEQUFKOHhSRnRkb2NiREdFUThUZnpnamhlVWhibjcwTFhfekZuS01CWVNzWUZvY2xuY1dyQjljTDMzbWUxRjBwTHB4bGFzenU4YnduRzJjVE5XOF9mLXZlU193UWk2MkxFSnVn?oc=5",
+     "outlet": "TechPana",
+     "lang": "en",
+     "published": "2026-12-18T21:26:16+00:00"
     }
    ]
   },
@@ -3942,7 +4063,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 28,
+   "n_reports": 30,
    "sources": [
     {
      "title": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -4057,6 +4178,14 @@
      "published": "2026-12-17T13:49:24+00:00"
     },
     {
+     "title": "테슬라, 사이버캡 충돌사고 후 텍사스 라운드록 로보택시 서비스 중단",
+     "title_en": "테슬라, 사이버캡 충돌사고 후 텍사스 라운드록 로보택시 서비스 중단",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbzV0UDZDQXMyUUVYQ29OdE9UYy1NTVpQM1FnOVZ6d3RPUDFjNWY0bHNRNGRPdEZVckVBazg2YWtjQkFuLUtfUTdmaElrVmxNSGxvR1RkeVpwbkNXMWxJTUNhUFo2X0ptdHpNcFlmU1N2YkVWUU5yRU9lUmw3cVhPWnZfWTFxay11MWJJQ0NUWDZpSFZEZm43Yzc1WDhqVmd4UlBjUDF0TVJOUQ?oc=5",
+     "outlet": "CEO Economy",
+     "lang": "ko",
+     "published": "2026-12-17T15:55:54+00:00"
+    },
+    {
      "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
      "title_en": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFhCejVnWTZOdGUxUjk4T0lBWTFWOUdtcXh1eThSM3Ewd1UxR0hLU1dWRXktLWV4Q0Y5eURjSGdKaVFsaGFadENIVHdYdWdMSkh6dUJPWWh6RnJ1dVdTNDVCVTRCXzlqWFBjRENTNnRpVVVVWm1uZDNIbkVvUnJxc2pyUlVEcVh2aVNZa3hiampYNVFXbkNJYndGd2ZXSDl0VEJoTTZnUmV3VGJPNVNHMA?oc=5",
@@ -4159,6 +4288,14 @@
      "outlet": "Quartz auf Deutsch",
      "lang": "de",
      "published": "2026-12-18T12:31:28+00:00"
+    },
+    {
+     "title": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
+     "title_en": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtM1Fyb09vYzlNR1dsRnJqeUpWNlB0QzJRdFNCcGR0QzJZeE9EbnZfOFpqcG91azExVTJDcUJSSTNlcXF4TG84X1RqWDMxNUFqQVIw0gFTQVVfeXFMUC0zUXJvT29jOU1HV2xGcmp5SlY2UHRDMlF0U0JwZHRDMll4T0Rudl84Wmpwb3VrMTFVMkNxQlJJM2VxcXhMbzhfVGpYMzE1QWpBUjA?oc=5",
+     "outlet": "서울경제",
+     "lang": "ko",
+     "published": "2026-12-18T21:00:00+00:00"
     },
     {
      "title": "운전대 없는 테슬라 '사이버캡', 텍사스서 방호벽 충돌…서비스 2주 만에 일부 지역 중단",
