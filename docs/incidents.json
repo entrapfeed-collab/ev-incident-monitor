@@ -1,7 +1,92 @@
 {
- "generated": "2026-12-19T13:06:04+00:00",
- "count": 110,
+ "generated": "2026-12-19T18:57:04+00:00",
+ "count": 113,
  "incidents": [
+  {
+   "id": 169,
+   "first_seen": "2026-12-19T17:28:50+00:00",
+   "last_seen": "2026-12-19T17:28:50+00:00",
+   "headline": "Yorkshire home's porch destroyed after charging electric vehicle bursts into flames",
+   "headline_orig": "Yorkshire home's porch destroyed after charging electric vehicle bursts into flames",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging",
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Yorkshire home's porch destroyed after charging electric vehicle bursts into flames",
+     "title_en": "Yorkshire home's porch destroyed after charging electric vehicle bursts into flames",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0ZCX0o5c2kzSzVGclJWSFI4WFU3WXNSSk5rZHBHeG5Ya3Z0U1AxRndSMGhTckdpejZWbnFfQXNfTGVZS040Q3JqY1BaUDdCbkNaOTRJRDBXbmNIMFh4NWpDZmctcmVnaDdNTjBSbGdWRWhxTTZrbk1GSmxYdDFWV1BNb2ZhT2Y4dzN2TFRTakZldFBTYW9ERU1IZU4?oc=5",
+     "outlet": "The York Press",
+     "lang": "en",
+     "published": "2026-12-19T17:28:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "first_seen": "2026-12-19T14:45:52+00:00",
+   "last_seen": "2026-12-19T14:45:52+00:00",
+   "headline": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
+   "headline_orig": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
+     "title_en": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMnRFbjZHVm03bVpUTUZKTGJjdFFLLU5iMEJVZ3RfUmhrWTczV2x0aDdxOE5zOXJCaERHSHNkOFVIZnBmZXRwOXpwcmo5MFBxOHNvdnhST0FUMm9TWE8wYk50ejM0SkR3OFRDbVZsYVVDQjdlZ2lCY01sYWNPR0tDaU1CQ19yY1hrdHFTcDBNd2ZzVjVoQmhlZ0syTVJjNE9W?oc=5",
+     "outlet": "Tampa Free Press",
+     "lang": "en",
+     "published": "2026-12-19T14:45:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "first_seen": "2026-12-19T11:58:07+00:00",
+   "last_seen": "2026-12-19T11:58:07+00:00",
+   "headline": "討論牆 | 電動車起火連4、5聲爆炸「她近半頭髮燒光露頭皮」 車頂拱起撕裂、座椅只剩鐵架",
+   "headline_orig": "討論牆 | 電動車起火連4、5聲爆炸「她近半頭髮燒光露頭皮」 車頂拱起撕裂、座椅只剩鐵架",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "討論牆 | 電動車起火連4、5聲爆炸「她近半頭髮燒光露頭皮」 車頂拱起撕裂、座椅只剩鐵架",
+     "title_en": "討論牆 | 電動車起火連4、5聲爆炸「她近半頭髮燒光露頭皮」 車頂拱起撕裂、座椅只剩鐵架",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JTnhNYXBFWjhUQl9ydVFmcmJkN1RIS2w4di1zbWlCdHlqZUt1aUFqYUh3dWlpeklxeDdHZTNjUWU4QzllNy1jUEpycFE0d29jVUFFSnVGNHdwTGVSWG8zMTFGcjk?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2026-12-19T11:58:07+00:00"
+    }
+   ]
+  },
   {
    "id": 166,
    "first_seen": "2026-12-19T11:02:00+00:00",
@@ -40,8 +125,52 @@
    ]
   },
   {
+   "id": 167,
+   "first_seen": "2026-12-19T10:35:00+00:00",
+   "last_seen": "2026-12-19T12:58:26+00:00",
+   "headline": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+   "headline_orig": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 3,
+   "sources": [
+    {
+     "title": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+     "title_en": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tblFzcXptYUo2ZHVEczQ1VDhLUENRRkN0YUlXbjlscEZ3NDZab1JrMmo2THJPdEpBV25rd3hwTDJ6TnpUWnlKWNIBTEFVX3lxTE9LbVc1WkZRX212TTFHVXdXekFSWjltYlR3TVB4bDM0UkxZVHg2aVJnMjVBSTNkOFdnSEttX1dqYjgydzZxdm9zd2phTXU?oc=5",
+     "outlet": "三立新聞",
+     "lang": "zh",
+     "published": "2026-12-19T10:35:00+00:00"
+    },
+    {
+     "title": "新竹國3交流道追撞車禍 特斯拉翻落邊坡冒煙2人輕傷",
+     "title_en": "新竹國3交流道追撞車禍 特斯拉翻落邊坡冒煙2人輕傷",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KaGpMc1ZRdEdsR2ZZbTVBY2xhYkZxdHNtS0F2c3l5bFExNmdTT0Nxb0JpUzNiNi1qOWFJdmtfaWt2ekZDdHo1YkJIX1J0a1p4TGEwcHdVTHllQjdNVE5QVWlTLVVFRHFGajRyRDV3NGhGcVBlM1HSAXZBVV95cUxOSmhqTHNWUXRHbEdmWW01QWNsYWJGcXRzbUtBdnN5eWxRMTZnU09DcW9CaVMzYjYtajlhSXZrX2lrdnpGQ3R6NWJCSF9SdGtaeExhMHB3VUx5ZUI3TVROUFVpUy1VRURxRmo0ckQ1dzRoRnFQZTNR?oc=5",
+     "outlet": "自由時報",
+     "lang": "zh",
+     "published": "2026-12-19T12:35:19+00:00"
+    },
+    {
+     "title": "新竹國3交流道追撞車禍特斯拉翻落邊坡冒煙2人輕傷- 股市爆料同學會",
+     "title_en": "新竹國3交流道追撞車禍特斯拉翻落邊坡冒煙2人輕傷- 股市爆料同學會",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FZGpUWTlRTG9xZ3d0WjRPaHdsX1VhM2ZJbmx0eE11dGxGZ0pILWE3SGI3MkN3dWRUOXpTWV9fMVI1SS1zTk5SY3BwWFJlczdOS0Q2ekpwU1Q?oc=5",
+     "outlet": "CMoney",
+     "lang": "zh",
+     "published": "2026-12-19T12:58:26+00:00"
+    }
+   ]
+  },
+  {
    "id": 168,
-   "first_seen": "2026-12-19T10:50:13+00:00",
+   "first_seen": "2026-12-19T10:09:00+00:00",
    "last_seen": "2026-12-19T10:50:13+00:00",
    "headline": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
    "headline_orig": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
@@ -55,8 +184,16 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
+    {
+     "title": "國三北上轉國一系統交流道口追撞事故 電動車翻落邊坡釀2傷",
+     "title_en": "國三北上轉國一系統交流道口追撞事故 電動車翻落邊坡釀2傷",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWWFPTkdpcFVMUklLM2NRVklaNGZYTjNhSmhGTTNyekd2Z2xTVTFXemNNSEZzRGlYYVRETE1uMkZKbFVJd2N3Qk1FZ29MaERPd05PZW12YmdXbm9BYnRGVlctYmZWNkdQUk9UU1NMWFU1Vng1eExiU2xOVHYyQ3M?oc=5",
+     "outlet": "壹蘋新聞網",
+     "lang": "zh",
+     "published": "2026-12-19T10:09:00+00:00"
+    },
     {
      "title": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
      "title_en": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
@@ -64,34 +201,6 @@
      "outlet": "Yahoo新聞",
      "lang": "zh",
      "published": "2026-12-19T10:50:13+00:00"
-    }
-   ]
-  },
-  {
-   "id": 167,
-   "first_seen": "2026-12-19T10:35:00+00:00",
-   "last_seen": "2026-12-19T10:35:00+00:00",
-   "headline": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
-   "headline_orig": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
-   "lang": "zh",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "Taiwan",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
-     "title_en": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tblFzcXptYUo2ZHVEczQ1VDhLUENRRkN0YUlXbjlscEZ3NDZab1JrMmo2THJPdEpBV25rd3hwTDJ6TnpUWnlKWNIBTEFVX3lxTE9LbVc1WkZRX212TTFHVXdXekFSWjltYlR3TVB4bDM0UkxZVHg2aVJnMjVBSTNkOFdnSEttX1dqYjgydzZxdm9zd2phTXU?oc=5",
-     "outlet": "三立新聞",
-     "lang": "zh",
-     "published": "2026-12-19T10:35:00+00:00"
     }
    ]
   },
@@ -480,6 +589,34 @@
      "outlet": "Mobile01",
      "lang": "zh",
      "published": "2026-12-18T11:12:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "first_seen": "2026-12-18T10:58:00+00:00",
+   "last_seen": "2026-12-18T10:58:00+00:00",
+   "headline": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
+   "headline_orig": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
+     "title_en": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZThSSHYzb3pjOHp5MVhuUk1SNkk1S1F2Zk1lLXN3SU9WYWtXZUF2Vjd3bTc5LXd1bnVyNVQ5dFJWZGEzSEJGdjBkczhPa2dqTnc1Tk1YWm9TTlNsa3BDRjNXSmJ2eEF3WkVMVW1aOGt5SlhIbWlJMkNxVHMxUQ?oc=5",
+     "outlet": "Supercar Blondie",
+     "lang": "en",
+     "published": "2026-12-18T10:58:00+00:00"
     }
    ]
   },
@@ -1553,34 +1690,6 @@
      "outlet": "Hartford Courant",
      "lang": "en",
      "published": "2026-12-17T02:31:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": 155,
-   "first_seen": "2026-12-16T23:10:00+00:00",
-   "last_seen": "2026-12-16T23:10:00+00:00",
-   "headline": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-   "headline_orig": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "India",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-     "title_en": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3BoT0t3QnlxNXVGTGFCMWpiMGxpVDU4dDRUX2RpVlU3QTNpRHk2YXJuZFg5SUJQUkRUc2RXdFlUVEdIT2pSdEZXWXRwQzdfaV8tbHZ0cE1DSkt5aFdORHhrRUFQb0I1RUY1R1lzUk56dkNIc1NvLU9Wa2EwQTc1OUVMNWV5aUlCMmdpcU9nSWl0SXVITDR3bEVqcW1nb3J2MW11TTVPWkJRamtfbkJR?oc=5",
-     "outlet": "Electrek",
-     "lang": "en",
-     "published": "2026-12-16T23:10:00+00:00"
     }
    ]
   },
@@ -2871,7 +2980,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 77,
+   "n_reports": 78,
    "sources": [
     {
      "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
@@ -3400,6 +3509,14 @@
      "outlet": "Limapagi",
      "lang": "id",
      "published": "2026-12-18T00:29:52+00:00"
+    },
+    {
+     "title": "Viral, Mobil Diduga BYD Seal 06 Terbakar Saat Pengisian Flash Charging",
+     "title_en": "Viral, Mobil Diduga BYD Seal 06 Terbakar Saat Pengisian Flash Charging",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmZyZmRTQXhNcjlsZ3FGOGo2YWxhcnBHU25MR1RMYnBKZHV6UGdHTm9pMzdycVNzYWYzN3ZyVEFGdERPWkJYQk9lVnRTWENsVGtRUkRXMDNiOTc2dVNKOWJ1S2ZJZjN2OTlYMHN4QnpQZVdZOVpnaUFFckNyTGU0ZUhJSWJ2TlNYS1J2OXVRdG1zeEZiOTY5cnk1ZEFubkpXX2N2bDBHbzlZUGxYNXc?oc=5",
+     "outlet": "Newest Indonesia",
+     "lang": "id",
+     "published": "2026-12-18T01:51:07+00:00"
     },
     {
      "title": "Mobil Listrik BYD Diduga Terbakar di Stasiun Flash Charging China",
@@ -4063,7 +4180,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 30,
+   "n_reports": 32,
    "sources": [
     {
      "title": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -4130,6 +4247,14 @@
      "published": "2026-12-15T13:50:41+00:00"
     },
     {
+     "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+     "title_en": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3BoT0t3QnlxNXVGTGFCMWpiMGxpVDU4dDRUX2RpVlU3QTNpRHk2YXJuZFg5SUJQUkRUc2RXdFlUVEdIT2pSdEZXWXRwQzdfaV8tbHZ0cE1DSkt5aFdORHhrRUFQb0I1RUY1R1lzUk56dkNIc1NvLU9Wa2EwQTc1OUVMNWV5aUlCMmdpcU9nSWl0SXVITDR3bEVqcW1nb3J2MW11TTVPWkJRamtfbkJR?oc=5",
+     "outlet": "Electrek",
+     "lang": "en",
+     "published": "2026-12-16T23:10:00+00:00"
+    },
+    {
      "title": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
      "title_en": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbExaUVNucnVnRF8tQ0tFU2FjN2RhQnVWN0ZPcmdBWUpPOEZIUUNKbkhkUWNsRFItZGNIM1NLNzJUbTloRzZ5UTZFZjY5ZDVvT21oU28wbGJ3ZW5SR0NPZUFWY0szRnFjeVk3YXZ1VmZDUFJEVWxlMHNnbVE5WjZpSThnNG1pODlwTy01Nzk4dHI4dWVIUUNNVXV0T2IxS1RIWlVSbF9aR0Q3WVhOb3JoUGZBR0xCQlVVdVE?oc=5",
@@ -4168,6 +4293,14 @@
      "outlet": "재경일보",
      "lang": "ko",
      "published": "2026-12-17T10:24:00+00:00"
+    },
+    {
+     "title": "Tesla Robotaxi Riders Saw Round Rock Blocked After a Cybercab Crash",
+     "title_en": "Tesla Robotaxi Riders Saw Round Rock Blocked After a Cybercab Crash",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTNNN005dUVRbFpGMWZCX1pnY3dCZFg1Zkd3Q0xvTXNDUEFDRTlyZHJRRlh4dDZDejBhalJMRy1ScElYQkZyRWtkLWFRd1I1cmZuWC14VTdnRXNzRnV6cEM2azRWdVpaY2x4RjdLLWQ0U0ZLbENlUktUOW9SQUZLeXdES0lROG14aWlFd01B?oc=5",
+     "outlet": "EVXL.co",
+     "lang": "en",
+     "published": "2026-12-17T13:11:00+00:00"
     },
     {
      "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
