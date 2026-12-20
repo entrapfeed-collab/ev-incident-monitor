@@ -1,7 +1,99 @@
 {
- "generated": "2026-12-20T13:11:06+00:00",
- "count": 131,
+ "generated": "2026-12-20T19:05:19+00:00",
+ "count": 132,
  "incidents": [
+  {
+   "id": 201,
+   "first_seen": "2026-12-20T17:45:00+00:00",
+   "last_seen": "2026-12-20T18:48:49+00:00",
+   "headline": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+   "headline_orig": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "China",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+     "title_en": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE9acG1hd2tNNGtieVNQcG1rTFlsTUVVYXp0eHNuNzZJaEo0aXJhclhfWXpQeHRETklIeGlZUjRhUkRHMWNXanpqTnJQOHVRc3lFcW5Ud1FZWnpuV216bHVHWmN2RlhPaE83ZTBlVE5vRGhiazZiX0l3YWxPZTRjdVFhcEU?oc=5",
+     "outlet": "Olive Press News Spain",
+     "lang": "en",
+     "published": "2026-12-20T17:45:00+00:00"
+    },
+    {
+     "title": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
+     "title_en": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHU1QWo1RXF5OWwwT2E4eXZZNkNzVHJFMDZUQU03VjZiQjVxQ3dfZlRqVVVRT2FweWx3eUQzY0JyQm5pM3BBS3pGWkZTQl8zaHpYT2xXRy05YVoxcVJzZnJhVmhXdW9zZjh1YU1WRkNRazh4dmtMUFRIc3BQQnFmMUZRMERlSDR3bG9RMXFrdzBwY2h2Z1BvMHQ3QnN5c2lHWC10dw?oc=5",
+     "outlet": "Nacionale",
+     "lang": "en",
+     "published": "2026-12-20T18:48:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "first_seen": "2026-12-20T14:32:00+00:00",
+   "last_seen": "2026-12-20T14:32:00+00:00",
+   "headline": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
+   "headline_orig": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
+     "title_en": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFBrTDRLMXJKNDV0WVA0OVRtN2x2Q2tBWFlQQllKVE9kNXBuNUc3Ymw4dlh2eXUxVVAzZzBuTnFLNDMySk1NTWpQX0FaUHZsSUJHR2c2U0xOOGk3UGtneF94UDJKZmpqWFFfWWZ0dUJxV05CdzFHUktDSUFTN3c5TkdabDdwVTl2YmhiSkZZaExrQUZQN1dzaFNxYlpTOEh2aFIzbTZkRmFWZw?oc=5",
+     "outlet": "Electric Vehicles",
+     "lang": "en",
+     "published": "2026-12-20T14:32:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "first_seen": "2026-12-20T12:28:12+00:00",
+   "last_seen": "2026-12-20T12:28:12+00:00",
+   "headline": "Mercedes Owners Of 12,000 EQB Models Were Told To Park Outdoors Over Fire Risk From The Battery, And A Proposed Class Action Claims They Also Lost Roughly A Fifth Of Battery Range",
+   "headline_orig": "Mercedes Owners Of 12,000 EQB Models Were Told To Park Outdoors Over Fire Risk From The Battery, And A Proposed Class Action Claims They Also Lost Roughly A Fifth Of Battery Range",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Mercedes-Benz",
+   "model": "EQB",
+   "country": "New Zealand",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mercedes Owners Of 12,000 EQB Models Were Told To Park Outdoors Over Fire Risk From The Battery, And A Proposed Class Action Claims They Also Lost Roughly A Fifth Of Battery Range",
+     "title_en": "Mercedes Owners Of 12,000 EQB Models Were Told To Park Outdoors Over Fire Risk From The Battery, And A Proposed Class Action Claims They Also Lost Roughly A Fifth Of Battery Range",
+     "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQYzhpMFItcGZLS3RRMU5lZTgwV0VzdlQ2dzhoQlRPY2gteV9WM3hXUDBqOE1HajdTNXYwWWJTZmM2YXB1Nk5uOU5JWktUNlNnUnROeFdWWU5CZFMzeUVjYjlrZlU1dlp6czViRXhxclloNlFCRnpYdWtlRlBneFg4Z2lHRmFQN29mZGZrQkdCdC05WjJSOVQ0TGQ1VmNOVFFyNTRSeTFhbGpvdl9ZRElxMFRIM0pIS0NNWmZzYUFVN0o4S3QwZlBLT3Y3TXRkaDZVUm5SV1NLRlV0eGFQeUhGei1GX191OFQyVjV4dG5WR3JIQkJUVHNvbEdPRWE1OGdKeWFaWWdmd1lEMmVOcGNaTmU2M3NVTnd5WkNZSTBiQmgwbDc5dW43cWs4VzBMc3cwUTJMQ2E5VUs4bUtUT0htS1l4YlBxYTlLcEU4OGRRd2FVSkg0WDFQdHVZRkZDU2Q4WFZTRw?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-20T12:28:12+00:00"
+    }
+   ]
+  },
   {
    "id": 188,
    "first_seen": "2026-12-20T06:24:53+00:00",
@@ -515,7 +607,7 @@
   {
    "id": 159,
    "first_seen": "2026-12-19T06:00:00+00:00",
-   "last_seen": "2026-12-19T06:00:00+00:00",
+   "last_seen": "2026-12-20T18:27:00+00:00",
    "headline": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "headline_orig": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "lang": "en",
@@ -525,10 +617,10 @@
     "fire while charging"
    ],
    "make": "Jaguar",
-   "model": "",
+   "model": "I-Pace",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 3,
    "sources": [
     {
      "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
@@ -537,6 +629,22 @@
      "outlet": "The Telegraph",
      "lang": "en",
      "published": "2026-12-19T06:00:00+00:00"
+    },
+    {
+     "title": "Jaguar caps charging at 90% on 17,700 UK I-Pace EVs over battery fire risk",
+     "title_en": "Jaguar caps charging at 90% on 17,700 UK I-Pace EVs over battery fire risk",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVZEeWpwR0s3bnhoZGJJcVpvdU1rREVfSlJVdF80dXdfS1R4SndUNDN6dUNaRFFKTVZ1UzFwTUd3cUpHdi1HR3VKUFhOYmxpRi1LRHpJdWk5VVgyRGRKY1h5em5ET3o2NkxWMDdZcHFIblpPNS1JMG5XLS0tNjJzcmJxamNaaDRMb2tiR2s2MlYtR2FUZm01emtHV0tBM0kyeUsxS0FPdFY?oc=5",
+     "outlet": "MLQ.ai",
+     "lang": "en",
+     "published": "2026-12-20T16:53:34+00:00"
+    },
+    {
+     "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+     "title_en": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcW9UcElfVktVTE9TT3FRU1loOHB4OHlNalhOdkFNSHFKU0szYkZwUmRJYkFIUXZpWlFZa1FpSUZVdS1BeC1wSmRtbU15MGdTdEtoM0Q3R2UyX21YaVJLak9tMjlOM2VvNmktWjdrYUJoS25xdUVpTXJmeFdBMUFWY3dsei1ISW5SUE9BdUVDLWFpUkxlMEZBX2UwT0I4N1JIeG5rOWJtekZnUzFXYkE?oc=5",
+     "outlet": "The Guardian",
+     "lang": "en",
+     "published": "2026-12-20T18:27:00+00:00"
     }
    ]
   },
@@ -719,7 +827,7 @@
   {
    "id": 161,
    "first_seen": "2026-12-18T18:51:00+00:00",
-   "last_seen": "2026-12-18T18:51:00+00:00",
+   "last_seen": "2026-12-18T23:48:00+00:00",
    "headline": "Tesla driver blames driver-assist system for construction zone crash in Pinal County",
    "headline_orig": "Tesla driver blames driver-assist system for construction zone crash in Pinal County",
    "lang": "en",
@@ -732,7 +840,7 @@
    "model": "",
    "country": "India",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Tesla driver blames driver-assist system for construction zone crash in Pinal County",
@@ -741,6 +849,14 @@
      "outlet": "AZ Family",
      "lang": "en",
      "published": "2026-12-18T18:51:00+00:00"
+    },
+    {
+     "title": "Tesla driver blames driver-assist system after crashing in Pinal County work zone",
+     "title_en": "Tesla driver blames driver-assist system after crashing in Pinal County work zone",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeUhFTkJEMTJUZW5zcHNjb0xnUUFDM0prSG95MXVfdGNmb3ltRDhqZTVaU05uZ3g1YVNtNExseFFZa183OW9MbloxeXphYlFCQ1ZNZlp2OUk1OVdmbWpiNzczR1dfY3BValZRUGRreWdseTkxVUNQMHJ0YnBIRklDV001akNnb3B0aXNwbFJvYnhDQ2QzRW90U0lmSjdXRUZPbDVzcENRNkpJaXRFRWQ0UW5jYU5PbTBtREZlaFAzZmJDR3NEVlJIS0FXdHRmZW4xV3FLOWZfbG1SZm1FNXc?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-18T23:48:00+00:00"
     }
    ]
   },
@@ -760,7 +876,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 5,
    "sources": [
     {
      "title": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
@@ -785,6 +901,14 @@
      "outlet": "Hoodline",
      "lang": "en",
      "published": "2026-12-19T02:15:08+00:00"
+    },
+    {
+     "title": "Tesla Robotaxi app blocks rides in Round Rock and Pflugerville after Cybercab crash",
+     "title_en": "Tesla Robotaxi app blocks rides in Round Rock and Pflugerville after Cybercab crash",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdGEwQlFRV1JhbnEyNUkxZzQzUEptUXJ3el85NTJxSmFVdTltUF9UUEhQM3Z0ZkoyaUtpOHJhYllfcm9RaHlVQXFGT3AyLWNWQTlCbHpGTlRYNmFkUVd4anQzUTMxdW1DUFB6LXBEc3VBWDA5aTNEakJhR2c1T0ZzLUR1WFZ1YkJtX1FuQlJOUGduNWxrLVhNY1MxUHhMQUJyZU50cjljdWtUNlk2d3BuM290dHUzbFk?oc=5",
+     "outlet": "KEYE",
+     "lang": "en",
+     "published": "2026-12-19T03:47:47+00:00"
     },
     {
      "title": "Tesla Hentikan Robotaxi Round Rock Usai Cybercab Kecelakaan",
@@ -935,7 +1059,7 @@
   {
    "id": 141,
    "first_seen": "2026-12-18T11:12:15+00:00",
-   "last_seen": "2026-12-18T11:12:15+00:00",
+   "last_seen": "2026-12-20T16:37:47+00:00",
    "headline": "比亞迪電動車在閃充過程中起火",
    "headline_orig": "比亞迪電動車在閃充過程中起火",
    "lang": "zh",
@@ -948,7 +1072,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "比亞迪電動車在閃充過程中起火",
@@ -957,6 +1081,14 @@
      "outlet": "Mobile01",
      "lang": "zh",
      "published": "2026-12-18T11:12:15+00:00"
+    },
+    {
+     "title": "西班牙港口遇強風暴 255輛比亞迪電動車起火（視頻）",
+     "title_en": "西班牙港口遇強風暴 255輛比亞迪電動車起火（視頻）",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BTHhwQzdhSS1CTWw2b05ISlIza3VaZHk1RHJQSEFnNWFhaF9kVXRMTUx5VDNISHRja3F2bnVjQUNyMmJ4R3pxbVMwQW1kV0JYUVJwdkpkdTFyM1FkWFNmVNIBZkFVX3lxTE95TmxsczFkOVU5MWFEM2xSVGRnV1BiZ0dtWnlETWdmR19VakZaSmtXMFdxaDhvZXJ4eXI1RUVrekV5YmpETDlDMjlIR0dXQXZOMlpvb1RfT0xCNnVBRlhEVEJPTExwZw?oc=5",
+     "outlet": "新唐人電視台",
+     "lang": "zh",
+     "published": "2026-12-20T16:37:47+00:00"
     }
    ]
   },
@@ -991,7 +1123,7 @@
   {
    "id": 144,
    "first_seen": "2026-12-18T10:57:22+00:00",
-   "last_seen": "2026-12-18T10:57:22+00:00",
+   "last_seen": "2026-12-20T17:19:00+00:00",
    "headline": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
    "headline_orig": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
    "lang": "tr",
@@ -1004,7 +1136,7 @@
    "model": "",
    "country": "Turkey",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
@@ -1013,6 +1145,14 @@
      "outlet": "12punto",
      "lang": "tr",
      "published": "2026-12-18T10:57:22+00:00"
+    },
+    {
+     "title": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
+     "title_en": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9haEI4N2FOSDZCWVgzalVyN2dDcW1pNUxvZTF6ZWYwdy1PdDgyY0l0bHZLajBNZkxWaUJDcWpveGhhYnlwbVZiNEtJNmNPb0FOSHpvZ05ObWxyejFlc084b29obUdfc0oybHo2Ti0zQUJxbDQxX1FqTmVn?oc=5",
+     "outlet": "Erzincan Haberleri",
+     "lang": "tr",
+     "published": "2026-12-20T17:19:00+00:00"
     }
    ]
   },
@@ -1265,34 +1405,6 @@
    ]
   },
   {
-   "id": 131,
-   "first_seen": "2026-12-18T07:16:58+00:00",
-   "last_seen": "2026-12-18T07:16:58+00:00",
-   "headline": "BYD Car Fire During Ultrafast Charging in China",
-   "headline_orig": "BYD Car Fire During Ultrafast Charging in China",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "fire while charging",
-   "types": [
-    "fire while charging"
-   ],
-   "make": "BYD",
-   "model": "",
-   "country": "China",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "BYD Car Fire During Ultrafast Charging in China",
-     "title_en": "BYD Car Fire During Ultrafast Charging in China",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWNaMHBnVjExdVQtSGFtdk5GWUFkNWFPek42bTJwX1FpTmxQQmk2NzhWRzZROHlrYkNFNl9CQkpxYmVPVUw0ellXV2VXYjExeG83NGplTk5VMzI2S1htWDVoMTRqMDYzaS13bjlZSG9RSVZfbnJBb0dESVRpcXZQN0dGZmVfcjUyZThEWVJXeVVFRlFWc180UlVRRlI5UXMyemp2VFpwRWYzSmlZRGo0M25jZUVCVk04WUo4M3RR?oc=5",
-     "outlet": "KarloBag.eu",
-     "lang": "en",
-     "published": "2026-12-18T07:16:58+00:00"
-    }
-   ]
-  },
-  {
    "id": 149,
    "first_seen": "2026-12-18T07:16:58+00:00",
    "last_seen": "2026-12-18T07:16:58+00:00",
@@ -1409,34 +1521,6 @@
      "outlet": "24/7 Wall St.",
      "lang": "en",
      "published": "2026-12-18T15:38:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 189,
-   "first_seen": "2026-12-18T00:35:55+00:00",
-   "last_seen": "2026-12-18T00:35:55+00:00",
-   "headline": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
-   "headline_orig": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
-   "lang": "de",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
-     "title_en": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0weTRSeU9uXzh0ZjhyRHJpVTl4VDNiQ1A1ZVh5TDg1cnFYMUN5eVhTdGxvZW43SnZkS1dwUUQ1bFRVLUJMckVicWgwOHppc19KNHZ2SkY3c2FtMEpfQXV6Tk9hTVN4YzUwTTFqRFR5dw?oc=5",
-     "outlet": "TechRitual",
-     "lang": "de",
-     "published": "2026-12-18T00:35:55+00:00"
     }
    ]
   },
@@ -1835,7 +1919,7 @@
   {
    "id": 120,
    "first_seen": "2026-12-17T14:21:06+00:00",
-   "last_seen": "2026-12-17T15:51:52+00:00",
+   "last_seen": "2026-12-18T08:00:00+00:00",
    "headline": "รถยนต์ไฟฟ้า BYD เกิดไฟไหม้ขณะกำลังชาร์จไฟแบบเร็ว",
    "headline_orig": "รถยนต์ไฟฟ้า BYD เกิดไฟไหม้ขณะกำลังชาร์จไฟแบบเร็ว",
    "lang": "th",
@@ -1845,10 +1929,10 @@
     "fire (unspecified)"
    ],
    "make": "BYD",
-   "model": "",
+   "model": "SEAL",
    "country": "Thailand",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "รถยนต์ไฟฟ้า BYD เกิดไฟไหม้ขณะกำลังชาร์จไฟแบบเร็ว",
@@ -1865,6 +1949,14 @@
      "outlet": "Vietnam.vn",
      "lang": "th",
      "published": "2026-12-17T15:51:52+00:00"
+    },
+    {
+     "title": "รถยนต์ไฟฟ้า BYD Seal 06 เกิดควันและลุกไหม้ขณะกำลังชาร์จไฟแบบเร็ว",
+     "title_en": "รถยนต์ไฟฟ้า BYD Seal 06 เกิดควันและลุกไหม้ขณะกำลังชาร์จไฟแบบเร็ว",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWdmZHVBXzF6TlJWUTN4U3UxWERXN1RyTjVBRlNFSWtTSkpZNmtiWkREeHdtWmVNZDZoZ1FaOW1XdDJac2NON2lTdnlhZ1pkYWlGZmdWSWZ1WEtHSklLYUp3eFFVUTFJajEyNHVaU0stb3RNSDlOR0I3cVhIVmlTMnJnUUY1TEdrWDJlOG9EWm5DZW8?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "th",
+     "published": "2026-12-18T08:00:00+00:00"
     }
    ]
   },
@@ -3534,7 +3626,7 @@
   {
    "id": 90,
    "first_seen": "2026-12-15T04:00:00+00:00",
-   "last_seen": "2026-12-20T12:43:28+00:00",
+   "last_seen": "2026-12-20T14:30:00+00:00",
    "headline": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "headline_orig": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "lang": "en",
@@ -3548,7 +3640,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 82,
+   "n_reports": 84,
    "sources": [
     {
      "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
@@ -4135,6 +4227,14 @@
      "published": "2026-12-18T06:55:00+00:00"
     },
     {
+     "title": "BYD Car Fire During Ultrafast Charging in China",
+     "title_en": "BYD Car Fire During Ultrafast Charging in China",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWNaMHBnVjExdVQtSGFtdk5GWUFkNWFPek42bTJwX1FpTmxQQmk2NzhWRzZROHlrYkNFNl9CQkpxYmVPVUw0ellXV2VXYjExeG83NGplTk5VMzI2S1htWDVoMTRqMDYzaS13bjlZSG9RSVZfbnJBb0dESVRpcXZQN0dGZmVfcjUyZThEWVJXeVVFRlFWc180UlVRRlI5UXMyemp2VFpwRWYzSmlZRGo0M25jZUVCVk04WUo4M3RR?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "en",
+     "published": "2026-12-18T07:16:58+00:00"
+    },
+    {
      "title": "BYD Seal 06 전기차가 급속 충전 중 연기가 나기 시작하더니 화재가 발생했습니다.",
      "title_en": "BYD Seal 06 전기차가 급속 충전 중 연기가 나기 시작하더니 화재가 발생했습니다.",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUNYVU45OEdZZFdvaVJrcDRQQ0ZCcGlCalV1SkZHU3p0aEl6YzNwUi04MXRaTGFfbXZiRktyeDhuVFpjNXJzckJSMmlYb1JiMGIxV2gzMUpUelBkQ1NKM042dWstTkxoOTZaakpmb01xdXJOSWxjYUlYT1dvUzlMaVVlZU5kYmo5elJCdzA4dnAzd3M?oc=5",
@@ -4205,6 +4305,14 @@
      "outlet": "MUNDIARIO",
      "lang": "es",
      "published": "2026-12-20T12:43:28+00:00"
+    },
+    {
+     "title": "Fogo em carro da BYD na China testa promessa de recarga ultrarrápida",
+     "title_en": "Fogo em carro da BYD na China testa promessa de recarga ultrarrápida",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVZoNEdkd0x4NW90dW4xblg5TzR5S0hlRVF0R2ZXNGZVMGl2WDVqbVFGdjM2a3JJMVlvSkptNWpKcTBQdXlMVnA4aDFQZ2JwMUxFNEFvcm9WV2hSRGxsWGJEVGxEeTNlSmtOMmExVl9yTmRZd3M4VHJ1WklBaGNaNWVYNHdQMTRQOVhSMV9RSU9GOXBjeHBzMG9fUThNd3o2QkR1dDQ0RnR5MW_SAbABQVVfeXFMTktlbzl4NjRRX2RuNzdzSTUxSVpqQjluV0xCWVl4WW1JN0hjVlhYc0ozX2Q1OEl2U2s1cy1zM1ZrSDByYW1VMzRBWDN3Qm1vMjhNZ1FtdElJQWJZRFBCYnF1WTVTZXVlTFNXZ19RZ08zUEZETVhKeGFyZHZReXZYcFM4OFVYdG9JdWVzdzQ1dzN4Z1hiQms1LVdKTEJMUUFqb2U0UjRxSnh6YlRtZThmN0k?oc=5",
+     "outlet": "O Cafezinho",
+     "lang": "pt",
+     "published": "2026-12-20T14:30:00+00:00"
     }
    ]
   },
@@ -4780,7 +4888,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 39,
+   "n_reports": 40,
    "sources": [
     {
      "title": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -4965,6 +5073,14 @@
      "outlet": "BeritaJejaring.co.id",
      "lang": "en",
      "published": "2026-12-17T22:15:00+00:00"
+    },
+    {
+     "title": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+     "title_en": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0weTRSeU9uXzh0ZjhyRHJpVTl4VDNiQ1A1ZVh5TDg1cnFYMUN5eVhTdGxvZW43SnZkS1dwUUQ1bFRVLUJMckVicWgwOHppc19KNHZ2SkY3c2FtMEpfQXV6Tk9hTVN4YzUwTTFqRFR5dw?oc=5",
+     "outlet": "TechRitual",
+     "lang": "de",
+     "published": "2026-12-18T00:35:55+00:00"
     },
     {
      "title": "Deputies seek video after deadly Tesla, motorcycle crash in West Palm Beach",
