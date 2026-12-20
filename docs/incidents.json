@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T18:57:04+00:00",
- "count": 113,
+ "generated": "2026-12-20T01:15:52+00:00",
+ "count": 119,
  "incidents": [
   {
    "id": 169,
@@ -319,7 +319,7 @@
   {
    "id": 163,
    "first_seen": "2026-12-18T23:45:00+00:00",
-   "last_seen": "2026-12-18T23:45:00+00:00",
+   "last_seen": "2026-12-19T22:49:00+00:00",
    "headline": "5 Berita Terpopuler Sabtu 19 Desember 2026: Gemini Titanium hingga BYD Terbakar",
    "headline_orig": "5 Berita Terpopuler Sabtu 19 Desember 2026: Gemini Titanium hingga BYD Terbakar",
    "lang": "id",
@@ -332,7 +332,7 @@
    "model": "",
    "country": "Indonesia",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "5 Berita Terpopuler Sabtu 19 Desember 2026: Gemini Titanium hingga BYD Terbakar",
@@ -341,6 +341,42 @@
      "outlet": "Berita Nasional - Media Pencerah Bangsa",
      "lang": "id",
      "published": "2026-12-18T23:45:00+00:00"
+    },
+    {
+     "title": "5 Berita Terpopuler Minggu 20 Desember 2026: Dana Nasabah Terdebet Ulang, Gemini Titaniun hingga Mobil BYD Terbakar",
+     "title_en": "5 Berita Terpopuler Minggu 20 Desember 2026: Dana Nasabah Terdebet Ulang, Gemini Titaniun hingga Mobil BYD Terbakar",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdWdhbVNpVkpuek9WajFvcE10MDNKX1g1aW5GQlVUY19rZWxOZHA2d2xZWnh4emxwVnpHREVNOEwyZFJiX0laRmUxTEN5YzdfNE9ZN2J5WDFaWUtSUWhfTmtWaVB3TEhKYU9iV3ptQnJqQTlTM1JiX2Z6Sm5CTkVOZk56NlFMTFhDbU5ST3VkUFdnYkxTQThPYnpqYlZyUzVUQ0tRWE0xYjZmMWVDWVlqWTJLQklVa3hKM3A5aWwtcUc4NFhTWlNOb2RpLW54VURwMHVvbl9yLThFTWFjQTY2OUQxeGFXOTJvekE?oc=5",
+     "outlet": "Berita Nasional - Media Pencerah Bangsa",
+     "lang": "id",
+     "published": "2026-12-19T22:49:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "first_seen": "2026-12-18T22:39:21+00:00",
+   "last_seen": "2026-12-18T22:39:21+00:00",
+   "headline": "GAC's EV Aion Y catches fire while moving in Bharatpur, Chitwan; one person burnt to death.",
+   "headline_orig": "GAC's EV Aion Y catches fire while moving in Bharatpur, Chitwan; one person burnt to death.",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "GAC's EV Aion Y catches fire while moving in Bharatpur, Chitwan; one person burnt to death.",
+     "title_en": "GAC's EV Aion Y catches fire while moving in Bharatpur, Chitwan; one person burnt to death.",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qQ2wtVzhVelNERlZheGFacXdBNUw3R09GYnVnZTVrUFNybXlmOEZpVUpZSExEWURGTWF2bDEzUzk0N0hRa1BESExzSkNiMk9TUG5QckdJbW5GOTZNSW9Tc2QtY3I4NGxrUWEyUUlKWVd3MUtFaG9FYUtPNTh3TXc?oc=5",
+     "outlet": "TechPana",
+     "lang": "en",
+     "published": "2026-12-18T22:39:21+00:00"
     }
    ]
   },
@@ -401,11 +437,11 @@
    ]
   },
   {
-   "id": 153,
-   "first_seen": "2026-12-18T15:38:00+00:00",
-   "last_seen": "2026-12-18T15:38:00+00:00",
-   "headline": "Another Threat to Its Future, Tesla Robotaxi Crash",
-   "headline_orig": "Another Threat to Its Future, Tesla Robotaxi Crash",
+   "id": 175,
+   "first_seen": "2026-12-18T16:22:15+00:00",
+   "last_seen": "2026-12-19T02:15:08+00:00",
+   "headline": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
+   "headline_orig": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
    "lang": "en",
    "category": "passenger EV",
    "primary_type": "crash (no fire reported)",
@@ -416,15 +452,31 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 3,
    "sources": [
     {
-     "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
-     "title_en": "Another Threat to Its Future, Tesla Robotaxi Crash",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnIxU3RDa3ZnXzZORFd5SjF5Ukx6TGlSM3IycFhvTEptZzBHaU8zRWRhSzdiT1JXWUlVUXZFWjZGT0RCQy1VbVdHWFBOUVB2TENpSlZrVUJZMlY0aVBSWi1aZVZWMGtPaXNCZTlCUzhpMklRNVRhZ0h4MjRsdGdRdk1HYWNJR3MxUGdQUWdfcHZRRTNIbmV6bA?oc=5",
-     "outlet": "24/7 Wall St.",
+     "title": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
+     "title_en": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHBnQVdXdFBaU05tNGpJQVY5eTMzQ1dYSVQydmUxNE00ZWlIeGcyaVB1WnFDLUI0X25JY3dQcC1aTTV6eW5mV0hkMGIyaFUzT1A2Vi1VTDNQRWwydkJ1SDZXNllVT0dtekF3X0RxaTJHTkszZlYySXJsQldsMUZ0ZjBkRXFzSllxejF2Nk5BemFiVk5wb2NfN2pRMlNCYW9SZTZiNg?oc=5",
+     "outlet": "KEYE",
      "lang": "en",
-     "published": "2026-12-18T15:38:00+00:00"
+     "published": "2026-12-18T16:22:15+00:00"
+    },
+    {
+     "title": "Tesla Cybercab Crash in Round Rock Blocks Robotaxi Service",
+     "title_en": "Tesla Cybercab Crash in Round Rock Blocks Robotaxi Service",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3VEUEpYX21CSWdSSG1iR1l2RnZaLURBX2xrY3Zvd1BVNHlKcVZ5S3RqbFFLRXl5ODR1T0lJbVpidjhINGxqTFV3eFJCR2NGLS02ems3X0sydExOLUZ5cmNRS3JncWZRdEJsWVRRaGQzMGJQRmw2RGdNOXNBb0FoM3BBbHJEQ2tMTnFFRUV2UVBFdW96eGhFSlp3d09XOVVmS2VXaHRGQngwNkdI?oc=5",
+     "outlet": "Hoodline",
+     "lang": "en",
+     "published": "2026-12-19T02:15:08+00:00"
+    },
+    {
+     "title": "Police Seek Tesla Video After Round Rock Cybercab Crash; Service Reports Differ",
+     "title_en": "Police Seek Tesla Video After Round Rock Cybercab Crash; Service Reports Differ",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3VEUEpYX21CSWdSSG1iR1l2RnZaLURBX2xrY3Zvd1BVNHlKcVZ5S3RqbFFLRXl5ODR1T0lJbVpidjhINGxqTFV3eFJCR2NGLS02ems3X0sydExOLUZ5cmNRS3JncWZRdEJsWVRRaGQzMGJQRmw2RGdNOXNBb0FoM3BBbHJEQ2tMTnFFRUV2UVBFdW96eGhFSlp3d09XOVVmS2VXaHRGQngwNkdI?oc=5",
+     "outlet": "Hoodline",
+     "lang": "en",
+     "published": "2026-12-19T02:15:08+00:00"
     }
    ]
   },
@@ -813,6 +865,34 @@
    ]
   },
   {
+   "id": 179,
+   "first_seen": "2026-12-18T08:58:13+00:00",
+   "last_seen": "2026-12-18T08:58:13+00:00",
+   "headline": "Tesla Cybercab crash: Police say robotaxi took 'evasive action'",
+   "headline_orig": "Tesla Cybercab crash: Police say robotaxi took 'evasive action'",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United Kingdom",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla Cybercab crash: Police say robotaxi took 'evasive action'",
+     "title_en": "Tesla Cybercab crash: Police say robotaxi took 'evasive action'",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanNza2prcGNWUGtvMmVQZm0xVXJrTFAwa2NvcTh3N1doVEtFSGUwQUlPYkhMNF82SUJQb2dNd2ZHMkxKRWdmMXFzZDdMUS1wTFVvbENmeHBOUG9KU3FnMi0tWFg5SHV5Q1ZvLURIUFJZVlU5V2FweTVPdUJqV3NJR2pDU3pjdkJzOUNiSDFsTWRDMmNpeWNwU3Fmc0xKNW8?oc=5",
+     "outlet": "Seeking Alpha",
+     "lang": "en",
+     "published": "2026-12-18T08:58:13+00:00"
+    }
+   ]
+  },
+  {
    "id": 157,
    "first_seen": "2026-12-18T08:53:51+00:00",
    "last_seen": "2026-12-18T08:53:51+00:00",
@@ -1009,6 +1089,78 @@
    ]
   },
   {
+   "id": 153,
+   "first_seen": "2026-12-18T01:05:00+00:00",
+   "last_seen": "2026-12-18T15:38:00+00:00",
+   "headline": "Another Threat to Its Future, Tesla Robotaxi Crash",
+   "headline_orig": "Another Threat to Its Future, Tesla Robotaxi Crash",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Tesla robotaxi app blocks some Austin-area trips after crash",
+     "title_en": "Tesla robotaxi app blocks some Austin-area trips after crash",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN2szZXBpSmRjNTk0M3UyUWNENjFHTEZLLVNFVE80QklVajVad202MG5QX3dicXV4M0JYT19ub0FpOU5UdUVqb3FiTm1NNFkzUE14V3pRVkQ4TzA5eDVjM3pRZTVaNFNWai13QTJJakNnV0ZkamRSRk5ZeS1UVHJLdWd6VmJzV2lEdGw0?oc=5",
+     "outlet": "Yahoo",
+     "lang": "en",
+     "published": "2026-12-18T01:05:00+00:00"
+    },
+    {
+     "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
+     "title_en": "Another Threat to Its Future, Tesla Robotaxi Crash",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnIxU3RDa3ZnXzZORFd5SjF5Ukx6TGlSM3IycFhvTEptZzBHaU8zRWRhSzdiT1JXWUlVUXZFWjZGT0RCQy1VbVdHWFBOUVB2TENpSlZrVUJZMlY0aVBSWi1aZVZWMGtPaXNCZTlCUzhpMklRNVRhZ0h4MjRsdGdRdk1HYWNJR3MxUGdQUWdfcHZRRTNIbmV6bA?oc=5",
+     "outlet": "24/7 Wall St.",
+     "lang": "en",
+     "published": "2026-12-18T15:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "first_seen": "2026-12-18T00:12:08+00:00",
+   "last_seen": "2026-12-18T09:34:51+00:00",
+   "headline": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
+   "headline_orig": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
+     "title_en": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZhNUlvN0RnSjJ5VDJjaUdyOGRNV3JFUFRpdmtERjhVcEswaVlkT2xaa0lMQ1h3aE43Qmc4YmFTbVY2blhBWFlnYlNzVE52UW5za3lVRHVCMklNbmpJNHFUVmVXelZ2aWFXVVM4YzVIaG9PZm9UaXRBRVhTendma3pPZDE?oc=5",
+     "outlet": "Peradaban.id",
+     "lang": "id",
+     "published": "2026-12-18T00:12:08+00:00"
+    },
+    {
+     "title": "Dugaan Kebakaran BYD Saat Flash Charging Picu Sorotan",
+     "title_en": "Dugaan Kebakaran BYD Saat Flash Charging Picu Sorotan",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuUW4zZ0Q3LXhxbVVTVGpFSS05bFZHSXJkbHAzVkNXTXVCVHBPSlZCc1QxenRjdzgyUTFvNEt4VnZDTzhiUlp4UTd5MG9LeUlsVUc0ZUprUm55T3FCMlk2MjI2V2JCemM2QVJPOF9YSGpHTUE?oc=5",
+     "outlet": "www.suaralandak.co.id",
+     "lang": "id",
+     "published": "2026-12-18T09:34:51+00:00"
+    }
+   ]
+  },
+  {
    "id": 121,
    "first_seen": "2026-12-17T21:50:07+00:00",
    "last_seen": "2026-12-17T21:50:07+00:00",
@@ -1033,6 +1185,34 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "lang": "en",
      "published": "2026-12-17T21:50:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "first_seen": "2026-12-17T20:09:52+00:00",
+   "last_seen": "2026-12-17T20:09:52+00:00",
+   "headline": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations",
+   "headline_orig": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations",
+     "title_en": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmc0VBUTN1eEotbGYyekJXWm5ibGR0NEE1Z0tweE5YOEhEdEVVbFZBQ2JVT09QUllIVzhabUxadkh5bGcyMTFYSHJiU1dhUVFtb01QWWpjYkxkNWFmek8xZzRZUWxBWUE4cVRnTm43Q2wyYnFzZkNOYXdBZnRqUjg?oc=5",
+     "outlet": "Futurism",
+     "lang": "en",
+     "published": "2026-12-17T20:09:52+00:00"
     }
    ]
   },
@@ -1089,6 +1269,34 @@
      "outlet": "Teksiden",
      "lang": "no",
      "published": "2026-12-17T19:26:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "first_seen": "2026-12-17T17:30:00+00:00",
+   "last_seen": "2026-12-17T17:30:00+00:00",
+   "headline": "特斯拉稱其Robotaxi未發生任何傷亡事故，但Waymo的規則卻會認定兩起事故",
+   "headline_orig": "特斯拉稱其Robotaxi未發生任何傷亡事故，但Waymo的規則卻會認定兩起事故",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "特斯拉稱其Robotaxi未發生任何傷亡事故，但Waymo的規則卻會認定兩起事故",
+     "title_en": "特斯拉稱其Robotaxi未發生任何傷亡事故，但Waymo的規則卻會認定兩起事故",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGtIcU1wRVNKMkYtTmdKQldTUEVmQkp1NUtuSGY1TEN0WE5jYkcyUU5kaVFHRE5haWRzY1dqN1hDUE1pMG1xbnBUVVdzX3JXdVZlS2x0X3VGN0dWY0RkQmpUQ1NZWmNDbUtsc2I3Z1dONW5oY1I1bUQ5NkxHTFR3LWRnckZYdlB0YnhNbFNGX3Jma09DdnpyMjNlVEJ5WmtjWVU0ZjMtSmc4SjZDWmJfVzBSLUl5YTJw?oc=5",
+     "outlet": "Moomoo",
+     "lang": "zh",
+     "published": "2026-12-17T17:30:00+00:00"
     }
    ]
   },
@@ -1257,42 +1465,6 @@
    ]
   },
   {
-   "id": 115,
-   "first_seen": "2026-12-17T14:33:35+00:00",
-   "last_seen": "2026-12-18T08:40:05+00:00",
-   "headline": "BYD electric car catches fire while being fast-charged.",
-   "headline_orig": "BYD electric car catches fire while being fast-charged.",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "BYD",
-   "model": "SEAL",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 2,
-   "sources": [
-    {
-     "title": "BYD electric car catches fire while being fast-charged.",
-     "title_en": "BYD electric car catches fire while being fast-charged.",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyQlhmeWZVdlBtUzd3Y0hfNThicDNWMVJtWXNiOC1JWFdWOUFEa3lIWk9IY2ZXWHJZeDFKbzZ1eFRLX3FNTXE4aEtDd1E1TTBtZ281aWNBNVNqQmstR3RiaERMdnVWMUtzNGpkUGZ5MTgtS2tNS051ZQ?oc=5",
-     "outlet": "Vietnam.vn",
-     "lang": "en",
-     "published": "2026-12-17T14:33:35+00:00"
-    },
-    {
-     "title": "The BYD Seal 06 electric car started smoking and then caught fire while being fast-charged.",
-     "title_en": "The BYD Seal 06 electric car started smoking and then caught fire while being fast-charged.",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDRyVU9wYm83LXNLV21xU21DNHJGTVR0VFJScU5qOWpQc1Z0aHNNMW5FeTBtbm1heHItVEI3S2lFRmVpQ0ZRVkxjUjczV0l4U2tXc2R5cWpRTlUxRGtHeVBaRU1vMTEwWFl6eXdOR1JlWmVJZWpYamNVa3ZreG5QWGFEY0RXRGU2WlNaNzZhbnUyQWc?oc=5",
-     "outlet": "Vietnam.vn",
-     "lang": "en",
-     "published": "2026-12-18T08:40:05+00:00"
-    }
-   ]
-  },
-  {
    "id": 120,
    "first_seen": "2026-12-17T14:21:06+00:00",
    "last_seen": "2026-12-17T15:51:52+00:00",
@@ -1353,6 +1525,34 @@
      "outlet": "Mittelhessen",
      "lang": "de",
      "published": "2026-12-17T13:03:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "first_seen": "2026-12-17T12:55:03+00:00",
+   "last_seen": "2026-12-17T12:55:03+00:00",
+   "headline": "Multi-vehicle collision impacting traffic Thursday morning near Tesla Gigafactory",
+   "headline_orig": "Multi-vehicle collision impacting traffic Thursday morning near Tesla Gigafactory",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Multi-vehicle collision impacting traffic Thursday morning near Tesla Gigafactory",
+     "title_en": "Multi-vehicle collision impacting traffic Thursday morning near Tesla Gigafactory",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHhGUEhIZ1YtbWw2MHlmVkpXdXlQNXI2NDhiQXpWY2ZzLWFvamhhNkYtNEVXUnI2RGMwbTlxa0hOQVM2V1ZxN1JUeVJRMXBvVlpXUFJxWnNMR3hLNUx1d3FnUWRjR3NuRjUzd3VHTEdRQzBFdWl3V25jRzFMZE1YenZNZlE0VG5pb2dJdVlvQkJLNVFCdmo0?oc=5",
+     "outlet": "Yahoo",
+     "lang": "en",
+     "published": "2026-12-17T12:55:03+00:00"
     }
    ]
   },
@@ -2980,7 +3180,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 78,
+   "n_reports": 81,
    "sources": [
     {
      "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
@@ -3375,6 +3575,14 @@
      "published": "2026-12-17T14:24:00+00:00"
     },
     {
+     "title": "BYD electric car catches fire while being fast-charged.",
+     "title_en": "BYD electric car catches fire while being fast-charged.",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyQlhmeWZVdlBtUzd3Y0hfNThicDNWMVJtWXNiOC1JWFdWOUFEa3lIWk9IY2ZXWHJZeDFKbzZ1eFRLX3FNTXE4aEtDd1E1TTBtZ281aWNBNVNqQmstR3RiaERMdnVWMUtzNGpkUGZ5MTgtS2tNS051ZQ?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "en",
+     "published": "2026-12-17T14:33:35+00:00"
+    },
+    {
      "title": "Mobil listrik BYD terbakar saat sedang diisi daya cepat.",
      "title_en": "Mobil listrik BYD terbakar saat sedang diisi daya cepat.",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lVDNlNUY5c3pQUlpPZ2pieDIzQnJ3M21URG5WbDlrcFFnSjR5OW1NQ2ktV3N3TVpPbGdUZDB5R2k2UzBfRGl2N0hGekwwV2JJNjU0eE4xRXdjcGwtck1UaHhjVUFhazZKeW9takpOT1lvYWp5S25Tdw?oc=5",
@@ -3535,6 +3743,14 @@
      "published": "2026-12-18T06:09:24+00:00"
     },
     {
+     "title": "Electric vehicle catches fire while being fast-charged in China.",
+     "title_en": "Electric vehicle catches fire while being fast-charged in China.",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXkyTHNQMHBIVW5qcW9FUHBjZlFwRFVzZ3lMM2xUMVgybWdpMkdWWFFmMDEtZmotMlJjMHVhVjAwSzhRVDE3S29ZQVNIVVZwSzVBVEt1cEdHTDNXdUkyYkFDR2RTR0FRMHpXeWpRcEJpSUpTdlpINFU1bGpLeGNBS1NOYUtfaDgwSkNZ?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "en",
+     "published": "2026-12-18T06:45:28+00:00"
+    },
+    {
      "title": "Ô tô điện BYD Seal 06 bốc khói rồi cháy khi đang sạc siêu nhanh",
      "title_en": "Ô tô điện BYD Seal 06 bốc khói rồi cháy khi đang sạc siêu nhanh",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWZCdl8yN1NOUFFNMGEwZHZFbnljcHBBUUg5TjJ2Njh6alFhczJEbUdoZmNPNmZVTHA3bHR3VlBnU2tvRnJqTWF4U0pjMXVKS0RDU2xZOU5pakVobWVCOXZ3QTZlRDZDb0JyNUlPR3cwSGd6bUtVOW5KbTlsSjZlWldGZnprNFRvNnE2R3NSSE1YeE5r?oc=5",
@@ -3557,6 +3773,14 @@
      "outlet": "Vietnam.vn",
      "lang": "ko",
      "published": "2026-12-18T08:36:59+00:00"
+    },
+    {
+     "title": "The BYD Seal 06 electric car started smoking and then caught fire while being fast-charged.",
+     "title_en": "The BYD Seal 06 electric car started smoking and then caught fire while being fast-charged.",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDRyVU9wYm83LXNLV21xU21DNHJGTVR0VFJScU5qOWpQc1Z0aHNNMW5FeTBtbm1heHItVEI3S2lFRmVpQ0ZRVkxjUjczV0l4U2tXc2R5cWpRTlUxRGtHeVBaRU1vMTEwWFl6eXdOR1JlWmVJZWpYamNVa3ZreG5QWGFEY0RXRGU2WlNaNzZhbnUyQWc?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "en",
+     "published": "2026-12-18T08:40:05+00:00"
     },
     {
      "title": "Mobil listrik BYD Seal 06 mengeluarkan asap dan kemudian terbakar saat sedang diisi daya cepat.",
@@ -4169,7 +4393,7 @@
   {
    "id": 16,
    "first_seen": "2026-12-13T20:59:30+00:00",
-   "last_seen": "2026-12-19T03:58:30+00:00",
+   "last_seen": "2026-12-19T22:17:00+00:00",
    "headline": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
    "headline_orig": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
    "lang": "en",
@@ -4180,7 +4404,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 32,
+   "n_reports": 36,
    "sources": [
     {
      "title": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -4327,6 +4551,14 @@
      "published": "2026-12-17T19:21:00+00:00"
     },
     {
+     "title": "Tesla Restricts Robotaxi Roads After Cybercab Crash in Texas",
+     "title_en": "Tesla Restricts Robotaxi Roads After Cybercab Crash in Texas",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2dm5PRDhIUHVMeGVlQmJzeFBvd0hqcUFvMXFiZS16Z1dwX05XbDlUbzNjNi1OVGR1b2xSUmZhUXJqVm04VDhZclNMZXRjX3dhV0t1MEl3QWFwak9JZWZSSWNXcDNOclpHV1RvWC1VdDVUUC05?oc=5",
+     "outlet": "Limapagi",
+     "lang": "en",
+     "published": "2026-12-17T19:36:00+00:00"
+    },
+    {
      "title": "Tesla Blocks Robotaxi Service After Texas Cybercab Crash",
      "title_en": "Tesla Blocks Robotaxi Service After Texas Cybercab Crash",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tNlRSSmoyOGxpd1RlUm40U0JXZGhndklCWU5DSGFYWVJlTnRXMXROcUNfVUMtTkZFWEZBRTQ2S1hVbEhGdUNaYXVFQzE2T3VIeHlrZjV0S1lkaE8tU1RJWU1pdDljUQ?oc=5",
@@ -4437,6 +4669,30 @@
      "outlet": "시애틀코리안데일리",
      "lang": "ko",
      "published": "2026-12-19T03:58:30+00:00"
+    },
+    {
+     "title": "Tesla Cybercab Rollout Hits an Early Roadblock After Texas Crash",
+     "title_en": "Tesla Cybercab Rollout Hits an Early Roadblock After Texas Crash",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaXRxNkJNWDhvc01Tc0FHRlRUd0dPM3FZRF95SGQweDJSczd1QUNFQlVMNVVXeG5BbzZERXZ3ektMWGdya2Z1TTZsUzFGVDBNM1p4SzhFdlJOc0t1SlJoTFI0aXNCQy04RTBBTFM3OHBVTkZ1VnVDVGduNzVDMEhlS3NVM3gxSjRielBrM3N4a016WHA2dHVRaFZR?oc=5",
+     "outlet": "Autoblog",
+     "lang": "en",
+     "published": "2026-12-19T12:45:00+00:00"
+    },
+    {
+     "title": "테슬라 로보택시 '사이버캡', 텍사스 라운드록서 가드레일 충돌…운행 일시 중단",
+     "title_en": "테슬라 로보택시 '사이버캡', 텍사스 라운드록서 가드레일 충돌…운행 일시 중단",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wbXRwclVDRVg5V3F1U2lMRE91eEhPMUI2UF9pQTQ5Rl90RC1ENWF0enh2ZklncDFuWFAzUnJSYmVPTUVISk1NT0N3?oc=5",
+     "outlet": "얼리어답터뉴스",
+     "lang": "ko",
+     "published": "2026-12-19T21:20:00+00:00"
+    },
+    {
+     "title": "테슬라 사이버캡 텍사스 사고…로보택시 안전성 시험대",
+     "title_en": "테슬라 사이버캡 텍사스 사고…로보택시 안전성 시험대",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GZnJoS3JQN3h5c1BWWDVKZHZINmR1eS1ZdzI3X09pVmZVQzE3cllsNWR4Z3BKZTN6QWQ3WkdTdUFwU1hCVEZnYXpBNA?oc=5",
+     "outlet": "재경일보",
+     "lang": "ko",
+     "published": "2026-12-19T22:17:00+00:00"
     }
    ]
   },
