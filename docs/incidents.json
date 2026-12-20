@@ -1,7 +1,203 @@
 {
- "generated": "2026-12-20T01:15:52+00:00",
- "count": 119,
+ "generated": "2026-12-20T07:13:14+00:00",
+ "count": 129,
  "incidents": [
+  {
+   "id": 188,
+   "first_seen": "2026-12-20T06:24:53+00:00",
+   "last_seen": "2026-12-20T06:24:53+00:00",
+   "headline": "Tesla-Woche 51/26: FSD für EU, Grünheide auf Kapazität, Cybercab-Crash, Aus für Wallbox",
+   "headline_orig": "Tesla-Woche 51/26: FSD für EU, Grünheide auf Kapazität, Cybercab-Crash, Aus für Wallbox",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla-Woche 51/26: FSD für EU, Grünheide auf Kapazität, Cybercab-Crash, Aus für Wallbox",
+     "title_en": "Tesla-Woche 51/26: FSD für EU, Grünheide auf Kapazität, Cybercab-Crash, Aus für Wallbox",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5QU3pwbkhOWEE1U3hHVEpSTDZDV2FoZlNCVVNaaGNSN2REak5MRkFiMmZlMV92X3FXNWRfZ2ZJUGlLczBlcFlrNnk1X1JFTWxVYmNBTGdTTktMYzBxWXI0S1JBZ0NiRE8tYlJYSHZWZkNVS0xyRHo0SDVUTWd3dmpjc1V0RDd6MEoxcElpby13UHM3dGdQeGtaMkhFREHSAaQBQVVfeXFMTUhXdnBIZk9JZ3hGdWw4UVRjanl2dlF5bURXVy1aSm03eHVJTjZ0T0pSbVVWeE44bVJyZ3o2ZlpNakVqcEhXNmF3XzZ2cHFtTHUtcHI1LXVGNFdIVUNIcm9sZUVUZ2V5RDhIZEtPTk90ZVAtdnB4RjBxNXdCVGFxRThkMnB3MDJ4N0Q2SjVtUnZMcXJkR0ZjMjM2QjdxVktxRjdRMmg?oc=5",
+     "outlet": "Teslamag.de",
+     "lang": "de",
+     "published": "2026-12-20T06:24:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "first_seen": "2026-12-20T06:20:50+00:00",
+   "last_seen": "2026-12-20T06:20:50+00:00",
+   "headline": "Electric vehicle fire spreads to house in Harrogate",
+   "headline_orig": "Electric vehicle fire spreads to house in Harrogate",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Electric vehicle fire spreads to house in Harrogate",
+     "title_en": "Electric vehicle fire spreads to house in Harrogate",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlB0bTdlZW9IbmRXU2cyUGtJWFR2Uy1tSDZmSHRiNHBhTVJkb1I1aVQzVWwtMkczOXRHRGlPTE1IWmlfRnBOazM3VE5NNVlmQVlOdEZ1RXB4QV9QUjRUZ1ZuUkxyMkNOZDdzWVluWmdOWGtfLWlGN192Z1VjcWx2V21Ibmk0SDJYRjIzX1pn?oc=5",
+     "outlet": "The Stray Ferret",
+     "lang": "en",
+     "published": "2026-12-20T06:20:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": 191,
+   "first_seen": "2026-12-20T06:12:43+00:00",
+   "last_seen": "2026-12-20T06:12:43+00:00",
+   "headline": "國3轉國1車禍! 特斯拉撞破護欄 掉落樹叢｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+   "headline_orig": "國3轉國1車禍! 特斯拉撞破護欄 掉落樹叢｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "國3轉國1車禍! 特斯拉撞破護欄 掉落樹叢｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+     "title_en": "國3轉國1車禍! 特斯拉撞破護欄 掉落樹叢｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Fam9ubWc5UzFyeVpEcGs0SHRkZnh2X0FYQmd6OTdacUI5YTA0RWZtcDRQUmU1Z0VjUG5QbTY3Qjc5cUhRRmIyYnZ6RE82OVk0dEdNX2NB?oc=5",
+     "outlet": "TVBS新聞",
+     "lang": "zh",
+     "published": "2026-12-20T06:12:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "first_seen": "2026-12-20T05:57:51+00:00",
+   "last_seen": "2026-12-20T05:57:51+00:00",
+   "headline": "Skywell EV Explodes in Türkiye Car Park Fire, Destroying 7 Cars",
+   "headline_orig": "Skywell EV Explodes in Türkiye Car Park Fire, Destroying 7 Cars",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Skywell EV Explodes in Türkiye Car Park Fire, Destroying 7 Cars",
+     "title_en": "Skywell EV Explodes in Türkiye Car Park Fire, Destroying 7 Cars",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHVMTGdJUEZiZVJwbE5jaGFxZDBUWWhhbm5Pc0l2VEs4dGFjYW4tNDdzaXI2eldJb1RpS3ZFdDgzWGVHUUFPLUp1RkVfTnpaNWFUWm1tRG1FaTBrOGMyMXVDMmcxWHcweEh0WTY5ckIwak5MbExDSXhBMWJaY0ZYa0N2YXpSN3Z0ZnpIUlpB?oc=5",
+     "outlet": "ShiftDelete.Net",
+     "lang": "en",
+     "published": "2026-12-20T05:57:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "first_seen": "2026-12-20T04:05:00+00:00",
+   "last_seen": "2026-12-20T04:05:00+00:00",
+   "headline": "特斯拉Cybercab以2.999萬美元（約99萬新台幣）開放私人買家，德州車禍考驗無人駕駛布局",
+   "headline_orig": "特斯拉Cybercab以2.999萬美元（約99萬新台幣）開放私人買家，德州車禍考驗無人駕駛布局",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "特斯拉Cybercab以2.999萬美元（約99萬新台幣）開放私人買家，德州車禍考驗無人駕駛布局",
+     "title_en": "特斯拉Cybercab以2.999萬美元（約99萬新台幣）開放私人買家，德州車禍考驗無人駕駛布局",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QWjllcGFfcFVXRU1tbWhzS2JmalV1VE1UeXhQTC13WXJydFBLWG55d2NNUkRVeUczX2J5SEs0MmpCVEg5N3FyVW5Bd1hkeW5jWXdVXzBaejNlWXp2d3NWbVptVnlNby0xVGdiOTJkY3N4XzFucjVadjVn?oc=5",
+     "outlet": "BigGo 財經",
+     "lang": "zh",
+     "published": "2026-12-20T04:05:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "first_seen": "2026-12-20T03:58:06+00:00",
+   "last_seen": "2026-12-20T03:58:06+00:00",
+   "headline": "國道突遭特斯拉飛撞 恐怖撞擊畫面曝｜民視新聞｜",
+   "headline_orig": "國道突遭特斯拉飛撞 恐怖撞擊畫面曝｜民視新聞｜",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "國道突遭特斯拉飛撞 恐怖撞擊畫面曝｜民視新聞｜",
+     "title_en": "國道突遭特斯拉飛撞 恐怖撞擊畫面曝｜民視新聞｜",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRR0VZR1M4OXRJSFZvcmx0TE00RGFJazNOUWNEX0R6d0hlVmlScHg4Y1hOdVAwOU9FYXBZQUxHN2VpQXBwWmJqa0ZHUXV6bEthZXItZmdZakRxUnd0eDJiU1FsUXRWVzQ?oc=5",
+     "outlet": "民視新聞網",
+     "lang": "zh",
+     "published": "2026-12-20T03:58:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "first_seen": "2026-12-20T03:30:00+00:00",
+   "last_seen": "2026-12-20T03:30:00+00:00",
+   "headline": "Xe điện bốc cháy khi sạc trong hầm, 7 ôtô bị thiêu rụi",
+   "headline_orig": "Xe điện bốc cháy khi sạc trong hầm, 7 ôtô bị thiêu rụi",
+   "lang": "vi",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Vietnam",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Xe điện bốc cháy khi sạc trong hầm, 7 ôtô bị thiêu rụi",
+     "title_en": "Xe điện bốc cháy khi sạc trong hầm, 7 ôtô bị thiêu rụi",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUzc0YW9Nc2s0b1JZSDNGaloyb05Udlg1MTI0blUxRFBkZzF2YnFOYl9nMTBUdDZib0E3Q3ZKdE9hcTlsQldvYkFIb2RlSFJ1VU9lQ1h1T0V3T1gwTEM5b1Rua19ZYUhWbjVnQ0RjalBRRDBfSi00RlBRa2pKNDVPSUl6cHNpb3dkMk1sYWh6LUJ3Zw?oc=5",
+     "outlet": "VnExpress",
+     "lang": "vi",
+     "published": "2026-12-20T03:30:00+00:00"
+    }
+   ]
+  },
   {
    "id": 169,
    "first_seen": "2026-12-19T17:28:50+00:00",
@@ -233,6 +429,34 @@
    ]
   },
   {
+   "id": 190,
+   "first_seen": "2026-12-19T07:29:29+00:00",
+   "last_seen": "2026-12-19T07:29:29+00:00",
+   "headline": "Explosie in garage bij woningbrand in Cadier en Keer: elektrische auto's in brand",
+   "headline_orig": "Explosie in garage bij woningbrand in Cadier en Keer: elektrische auto's in brand",
+   "lang": "nl",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Netherlands",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Explosie in garage bij woningbrand in Cadier en Keer: elektrische auto's in brand",
+     "title_en": "Explosie in garage bij woningbrand in Cadier en Keer: elektrische auto's in brand",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmNTTzB4YTFUV1Qwb1R6SmdPS1hxQ2xvdjVMMS1lTlFVeWZVby1ZcDhLRUNIdHhjY0tMM2pFUU1SUDczNmpqX2tWcEZSSGFGTDJWdjhEZUVSSGZWQ25YRWtvSnA0OTlVcFF0QmVTQ29jRmFlRW5LZjZiZ0I5Y19hdU83MWlqT1lHa0Q5MW9yd2xZd0xUY1VsZ0pQaEtTOHBTMHpLMW5fOXIxaVA4VzRyY3VEWQ?oc=5",
+     "outlet": "L1",
+     "lang": "nl",
+     "published": "2026-12-19T07:29:29+00:00"
+    }
+   ]
+  },
+  {
    "id": 162,
    "first_seen": "2026-12-19T06:59:59+00:00",
    "last_seen": "2026-12-19T06:59:59+00:00",
@@ -377,6 +601,34 @@
      "outlet": "TechPana",
      "lang": "en",
      "published": "2026-12-18T22:39:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "first_seen": "2026-12-18T22:07:24+00:00",
+   "last_seen": "2026-12-18T22:07:24+00:00",
+   "headline": "Aion Y EV fire incident in Bharatpur: CG Motors' commitment to support impartial investigation",
+   "headline_orig": "Aion Y EV fire incident in Bharatpur: CG Motors' commitment to support impartial investigation",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Aion Y EV fire incident in Bharatpur: CG Motors' commitment to support impartial investigation",
+     "title_en": "Aion Y EV fire incident in Bharatpur: CG Motors' commitment to support impartial investigation",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MX3hXN1ZxLTZZTVc1WXlDLWlmelVJQ0NLVFBCUU9TNnQ4N2Fic1NWb21fUUNoYllwYWxfVXlFNmo4ejNGTTVTMzV1cGstdnF2TERLVW9oUmltb0NrUXFORm81amFPUEhjczRFS1dnWQ?oc=5",
+     "outlet": "TechPana",
+     "lang": "en",
+     "published": "2026-12-18T22:07:24+00:00"
     }
    ]
   },
@@ -1121,6 +1373,34 @@
      "outlet": "24/7 Wall St.",
      "lang": "en",
      "published": "2026-12-18T15:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "first_seen": "2026-12-18T00:35:55+00:00",
+   "last_seen": "2026-12-18T00:35:55+00:00",
+   "headline": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+   "headline_orig": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+     "title_en": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0weTRSeU9uXzh0ZjhyRHJpVTl4VDNiQ1A1ZVh5TDg1cnFYMUN5eVhTdGxvZW43SnZkS1dwUUQ1bFRVLUJMckVicWgwOHppc19KNHZ2SkY3c2FtMEpfQXV6Tk9hTVN4YzUwTTFqRFR5dw?oc=5",
+     "outlet": "TechRitual",
+     "lang": "de",
+     "published": "2026-12-18T00:35:55+00:00"
     }
    ]
   },
@@ -4393,7 +4673,7 @@
   {
    "id": 16,
    "first_seen": "2026-12-13T20:59:30+00:00",
-   "last_seen": "2026-12-19T22:17:00+00:00",
+   "last_seen": "2026-12-20T04:05:00+00:00",
    "headline": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
    "headline_orig": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
    "lang": "en",
@@ -4404,7 +4684,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 36,
+   "n_reports": 38,
    "sources": [
     {
      "title": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -4525,6 +4805,14 @@
      "outlet": "EVXL.co",
      "lang": "en",
      "published": "2026-12-17T13:11:00+00:00"
+    },
+    {
+     "title": "'It was sheer panic': Tesla Cybercab wanders onto Miami Beach walkway— as videos reveal separate crash on Texas highway",
+     "title_en": "'It was sheer panic': Tesla Cybercab wanders onto Miami Beach walkway— as videos reveal separate crash on Texas highway",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYlVNNHYwejNaTVZpR05hUEdwN0tGUEVSMjd5elYzdDhwMjhZN2tXczRIdml3VExxSmZWX2hZWTZVZWsydWxiUUxBX1ZrS1NtMHZEU3l4enNDR2tORW4zWUh3azJOeWUxMXVVdXhEcTBwMUF6RmJwV28yVldjZVBmUzhtNUlrbTJuVVlIU3JqMkZtZjd5Wm1jZjJqbGhmdWFMMnA4?oc=5",
+     "outlet": "Yahoo Autos",
+     "lang": "en",
+     "published": "2026-12-17T13:21:41+00:00"
     },
     {
      "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
@@ -4693,6 +4981,14 @@
      "outlet": "재경일보",
      "lang": "ko",
      "published": "2026-12-19T22:17:00+00:00"
+    },
+    {
+     "title": "Tesla's $29,990 Cybercab Hits Private Buyers as Texas Crash Tests Driverless Push",
+     "title_en": "Tesla's $29,990 Cybercab Hits Private Buyers as Texas Crash Tests Driverless Push",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4Y0VWQUU2U2tuYnBkbElxUHZFMEpVUFZmU1NPWUhJTWdzU3VYenVuQ29TMUZhOURKeHlhT0JGcUsxQVRBbE92RkgyMktsYUZhM0FsSzlSSklucnluSmY5cVlxeHlLazJEWUp2a3Y0aDZCZVh3aHc?oc=5",
+     "outlet": "BigGo Finance",
+     "lang": "en",
+     "published": "2026-12-20T04:05:00+00:00"
     }
    ]
   },
