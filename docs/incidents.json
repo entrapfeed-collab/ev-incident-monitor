@@ -1,7 +1,155 @@
 {
- "generated": "2026-12-20T19:05:19+00:00",
- "count": 132,
+ "generated": "2026-12-21T01:47:53+00:00",
+ "count": 137,
  "incidents": [
+  {
+   "id": 204,
+   "first_seen": "2026-12-20T23:49:41+00:00",
+   "last_seen": "2026-12-20T23:49:41+00:00",
+   "headline": "スペイン北部ヒホン港でBYDの電気自動車など約320台が損傷 低気圧Dianeの高波の夜に火災、255台が被害 原因は調査中",
+   "headline_orig": "スペイン北部ヒホン港でBYDの電気自動車など約320台が損傷 低気圧Dianeの高波の夜に火災、255台が被害 原因は調査中",
+   "lang": "ja",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Japan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "スペイン北部ヒホン港でBYDの電気自動車など約320台が損傷 低気圧Dianeの高波の夜に火災、255台が被害 原因は調査中",
+     "title_en": "スペイン北部ヒホン港でBYDの電気自動車など約320台が損傷 低気圧Dianeの高波の夜に火災、255台が被害 原因は調査中",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeDZPRHBJTHpxdi1Kcm4yMElSdk93cExzSXNEWWFFYWxacVIxamhxbXRncFpTZUZaY2FORjBxc1QzTkc3RHRqTHh1T1cxeXNaRlJ6Tmx0OGVUQjR5ZHlXMmt2b1h6QmhIY3VNZ1Z5NUNsR3RWU2MwNnNkZXFKM21lZ2hFbkRIOGxZazZnMXhNS2tqOU9j?oc=5",
+     "outlet": "スペインプレス",
+     "lang": "ja",
+     "published": "2026-12-20T23:49:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": 208,
+   "first_seen": "2026-12-20T22:12:58+00:00",
+   "last_seen": "2026-12-20T22:12:58+00:00",
+   "headline": "Haberi Yapay Zeka ile Özetinden Okuyun - Erzincan'da Elektrikli Araç Alev Alev Yandı",
+   "headline_orig": "Haberi Yapay Zeka ile Özetinden Okuyun - Erzincan'da Elektrikli Araç Alev Alev Yandı",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Haberi Yapay Zeka ile Özetinden Okuyun - Erzincan'da Elektrikli Araç Alev Alev Yandı",
+     "title_en": "Haberi Yapay Zeka ile Özetinden Okuyun - Erzincan'da Elektrikli Araç Alev Alev Yandı",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1EzQmh5ankwbm5yWlhUY1NEMUMyOHBTMDBPMlNOMmF3anVZQ3NGYmpWTHktYzF5RG1OQTZIcDkyRmFld2l3YVBtQi1MYlBKY2Nzal9PVHNqenlmUUlUeEVUMHhadlFDMW1SMHBvM1RxRHVFOXJNUXRVc3hKU3dBaWsyS25Kb0Y0dHRr?oc=5",
+     "outlet": "Habokado",
+     "lang": "tr",
+     "published": "2026-12-20T22:12:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": 205,
+   "first_seen": "2026-12-20T21:59:48+00:00",
+   "last_seen": "2026-12-20T21:59:48+00:00",
+   "headline": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
+   "headline_orig": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
+     "title_en": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmxRVXozOTBjSmJuQ0ZrS1NlOHpQVlFZY0g2ZDlLNGFhbUdpZ0tTTFZwZkNySFRGcG0xSUgxNC1uaXVDWllrem1TdVVYdDJKQjhEVjRMMVNPcXBkcmJBNVRCUTFMU2tOOWlqNzlNZW9TQ0ZNOG1tOXc3dVlja19seDVoTG1uaEMtbmJZUEpvVWdJaWNWR1NCN3dMZHpZcVA1NFJxZy04QUdORHZr?oc=5",
+     "outlet": "Nefes Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-20T21:59:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": 207,
+   "first_seen": "2026-12-20T19:58:13+00:00",
+   "last_seen": "2026-12-20T19:58:13+00:00",
+   "headline": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
+   "headline_orig": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
+     "title_en": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczAtTS1ZWHJFSkdFOWsxWFlyTWp1REloOTd2MlFyazhGS1djNGhYSlRaSkxDN1hBQnNkamJHcGFzVWlvOEdhRDM0V0J6cVBDcTZ2ZUZ0RWk4c2k2ZGg5X3hQM3loY0QxaGpPeDBRRDg3SFJyY2FyM0QwV2Zkd2QxMWVnTjdDYTI0VWQ5d09aQlBXc01BLWNTeGY4akpPMXVlVjFtcW1oMUJWdHBtNEFKbEdQdzJnaE9GcTdNTjVmaG7SAcMBQVVfeXFMTjloQjhIb3hpN1ZkRi1Dck5qZTU3Zjg5NjY4d2ZkYk4yV1NQaEtrd2JmZzVqU2JMQlA1ZV95anhCcV9Cb1hBb1RQOUhCeFdhZFVxM05QcnJ1SmVkU29ma2VpTjF6Z3NRNWVqd0Y2eEZreXE2VmtNeEZwTkJFQWloRExadlVEenhKc2dGTzVJby1BR3NfMk03dWhJbkE2NGNMVmx1djFPTFRLLU12cHJIRF9mMTVkdTJGaldKa28xd2twREJj?oc=5",
+     "outlet": "Yeni Akit Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-20T19:58:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": 206,
+   "first_seen": "2026-12-20T19:35:00+00:00",
+   "last_seen": "2026-12-20T20:06:47+00:00",
+   "headline": "Erzincan’da TOGG Yangını: Ekipler Seferber Oldu",
+   "headline_orig": "Erzincan’da TOGG Yangını: Ekipler Seferber Oldu",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Togg",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Erzincan’da TOGG Yangını: Ekipler Seferber Oldu",
+     "title_en": "Erzincan’da TOGG Yangını: Ekipler Seferber Oldu",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3VMZVRFXzhWdjBSSEVEM0ItS3dWczJkLUU2dXNkU29sOHdTWkJydEtjWFZtc3Z2NlR3cVJWMTA2QzNRWnhPQVBLSV81d0djME0yU0MtMS1tM1JxeVo0ck1ZMzlkcjRGSEZaYnNhZE84VkdkMXprVFctSlJWcWZ4ag?oc=5",
+     "outlet": "Ajans Erzincan",
+     "lang": "tr",
+     "published": "2026-12-20T19:35:00+00:00"
+    },
+    {
+     "title": "Erzincan'da Togg Yangını: Araç Alevlere Teslim Oldu",
+     "title_en": "Erzincan'da Togg Yangını: Araç Alevlere Teslim Oldu",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMTNlMjFhS3FFRWJlNjNaV1drMkt5ZmNXelNsYU54bEc4SjhuMlprSlhyU2UwcWZhX0I5eF9EeldVX3lkQ3Y2azJ0bHhtN00tWmVKVXRWeENFbTlYVW9wcG5qcV8tWjJjZEJYQzlSa05KR0RjSHMyNFpndUNneWlhbnRkRW1paWRfR0JKUVBMeFVMajQ?oc=5",
+     "outlet": "kelkitvadisi.com.tr",
+     "lang": "tr",
+     "published": "2026-12-20T20:06:47+00:00"
+    }
+   ]
+  },
   {
    "id": 201,
    "first_seen": "2026-12-20T17:45:00+00:00",
@@ -457,6 +605,34 @@
    ]
   },
   {
+   "id": 203,
+   "first_seen": "2026-12-19T10:30:57+00:00",
+   "last_seen": "2026-12-19T10:30:57+00:00",
+   "headline": "DUI crash involving Tesla and Honda in Long Beach, Long Beach CA",
+   "headline_orig": "DUI crash involving Tesla and Honda in Long Beach, Long Beach CA",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Canada",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "DUI crash involving Tesla and Honda in Long Beach, Long Beach CA",
+     "title_en": "DUI crash involving Tesla and Honda in Long Beach, Long Beach CA",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnZuZUF4ZGFkbVNSZTM1bF9VUTNMWEJTelJmZ3I3bjNnaGpJSHlET0dUaVY4RXN3eFNHMUNlWjZudGFVLWRsYlJIRF9nVXlCeEFHV083ejF2MXUxNmpmN2hzU1M0d0owcUJjT2Myd3h5MXJENzZDVWhkRUZZMUNKd0FNazlqMG1VamVaaUxrdjFUMXJIemFZZE05ckFLXzA0UGNlNjVQaGpxMGNPQmFOLTFFWmtTMmtOUUNMdHczUQ?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-19T10:30:57+00:00"
+    }
+   ]
+  },
+  {
    "id": 168,
    "first_seen": "2026-12-19T10:09:00+00:00",
    "last_seen": "2026-12-19T10:50:13+00:00",
@@ -607,7 +783,7 @@
   {
    "id": 159,
    "first_seen": "2026-12-19T06:00:00+00:00",
-   "last_seen": "2026-12-20T18:27:00+00:00",
+   "last_seen": "2026-12-21T00:32:00+00:00",
    "headline": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "headline_orig": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "lang": "en",
@@ -620,7 +796,7 @@
    "model": "I-Pace",
    "country": "United States",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 4,
    "sources": [
     {
      "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
@@ -645,6 +821,14 @@
      "outlet": "The Guardian",
      "lang": "en",
      "published": "2026-12-20T18:27:00+00:00"
+    },
+    {
+     "title": "1,000s of Jaguar EV owners face charging limit over battery fire fears",
+     "title_en": "1,000s of Jaguar EV owners face charging limit over battery fire fears",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkpyX3g5el8tSTZ1OEVqbmd4czVWc3pyczVsd2xGek9raGgxeFoyQkVNLUJtWkpmUTUzdkVYX0hDRUNHSURZczlFWlo4TnFyWFQ0bHliNlFjQmQxSzlHeUF1M3ZrQ2o2YTNHb2hjT01WTFo5Tm1VZG5yUUgzUU5zQV96NXVLd1ZMSjZKUk43RHl1N2cxcklTaF9jZlRjVldlSzVRQW9FRUtNTjdoU2kxX1dYLTl1Tjh3aEhkZko2ZjNJOUk?oc=5",
+     "outlet": "This is Money",
+     "lang": "en",
+     "published": "2026-12-21T00:32:00+00:00"
     }
    ]
   },
@@ -923,7 +1107,7 @@
   {
    "id": 151,
    "first_seen": "2026-12-18T14:37:20+00:00",
-   "last_seen": "2026-12-18T15:14:00+00:00",
+   "last_seen": "2026-12-20T22:11:00+00:00",
    "headline": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
    "headline_orig": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
    "lang": "tr",
@@ -936,7 +1120,7 @@
    "model": "",
    "country": "Turkey",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 5,
    "sources": [
     {
      "title": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
@@ -953,6 +1137,30 @@
      "outlet": "Mersin Haber",
      "lang": "tr",
      "published": "2026-12-18T15:14:00+00:00"
+    },
+    {
+     "title": "Erzincan'da park halindeki elektrikli araç alev alev yandı",
+     "title_en": "Erzincan'da park halindeki elektrikli araç alev alev yandı",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObk44a0JocEZfbFpySmp2aUcwRDZoc29MQURmNWQ3UkFzZ3psOWc1WXpWQXYyM0p0eGxsY1hBX2lTUjVYY01WYzNQVzFmZGdXNXNHTzZiZnhobkp2OEV6d1BLa0xWRDdmV2JqTF9DOWx3dVJGVmpYVzU3T2EyZ1VOYU93Q2xKSzJXRi1uaUgteUh6OWc2cGdjdg?oc=5",
+     "outlet": "Ensonhaber",
+     "lang": "tr",
+     "published": "2026-12-20T19:50:20+00:00"
+    },
+    {
+     "title": "Park halindeki elektrikli araç yandı",
+     "title_en": "Park halindeki elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UVUFGMnFkdDRSSlQ4bUYtMWtBY2k1d09vUmpSMmNzY0lTWjk5TzhwUktsV0xCOWhELUdOeXh0Q1lQQ0xoVDFqaEQ5dlRnRmdzOGxjWXpHUUtqR1E4d2JjclV5cFROX0ZSQ3BYYjBMUUVaRE0?oc=5",
+     "outlet": "Çukurova Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-20T22:05:00+00:00"
+    },
+    {
+     "title": "Erzincan'da park halindeki elektrikli araç yandı",
+     "title_en": "Erzincan'da park halindeki elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLTRXYWNBYUVFVDJOZFlBeFdmUVZLMVFZbHA2MklqdjRjMVRmVjBuMzctRlRoRHhsR3dMM3NUTTFCVVFmNEFrenBTMENHcWppeHkzSE5yQUtSRDFBejBkbkFUWC1nZUZxSURHUzAzMVFGZG1ScGEtMmVDMVAxR2swLW9xLU1PYWd3aGtmZnVTWQ?oc=5",
+     "outlet": "Habererk.com",
+     "lang": "tr",
+     "published": "2026-12-20T22:11:00+00:00"
     }
    ]
   },
@@ -1121,42 +1329,6 @@
    ]
   },
   {
-   "id": 144,
-   "first_seen": "2026-12-18T10:57:22+00:00",
-   "last_seen": "2026-12-20T17:19:00+00:00",
-   "headline": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
-   "headline_orig": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
-   "lang": "tr",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "",
-   "model": "",
-   "country": "Turkey",
-   "suppression": [],
-   "n_reports": 2,
-   "sources": [
-    {
-     "title": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
-     "title_en": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ1IwZ2FoczJiU2hpMjFEdTF4Z2pmREZDQldrZW1lOWtuUmc5VzdkM2Y4WHhfd1RMTEpHTFhHQzhsNGh0M25WMzFkS2MwbFRGRGFPOVotVEp1SG81N3hsanVUTGhnTDg1SWZOeFVERWJBcWNPTU1OSWp1djdOOTMxX3B5cnFLU1UtQkhMRDRSRmxrdG9oU256dm1lYmxHbVR4aHZCVzU1R041SGNQbjd5c1VPQkg?oc=5",
-     "outlet": "12punto",
-     "lang": "tr",
-     "published": "2026-12-18T10:57:22+00:00"
-    },
-    {
-     "title": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
-     "title_en": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9haEI4N2FOSDZCWVgzalVyN2dDcW1pNUxvZTF6ZWYwdy1PdDgyY0l0bHZLajBNZkxWaUJDcWpveGhhYnlwbVZiNEtJNmNPb0FOSHpvZ05ObWxyejFlc084b29obUdfc0oybHo2Ti0zQUJxbDQxX1FqTmVn?oc=5",
-     "outlet": "Erzincan Haberleri",
-     "lang": "tr",
-     "published": "2026-12-20T17:19:00+00:00"
-    }
-   ]
-  },
-  {
    "id": 136,
    "first_seen": "2026-12-18T10:05:25+00:00",
    "last_seen": "2026-12-18T10:05:25+00:00",
@@ -1215,9 +1387,9 @@
   {
    "id": 143,
    "first_seen": "2026-12-18T09:05:00+00:00",
-   "last_seen": "2026-12-18T18:18:56+00:00",
-   "headline": "Aksaray'da şarjdaki elektrikli araç patladı; 7 araç yandı",
-   "headline_orig": "Aksaray'da şarjdaki elektrikli araç patladı; 7 araç yandı",
+   "last_seen": "2026-12-20T20:52:30+00:00",
+   "headline": "Aksaray'da Kapalı Otoparkta Elektrikli Araç Patladı, 7 Araç Yandı",
+   "headline_orig": "Aksaray'da Kapalı Otoparkta Elektrikli Araç Patladı, 7 Araç Yandı",
    "lang": "tr",
    "category": "passenger EV",
    "primary_type": "fire (unspecified)",
@@ -1228,7 +1400,7 @@
    "model": "",
    "country": "Turkey",
    "suppression": [],
-   "n_reports": 11,
+   "n_reports": 16,
    "sources": [
     {
      "title": "Aksaray'da Kapalı Otoparkta Elektrikli Araç Patladı, 7 Araç Yandı",
@@ -1269,6 +1441,14 @@
      "outlet": "Dosya Haber",
      "lang": "tr",
      "published": "2026-12-18T10:50:00+00:00"
+    },
+    {
+     "title": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
+     "title_en": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ1IwZ2FoczJiU2hpMjFEdTF4Z2pmREZDQldrZW1lOWtuUmc5VzdkM2Y4WHhfd1RMTEpHTFhHQzhsNGh0M25WMzFkS2MwbFRGRGFPOVotVEp1SG81N3hsanVUTGhnTDg1SWZOeFVERWJBcWNPTU1OSWp1djdOOTMxX3B5cnFLU1UtQkhMRDRSRmxrdG9oU256dm1lYmxHbVR4aHZCVzU1R041SGNQbjd5c1VPQkg?oc=5",
+     "outlet": "12punto",
+     "lang": "tr",
+     "published": "2026-12-18T10:57:22+00:00"
     },
     {
      "title": "Aksaray'da kapalı otoparkta felaket: Elektrikli otomobil patladı, 20 araç yandı",
@@ -1317,6 +1497,38 @@
      "outlet": "EHA Medya",
      "lang": "tr",
      "published": "2026-12-18T18:18:56+00:00"
+    },
+    {
+     "title": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
+     "title_en": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9haEI4N2FOSDZCWVgzalVyN2dDcW1pNUxvZTF6ZWYwdy1PdDgyY0l0bHZLajBNZkxWaUJDcWpveGhhYnlwbVZiNEtJNmNPb0FOSHpvZ05ObWxyejFlc084b29obUdfc0oybHo2Ti0zQUJxbDQxX1FqTmVn?oc=5",
+     "outlet": "Erzincan Haberleri",
+     "lang": "tr",
+     "published": "2026-12-20T17:19:00+00:00"
+    },
+    {
+     "title": "Elektrikli araç alev alev yandı - Mynet Yaşam",
+     "title_en": "Elektrikli araç alev alev yandı - Mynet Yaşam",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqZ2tNNWhiTHpCNExLalpLcmhNZ2pTZ0JaWU9FUlg5SUx0ZFNvbF9lYW5ZYlVyOU1yN3BVU2VfbHZpN3BoSGMtaWhkZ0c3WlQ2Z0hSR3JnZWljN0s2NEx5eWp5T2hzRlNMeXJ5UVhocHJHRHI1T2Z2Z2lfRnLSAYIBQVVfeXFMT25lWm9EMVVrdXRsZ1JVSGtQUC1KWUJnWEZNbExaMnR3T1VpcjBObkJpTDJFdmpQcGlGbGQwSUd1bk9tQkxueUhqdDFFWC1lanUzSEljRHhwcTR5SEdJa1hPTFMzT2xkYUdiZUlKN1RZMURiT19CcFJ4ZXdvam94Vm45QQ?oc=5",
+     "outlet": "Mynet",
+     "lang": "tr",
+     "published": "2026-12-20T20:10:38+00:00"
+    },
+    {
+     "title": "Erzincan'da elektrikli araç alev alev yandı",
+     "title_en": "Erzincan'da elektrikli araç alev alev yandı",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMTJycHdJQndjOUR3aHZTLVp4TXlxRHoyTmI4Nm1JT1k2ZlZZZkR5X3lwTWdHOVU3aTBJcUhaNHNvdXA4T3ZUZGcwazh6a1R2MjQyRWxKNW9RcmJCLVhVdTlYYkZ1UGl3Q1E2S003VDRDRHBVTFA5U01CNndsZHNYMW9n?oc=5",
+     "outlet": "Sözcü Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-20T20:36:23+00:00"
+    },
+    {
+     "title": "Elektrikli araç alev alev yandı",
+     "title_en": "Elektrikli araç alev alev yandı",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rN3hjX3l0LVhGa2loWHNaekZnZW5hNVlhYVFRMktaQXE4aTVkLTlSV0tXWEdZeWxrNW82YmdmZF84SW5WNUdmWTJ3T2hyQ2NGZ0ZiQ0dsc3cxaTlBLVNzeWFEUQ?oc=5",
+     "outlet": "Haberton",
+     "lang": "tr",
+     "published": "2026-12-20T20:52:30+00:00"
     }
    ]
   },
