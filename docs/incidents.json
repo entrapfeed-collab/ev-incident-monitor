@@ -1,7 +1,377 @@
 {
- "generated": "2026-12-21T01:47:53+00:00",
- "count": 137,
+ "generated": "2026-12-21T07:46:51+00:00",
+ "count": 150,
  "incidents": [
+  {
+   "id": 220,
+   "first_seen": "2026-12-21T07:28:00+00:00",
+   "last_seen": "2026-12-21T07:28:00+00:00",
+   "headline": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
+   "headline_orig": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
+   "lang": "vi",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Vietnam",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
+     "title_en": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlhmUHMwbzY4SlQ4YkFHeVRVeW1yOTVXaGxjUGpodGtfWTdBZ3JsUDh4Y25xbm9UbDJaV1ozTHN6a00xbzdWZTNGWWhZc0V0QkwtUEpINkVNa2hiMWQ0R1NaWUFzclA4YXdsNUVkWlpMOVpodFlnUEw5dWl3VkJJV1o2WnNZNWhoRGEzSzFESTlXU2RhN29od1JONHNjLV9rZk1xMWdPNHEyZW8zcUNHQlgzdXIyOGFCd2RyWVNpcHo2ZVk3amhRejFvQQ?oc=5",
+     "outlet": "Tin tức 24h",
+     "lang": "vi",
+     "published": "2026-12-21T07:28:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "first_seen": "2026-12-21T07:13:01+00:00",
+   "last_seen": "2026-12-21T07:13:01+00:00",
+   "headline": "Hơn 250 xe điện mới bốc cháy tại cảng biển trong mưa bão",
+   "headline_orig": "Hơn 250 xe điện mới bốc cháy tại cảng biển trong mưa bão",
+   "lang": "vi",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Vietnam",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Hơn 250 xe điện mới bốc cháy tại cảng biển trong mưa bão",
+     "title_en": "Hơn 250 xe điện mới bốc cháy tại cảng biển trong mưa bão",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk40UExla3gtWmFOcGp0dlUzclI2NXJ5Z1V3eXlIM2lGNGN2QmV5MWJuVXZvUU85N19ZM01YU1k1NkVJc1FEbXdFUHNoMFR0LVFwUENJUzBXTVVUbG5oSHJaZkdlT0hXSmg1WlMtYkNSQldEa05NYjYtQjVIdHJiRTFRRlo2a2NBLTVnY3luZmxJZnB0LVE?oc=5",
+     "outlet": "VnExpress",
+     "lang": "vi",
+     "published": "2026-12-21T07:13:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": 211,
+   "first_seen": "2026-12-21T05:24:00+00:00",
+   "last_seen": "2026-12-21T05:24:00+00:00",
+   "headline": "充電別超過8小時！電動車鋰電池自燃頻傳 專家揭「這動作」最危險",
+   "headline_orig": "充電別超過8小時！電動車鋰電池自燃頻傳 專家揭「這動作」最危險",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging",
+    "spontaneous ignition"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "充電別超過8小時！電動車鋰電池自燃頻傳 專家揭「這動作」最危險",
+     "title_en": "充電別超過8小時！電動車鋰電池自燃頻傳 專家揭「這動作」最危險",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DdGFvRHVOUkYyQVFlWlVIZEYyZTJrVnd0dF95STh5enB1VjQxUkc2U0Q2N3E5QkljOG0xR3lFVURrc0RYcExwdThqZ3hXZTA?oc=5",
+     "outlet": "TVBS新聞",
+     "lang": "zh",
+     "published": "2026-12-21T05:24:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "first_seen": "2026-12-21T05:20:00+00:00",
+   "last_seen": "2026-12-21T05:20:00+00:00",
+   "headline": "Ratusan Mobil Listrik Terbakar di Spanyol",
+   "headline_orig": "Ratusan Mobil Listrik Terbakar di Spanyol",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Ratusan Mobil Listrik Terbakar di Spanyol",
+     "title_en": "Ratusan Mobil Listrik Terbakar di Spanyol",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HQVBGbjdUTWlqaGJzV1dPVTk2aVRxelplUzNDN05rWVRuOGl2bFZYYTYyY19mN3lXTWNLd29JdTZwQU1KeTNrWXNmYW9SandqMW9NaWNiWndGLWd0cy13SjlnUVVCa3hiUVd1b2JCQUNjU01RVUJR?oc=5",
+     "outlet": "SinPo.id",
+     "lang": "id",
+     "published": "2026-12-21T05:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "first_seen": "2026-12-21T05:13:17+00:00",
+   "last_seen": "2026-12-21T05:13:17+00:00",
+   "headline": "[포토] 전기차 화재 대응 훈련하는 소방대원",
+   "headline_orig": "[포토] 전기차 화재 대응 훈련하는 소방대원",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "[포토] 전기차 화재 대응 훈련하는 소방대원",
+     "title_en": "[포토] 전기차 화재 대응 훈련하는 소방대원",
+     "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxOeE5ZSDBPUVNsZkFNRE5hSnNjQUpmY2F4a25yeUpKYzNTUmhGOTBFOHJqVE9QdkhkdUd3ZExIRHcwajJOZ2tkR3JqY3B2R2RFQXFyTl9rVWVXTFpRLXV4Z2xpeGR5aW1rS0w0MWhGT0RmQlQ4YkZKV2VyYnBVZnY1X29pTFEyWTByRHJYaDU3Tks1UXhtSUF3U0dsbEZtVzR6WFRjREotX1ZDcHVxRnpYZ1lMQ2lFWWUzYUY1c0VQY0lMRDZNNlJFNGNsamtrVV9vTVlIX1lLVjhjd0treWwxM1YtUFBPR3piZDYyY3dIN0R4VlBZQ19HaXh5NG9zdHdtRmpKZDNYS0lKZWppYzV4cDJ6TFBJRDM0ajI5RTM0TGMyYkoyTUVDQ1NQX3JybThVdEZsdEpFdVI1cmR4ME1LV1NyVEVXTHc5OVUxbUhEUUxpRnhSSl9yOXNlXzBKN2tJRUVhVm11RzVOZzBCdTBYV2ZvZ0xBUDNsY1NMLUY5MGI0N1pMa1NEd3YxbkpEdjdZS2FUQ1YtRklGNS1pX1UxZGo0M2lIUFZBYmZ2ZjlhVjJUQ3J4aXJ4cWFWRlkwVHlDeXZ1R3JiZVo3Y05PMkliQm5tR3dtMklVb2liV3hmX1hEQkxNSl9FYWJ1VElkak0wdTNRQjN3c0g3OXlDTVc1bHlsc1hnY09RMnRLYjlHZ0FHVnZWblQyeWw1MlpJaXVRRTFnSThueUxZZS1URTM3anBhNWstZS1EWng2ZkVYQWxOSUhJNmtRdHlHeVowN25MVm5QbmszSFJiS0NrX1lvWTRuM2JnSGJwUHJNVGFtUEJLVGFQWjI3Q2NydXZYSVA3bm9YQTkxaEZ0TWE4al8tWERMMnJoQmVtQ3Mxb0xhLVE2ZUtfSkJVcUlPSDNBQXVWYVJYbDBIc2RkM2otN0dCVw?oc=5",
+     "outlet": "전자신문",
+     "lang": "ko",
+     "published": "2026-12-21T05:13:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": 210,
+   "first_seen": "2026-12-21T04:30:00+00:00",
+   "last_seen": "2026-12-21T04:30:00+00:00",
+   "headline": "「電動車起火」地下室竄煙凌晨公寓火警住戶驚醒逃- 社會",
+   "headline_orig": "「電動車起火」地下室竄煙凌晨公寓火警住戶驚醒逃- 社會",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "「電動車起火」地下室竄煙凌晨公寓火警住戶驚醒逃- 社會",
+     "title_en": "「電動車起火」地下室竄煙凌晨公寓火警住戶驚醒逃- 社會",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56YkJsTTh0WGNkd3k0VlZnX29ZOTJ6djlUM3Q1clktaDcwNENOazN6cW1UTmxvM1hNbVI2ZG9SSjU2S20xeVl2eFMtUTlJZ3piWHRsSk8tWnVXeFdna0Fwdml4WmZHaVFfOU84dWVzaG8?oc=5",
+     "outlet": "華視新聞網",
+     "lang": "zh",
+     "published": "2026-12-21T04:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 214,
+   "first_seen": "2026-12-21T04:07:00+00:00",
+   "last_seen": "2026-12-21T04:07:00+00:00",
+   "headline": "風暴強襲西班牙掀19米巨浪！ 逾300輛中國電動車燒毀",
+   "headline_orig": "風暴強襲西班牙掀19米巨浪！ 逾300輛中國電動車燒毀",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "風暴強襲西班牙掀19米巨浪！ 逾300輛中國電動車燒毀",
+     "title_en": "風暴強襲西班牙掀19米巨浪！ 逾300輛中國電動車燒毀",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzQTZJRm56UWctZkJEUFgycW9peFkzQnhnOEhOQjlaY0VtT1psOVVyU1lvZlJFOUNTcUF6Uk1kTGttQ0hzeXpsa2JaeG9aN2pQdEFPR2RLVmY?oc=5",
+     "outlet": "鏡新聞",
+     "lang": "zh",
+     "published": "2026-12-21T04:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 209,
+   "first_seen": "2026-12-21T03:18:21+00:00",
+   "last_seen": "2026-12-21T03:18:21+00:00",
+   "headline": "Tesla Door Lawsuit: 2 Dead in Georgia Crash",
+   "headline_orig": "Tesla Door Lawsuit: 2 Dead in Georgia Crash",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla Door Lawsuit: 2 Dead in Georgia Crash",
+     "title_en": "Tesla Door Lawsuit: 2 Dead in Georgia Crash",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFhyck01dm9iQ2lpYTNxZnI5MDZ2NjYxbjhkUERBZzBLWDdqOGxSdG93SWZpeW5xM295aHI2YXpCRTA3VFNkUUdqajhxOXJ3XzJWSFRDWFJsSmRpM0Jzb0J5NVRaRmpWUHdoT2tyM1N3V3IwRUM2azBObXBJMWJQaHIxV01wcm16Vk5aekxUazBwZUtiWFE?oc=5",
+     "outlet": "shattered.io",
+     "lang": "en",
+     "published": "2026-12-21T03:18:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 218,
+   "first_seen": "2026-12-21T02:44:40+00:00",
+   "last_seen": "2026-12-21T02:44:40+00:00",
+   "headline": "Data Menunjukkan Mobil Listrik Lebih Jarang Terbakar Daripada Mobil Bensin",
+   "headline_orig": "Data Menunjukkan Mobil Listrik Lebih Jarang Terbakar Daripada Mobil Bensin",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Data Menunjukkan Mobil Listrik Lebih Jarang Terbakar Daripada Mobil Bensin",
+     "title_en": "Data Menunjukkan Mobil Listrik Lebih Jarang Terbakar Daripada Mobil Bensin",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3BPbzhPcG5zMzBoNzFIdGJHTHJXQ0R6bUgxcnkxaHlsc0xOREZEUW1kWEJQaW55Z250bVZVb1FXYWRWcUdOZkRkdnplSWJXTDladS1wVWx5MnRoQkFka2NtSG5QeTJtNnlZajRCcG1ycGhXMlZLVlZBcnRCc3NtRXZ5dUdZNG5kMGh1empHcTR1eWRzdWRmRVln?oc=5",
+     "outlet": "gadget.qoo10.co.id",
+     "lang": "id",
+     "published": "2026-12-21T02:44:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": 212,
+   "first_seen": "2026-12-21T02:38:00+00:00",
+   "last_seen": "2026-12-21T02:38:00+00:00",
+   "headline": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
+   "headline_orig": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
+     "title_en": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2blJFbVo5bm1aQUhUTnEzNXdNcFpuVDZhdzV6blo1d1lkamJtelN3WTdXVGNIQXlwVnppNkEzamR4akVFa3J6dE1KVll2UkxHTzFn?oc=5",
+     "outlet": "鏡報",
+     "lang": "zh",
+     "published": "2026-12-21T02:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "first_seen": "2026-12-21T01:54:53+00:00",
+   "last_seen": "2026-12-21T07:25:49+00:00",
+   "headline": "Limanda 255 elektrikli otomobil yandı",
+   "headline_orig": "Limanda 255 elektrikli otomobil yandı",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 5,
+   "sources": [
+    {
+     "title": "Limanda 255 elektrikli otomobil yandı",
+     "title_en": "Limanda 255 elektrikli otomobil yandı",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eXJpQUZTRnNLZm0ySkFsZFFjdVNEN3J1RzhLbVVJME9LWkZ0dl9SNTlRTnJpNUtBOUNrNTl4aTRpdmxtYkZyZHRjU3BmcmdWbmdQMlhUdFBuRUlHM3M5a3pqWmFMMmZSRk1UZWttUGRBZm43VUR4a0N0ZUlwSHfSAYQBQVVfeXFMTnRQWWRzOVhlcXoxVEpOWF9ucXYzMFk4ODM1OEY0dVdHcktpX3ZzWDJzVWdUWFJ3cG1HWmVzTV95X0dfWV9jYmhnRGF1cUltU3hQcXZsZTgyN2pDN3R6eHlubHFEZ1lZcjY5b1o2VUJDRHI0ZnpVeldoZ29zTTVYZXFSdl9U?oc=5",
+     "outlet": "NTV Haber",
+     "lang": "tr",
+     "published": "2026-12-21T01:54:53+00:00"
+    },
+    {
+     "title": "İspanya'da BYD felaketi: 255 elektrikli araç yandı",
+     "title_en": "İspanya'da BYD felaketi: 255 elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3Z4NUdJWWNmLTR6QWlIekZjV3lwNGFuTmd4MS11QTVSYnBxMjFOYUNNMWhwTkdvWVV3eTdyYWRGMFNQWEgxODQwRlI4cjRDVFA0QVQ1MUlSVEwxUDB5dTFpTGxISmVSaXAwUkU2LWxQWDBHbUFQd3dFUm5TOXA0NUVvT1FxN0FzZ09ucktkR09HcmRiaW81N0ZqSVA?oc=5",
+     "outlet": "Bold Medya",
+     "lang": "tr",
+     "published": "2026-12-21T05:17:44+00:00"
+    },
+    {
+     "title": "İspanya’da fırtına limanı vurdu: 255 elektrikli araç yandı",
+     "title_en": "İspanya’da fırtına limanı vurdu: 255 elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVExKWjJ4SDRtZGZQMWhSeWhGVEFSZjFLS1M5VnBoVEJ1dWhyX21xbnNhaHdWTFl5V3h6NUlfOW05ZFUzbERrMF9ETkZDMVY4MkowWmU0aGRtYUNtOWRIZ1JqZTBQOWlGM3hPOHlPS2p5NkxjMjl4WU9CS0lVWmUwSkFHeEZoTWhPSUo1ZjRkVy1aMjE1Ujc0?oc=5",
+     "outlet": "Ensonhaber",
+     "lang": "tr",
+     "published": "2026-12-21T05:59:19+00:00"
+    },
+    {
+     "title": "İspanya’da fırtına: Gijon Limanı’nda 255 elektrikli araç yandı",
+     "title_en": "İspanya’da fırtına: Gijon Limanı’nda 255 elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3RFbFBGdEkzbGUybE5VaG4zQXRJSk1UTU8wbzRUNWtqVkkwQ0wxXzVueDFPaHVRWVBEUnRWZkc5UFNQWDQ1QmJxWTVKWlI4T1NjMkl4cTYzNnY0U0JzLWdHcWhNSnlqcnNvcUhJN21KT1IybHRxNnk4Qk9TWXpobWNCRUNzcEUxZmIxZW5XUFE0Q2F1N1RtcmtyanlQZw?oc=5",
+     "outlet": "Haber Gündemim",
+     "lang": "tr",
+     "published": "2026-12-21T06:07:29+00:00"
+    },
+    {
+     "title": "İspanya'daki Gijon Limanı'nı fırtına vurdu: 255 elektrikli araç yandı",
+     "title_en": "İspanya'daki Gijon Limanı'nı fırtına vurdu: 255 elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm1PMi1JZE13dEl4Y1V4TTlxNnEtUndnVHN5OVdsaExnd29QN3RSaHZ2dWJlSEs5Y01YTmJMSEV2OVAxM2dnUXlPLUV5LXJPVFBFOURPZUhqM1BYaGxXMHFfUUtESnpnWndWX3A5TnJEbzlKaENNRjk4Q29ZcXVUYXN6ckN4MTFmd3REajlPOFdpMHk1RC1DelA0dVRVc3M3YkZscTZ0a1BJakU?oc=5",
+     "outlet": "Dosya Haber",
+     "lang": "tr",
+     "published": "2026-12-21T07:25:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "first_seen": "2026-12-21T01:44:42+00:00",
+   "last_seen": "2026-12-21T01:44:42+00:00",
+   "headline": "테슬라 사이버캡, 美오스틴 교외 충돌 사고...경찰, 회피 기동 경위 조사",
+   "headline_orig": "테슬라 사이버캡, 美오스틴 교외 충돌 사고...경찰, 회피 기동 경위 조사",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "테슬라 사이버캡, 美오스틴 교외 충돌 사고...경찰, 회피 기동 경위 조사",
+     "title_en": "테슬라 사이버캡, 美오스틴 교외 충돌 사고...경찰, 회피 기동 경위 조사",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mbDdTMFdVNzdWaXZ3N3VuRFFlUlRpdWhsRTZabVhmVXdYSW5pLUZCS1hra3Uxak9NMUE3LVZnSnA1ODR5MGJmb3o2OW1VNkVTaVpfT3hVQV9FcFg2RXV4VVFPMA?oc=5",
+     "outlet": "더구루",
+     "lang": "ko",
+     "published": "2026-12-21T01:44:42+00:00"
+    }
+   ]
+  },
   {
    "id": 204,
    "first_seen": "2026-12-20T23:49:41+00:00",
@@ -61,7 +431,7 @@
   {
    "id": 205,
    "first_seen": "2026-12-20T21:59:48+00:00",
-   "last_seen": "2026-12-20T21:59:48+00:00",
+   "last_seen": "2026-12-21T07:28:00+00:00",
    "headline": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
    "headline_orig": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
    "lang": "tr",
@@ -74,7 +444,7 @@
    "model": "",
    "country": "Turkey",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 3,
    "sources": [
     {
      "title": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
@@ -83,13 +453,29 @@
      "outlet": "Nefes Gazetesi",
      "lang": "tr",
      "published": "2026-12-20T21:59:48+00:00"
+    },
+    {
+     "title": "» İspanya’da 4 bin 400 elektrikli araç yandı, hasar çok büyük",
+     "title_en": "» İspanya’da 4 bin 400 elektrikli araç yandı, hasar çok büyük",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNODRnMXNhNEF4S3ZNNmFBRnVhUU9ldzR4NzJ2MGszT0RBZFJFOTlzTUphUTduUnZlaU9ZYndNMTdrWXZSa3BiV2RUZkRiMGk1ZFNlM0lQdkVrVUFsUTFSRmhUT2QwTlk5NURKdmt5aHFwVlpjdWhWM0J0b0hYZ2Q4bGZGMS1HU0ViMEJwUENvcUFHWTM0OC1mRw?oc=5",
+     "outlet": "10Haber.net",
+     "lang": "tr",
+     "published": "2026-12-21T04:34:13+00:00"
+    },
+    {
+     "title": "Fırtına limanı vurdu! Yüzlerce elektrikli araç yandı",
+     "title_en": "Fırtına limanı vurdu! Yüzlerce elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3ZfUkFIR2daT2s2b3ZFaUZOTVFldlhYVDgtNGlEY0NCdjN5NkhlTEQ5bk14aTVhdHdBeXJNVjdPcDVHOTQxYmV3VHBqWGVFak9RazhpUVFzV05td1BKNVR5ZmE0bkZyeU1FYXVZMWRJVmhzdzdRVUZXS3hZcGQ4S3RVRTFKcHNqWkE?oc=5",
+     "outlet": "Manşet Haber",
+     "lang": "tr",
+     "published": "2026-12-21T07:28:00+00:00"
     }
    ]
   },
   {
    "id": 207,
    "first_seen": "2026-12-20T19:58:13+00:00",
-   "last_seen": "2026-12-20T19:58:13+00:00",
+   "last_seen": "2026-12-20T23:35:15+00:00",
    "headline": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
    "headline_orig": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
    "lang": "tr",
@@ -102,7 +488,7 @@
    "model": "",
    "country": "Turkey",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
@@ -111,6 +497,14 @@
      "outlet": "Yeni Akit Gazetesi",
      "lang": "tr",
      "published": "2026-12-20T19:58:13+00:00"
+    },
+    {
+     "title": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı - Fotoğraf 3",
+     "title_en": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı - Fotoğraf 3",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG9yYUo1LTZKdDlhQ3RRMi11TnRiMHN2NDdpVlhBcVYyNy1GLTR1M1Izc3BOdEtvWHBKdmd1NF83NWUwRTJ5amQzUjkyVWpQRVQzdE96WHlWWjRiU2J5dWlJX2E3T1ZWQUotVUFFMU9EM2oxaUJ0YUYxa2NQQ0t5ZEtQaWo4OTljV3Y4OWYySEFfa1JwYmJOajY4MjFvTWYzM016bHZXN3o3MUhadm9KeGh1aXRPZXg4X3BOUVlEcEE?oc=5",
+     "outlet": "Yeni Akit Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-20T23:35:15+00:00"
     }
    ]
   },
@@ -351,6 +745,42 @@
      "outlet": "ShiftDelete.Net",
      "lang": "en",
      "published": "2026-12-20T05:57:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "first_seen": "2026-12-20T04:38:45+00:00",
+   "last_seen": "2026-12-21T04:25:11+00:00",
+   "headline": "北市民宅暗夜火警！警消疏散救出24人 疑梯間電動車起火",
+   "headline_orig": "北市民宅暗夜火警！警消疏散救出24人 疑梯間電動車起火",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "北市民宅暗夜火警！警消疏散救出24人疑梯間電動車起火- 股市爆料同學會",
+     "title_en": "北市民宅暗夜火警！警消疏散救出24人疑梯間電動車起火- 股市爆料同學會",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uQ3lqMnl3N21DMDlxYVQ0aWxNMDQwb3VBazU1NC1IOHp6S25QME9MS2dPWWlGcC13ejJEZGtBYnY5ZVo4Uk83U01fcWw4YzkybU1yNWEwUDU?oc=5",
+     "outlet": "CMoney",
+     "lang": "zh",
+     "published": "2026-12-20T04:38:45+00:00"
+    },
+    {
+     "title": "北市民宅暗夜火警！警消疏散救出24人 疑梯間電動車起火",
+     "title_en": "北市民宅暗夜火警！警消疏散救出24人 疑梯間電動車起火",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY0Z3Umt6Sm9BcEE0ZE9IYVRUOXBNV3c5MGxHOFcxRF9BLWVNeVY5R1ZkcjR3bUxLVzQ4WFpQQXVMQUptZTZVc2NyeVNQclB5MkVUOUlKYXp2TlZYeXhodEhJMFFmSU53SFBsbWxEemVNUmZ0aFhjZklWMmRsdDdKeNIBVkFVX3lxTE01NGhLUEZSVGQ5NkJxcXBKc28xS3h4UGtCZGRLRkFiV3Vqam84V2o3SEpMQnFLRVRjbG5kT2lDb1dUQUw1eExRcW16ZTduUmNfUWJwOG9n?oc=5",
+     "outlet": "UDN",
+     "lang": "zh",
+     "published": "2026-12-21T04:25:11+00:00"
     }
    ]
   },
@@ -796,7 +1226,7 @@
    "model": "I-Pace",
    "country": "United States",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 5,
    "sources": [
     {
      "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
@@ -825,6 +1255,14 @@
     {
      "title": "1,000s of Jaguar EV owners face charging limit over battery fire fears",
      "title_en": "1,000s of Jaguar EV owners face charging limit over battery fire fears",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkpyX3g5el8tSTZ1OEVqbmd4czVWc3pyczVsd2xGek9raGgxeFoyQkVNLUJtWkpmUTUzdkVYX0hDRUNHSURZczlFWlo4TnFyWFQ0bHliNlFjQmQxSzlHeUF1M3ZrQ2o2YTNHb2hjT01WTFo5Tm1VZG5yUUgzUU5zQV96NXVLd1ZMSjZKUk43RHl1N2cxcklTaF9jZlRjVldlSzVRQW9FRUtNTjdoU2kxX1dYLTl1Tjh3aEhkZko2ZjNJOUk?oc=5",
+     "outlet": "This is Money",
+     "lang": "en",
+     "published": "2026-12-21T00:32:00+00:00"
+    },
+    {
+     "title": "Thousands of Jaguar EV owners are facing charging limit over battery fire fears",
+     "title_en": "Thousands of Jaguar EV owners are facing charging limit over battery fire fears",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkpyX3g5el8tSTZ1OEVqbmd4czVWc3pyczVsd2xGek9raGgxeFoyQkVNLUJtWkpmUTUzdkVYX0hDRUNHSURZczlFWlo4TnFyWFQ0bHliNlFjQmQxSzlHeUF1M3ZrQ2o2YTNHb2hjT01WTFo5Tm1VZG5yUUgzUU5zQV96NXVLd1ZMSjZKUk43RHl1N2cxcklTaF9jZlRjVldlSzVRQW9FRUtNTjdoU2kxX1dYLTl1Tjh3aEhkZko2ZjNJOUk?oc=5",
      "outlet": "This is Money",
      "lang": "en",
@@ -1107,7 +1545,7 @@
   {
    "id": 151,
    "first_seen": "2026-12-18T14:37:20+00:00",
-   "last_seen": "2026-12-20T22:11:00+00:00",
+   "last_seen": "2026-12-21T07:29:00+00:00",
    "headline": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
    "headline_orig": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
    "lang": "tr",
@@ -1120,7 +1558,7 @@
    "model": "",
    "country": "Turkey",
    "suppression": [],
-   "n_reports": 5,
+   "n_reports": 6,
    "sources": [
     {
      "title": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
@@ -1161,6 +1599,14 @@
      "outlet": "Habererk.com",
      "lang": "tr",
      "published": "2026-12-20T22:11:00+00:00"
+    },
+    {
+     "title": "Erzincan'da park halindeki elektrikli araç alev alev yandı: İtfaiye köpüklü sistemle söndürdü",
+     "title_en": "Erzincan'da park halindeki elektrikli araç alev alev yandı: İtfaiye köpüklü sistemle söndürdü",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX3F5VzR3R3ZZM0pHNDJXR3hKTkV4cVRaTlZGb1dpUTRGZVd5d19vV28tRGhuTW1McGt3Y0xGMzd3TlQzNUxOZ3dPanFYUkUzSjBFUEo1TGFZWGxlaTRqNkxuUGJ4Qm1tMEU5ZlU5NlN1U2RsS295eHFPMEhFMmlvQzV0NHkwbzRwYThRNE0zajEwWURXUUZrZ2s5N090NElGcXB0UG4tNlRsSUNvQnc3NFNQZ1J5QV9xYzZVZ3BFb0MxQ1M2OV9MNExoYzY2VFNHVzJrYjVxMTR6cHFzQjJRaw?oc=5",
+     "outlet": "Haber3",
+     "lang": "tr",
+     "published": "2026-12-21T07:29:00+00:00"
     }
    ]
   },
@@ -1267,7 +1713,7 @@
   {
    "id": 141,
    "first_seen": "2026-12-18T11:12:15+00:00",
-   "last_seen": "2026-12-20T16:37:47+00:00",
+   "last_seen": "2026-12-21T07:26:31+00:00",
    "headline": "比亞迪電動車在閃充過程中起火",
    "headline_orig": "比亞迪電動車在閃充過程中起火",
    "lang": "zh",
@@ -1280,7 +1726,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "比亞迪電動車在閃充過程中起火",
@@ -1297,6 +1743,14 @@
      "outlet": "新唐人電視台",
      "lang": "zh",
      "published": "2026-12-20T16:37:47+00:00"
+    },
+    {
+     "title": "250輛比亞迪電動車火燒",
+     "title_en": "250輛比亞迪電動車火燒",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmNVdHLU1XZ1psOFhOSGROLXhIRGlrcGxiVjZjbE93d2NmeFVZVWIxRC0tcjd5cHZkY3NsT2UtRnNKNVZKQVd0Qkl4SXJsWUpGNThsMTU4Zjlfc2dlejZUdVJfbUtxZ0k?oc=5",
+     "outlet": "Mobile01",
+     "lang": "zh",
+     "published": "2026-12-21T07:26:31+00:00"
     }
    ]
   },
@@ -4587,7 +5041,7 @@
   {
    "id": 32,
    "first_seen": "2026-12-14T17:05:00+00:00",
-   "last_seen": "2026-12-18T18:00:00+00:00",
+   "last_seen": "2026-12-21T02:56:01+00:00",
    "headline": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "headline_orig": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "lang": "en",
@@ -4603,7 +5057,7 @@
    "model": "Model 3",
    "country": "United States",
    "suppression": [],
-   "n_reports": 7,
+   "n_reports": 8,
    "sources": [
     {
      "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
@@ -4660,6 +5114,14 @@
      "outlet": "Autoblog",
      "lang": "en",
      "published": "2026-12-18T18:00:00+00:00"
+    },
+    {
+     "title": "Dad and 14-Year-Old Son Died in Fiery Crash After Tesla Doors Wouldn’t Open, Lawsuit Alleges",
+     "title_en": "Dad and 14-Year-Old Son Died in Fiery Crash After Tesla Doors Wouldn’t Open, Lawsuit Alleges",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTng1MFZXSGJHN0ZVWnIzcnV1NEY2VGF3cnVuNVpEXzhpT2s0RVNmUWMtMlRhLUthWnc2bDY1czU4NVJkNzd4dkJlQkQ1dkpPOGFOLUxDenRuVFBUMkVzVmZ0dndmSnQ2LUV5R2NrX2lmcGw1QmNENTJhZHdmRVlpb1pGVWJYc3BiX3VpVmpJdmRIUHZPUUR3aVhNcGc5X2pwb0NHTktTUlZ6LWFndmtZVjcxOWVPaGlWZjdOemRfR21ZMlg0QWpZ?oc=5",
+     "outlet": "People.com",
+     "lang": "en",
+     "published": "2026-12-21T02:56:01+00:00"
     }
    ]
   },
