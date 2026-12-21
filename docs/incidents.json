@@ -1,11 +1,179 @@
 {
- "generated": "2026-12-21T13:22:01+00:00",
- "count": 163,
+ "generated": "2026-12-21T19:09:00+00:00",
+ "count": 170,
  "incidents": [
+  {
+   "id": 247,
+   "first_seen": "2026-12-21T19:00:00+00:00",
+   "last_seen": "2026-12-21T19:00:00+00:00",
+   "headline": "El Tesla Cybercab no aparca, da vueltas sin parar hasta que lo llamas, y ahí traslada el problema a la calle",
+   "headline_orig": "El Tesla Cybercab no aparca, da vueltas sin parar hasta que lo llamas, y ahí traslada el problema a la calle",
+   "lang": "es",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Spain",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "El Tesla Cybercab no aparca, da vueltas sin parar hasta que lo llamas, y ahí traslada el problema a la calle",
+     "title_en": "El Tesla Cybercab no aparca, da vueltas sin parar hasta que lo llamas, y ahí traslada el problema a la calle",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRHlvLWk1SGdqWUFZWmVSZ3hjdjZCMVE4ZlRJcXIyaGw4bXdzUnFlcXJtdnhNaFUxRW1nUVAydHRhQVNTeW4yTFp4bzc4Rm1GNl9lX0VWZ2VXdUhPblUzblkzRmViemllRXZUVkpKMjdLR0FNd0RtX3FjcEVGeHpqNVpQVUtmWXprZEl2RnZvYlFqMEdfVnc?oc=5",
+     "outlet": "Motor.es",
+     "lang": "es",
+     "published": "2026-12-21T19:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "first_seen": "2026-12-21T17:07:30+00:00",
+   "last_seen": "2026-12-21T17:07:30+00:00",
+   "headline": "Fundraiser launched after electric car fire damages Harrogate woman's home",
+   "headline_orig": "Fundraiser launched after electric car fire damages Harrogate woman's home",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Fundraiser launched after electric car fire damages Harrogate woman's home",
+     "title_en": "Fundraiser launched after electric car fire damages Harrogate woman's home",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQUpSdTY0MnNYQlM5VEF6NjF3bWRTWGFZaDRVbmhIaEk0VmhNNjM2YzFyUWFMVDRuaHFOeHlmMlFGcFM4YTRBLXZNbmNjaHM3Sk9nLTh6M2FKLUY2dHdGSTF4eXRYMTVqczdOUEtpc2J1OHNzOFNFNzJzd3hEOFd2TWtKcm5LMDk0djc0U0h6bUlOZmhqMUhacUJYZFU5em9ZVXBCUTlBMjAtR1k?oc=5",
+     "outlet": "The Stray Ferret",
+     "lang": "en",
+     "published": "2026-12-21T17:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": 248,
+   "first_seen": "2026-12-21T17:00:00+00:00",
+   "last_seen": "2026-12-21T17:00:00+00:00",
+   "headline": "Carro da BYD pega fogo em carregador ultrarrápido de 1.500 kW na China",
+   "headline_orig": "Carro da BYD pega fogo em carregador ultrarrápido de 1.500 kW na China",
+   "lang": "pt",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "China",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Carro da BYD pega fogo em carregador ultrarrápido de 1.500 kW na China",
+     "title_en": "Carro da BYD pega fogo em carregador ultrarrápido de 1.500 kW na China",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MUnlkTC04cndTbC1JWlU1SWhHcmZrTnVDdFViVmZtUHBCbjdyMGgzMXhEV0dlQXFFV2w1TWp5eHhLV1lBYW94YlJwR3pXbk5uM1ozSWRpX1BQSFpTMTBlNm50M2g5R1g2aWNR?oc=5",
+     "outlet": "AutoPapo",
+     "lang": "pt",
+     "published": "2026-12-21T17:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "first_seen": "2026-12-21T14:19:39+00:00",
+   "last_seen": "2026-12-21T14:19:39+00:00",
+   "headline": "Fire engulfs hundreds of electric cars – The ship had also delivered cars to Greece",
+   "headline_orig": "Fire engulfs hundreds of electric cars – The ship had also delivered cars to Greece",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Fire engulfs hundreds of electric cars – The ship had also delivered cars to Greece",
+     "title_en": "Fire engulfs hundreds of electric cars – The ship had also delivered cars to Greece",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmZ2M2hCUEFOS09GY0dTT1VyRVlmWmhDSk4waFJ1MmtZWS1DcWpLNmwtQXRzQm1TRE5WZnI5RnotRHdWWThQRExOQnRHS1pWRmtnTDY5T25udWZDWlZrTTRyQVU1dkd2ZnZTMkM5NGxMeFZ2a2FvN2ZyX0Y2WmNFek1aMkY4THJoZDIzZllCX3A5ZnhsWjhyMEJ3QU9fLWpZdGpXaU8zMFdTSVFVTjZQNkVKM19RTDVLOHc?oc=5",
+     "outlet": "ProtoThema English",
+     "lang": "en",
+     "published": "2026-12-21T14:19:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": 249,
+   "first_seen": "2026-12-21T14:19:00+00:00",
+   "last_seen": "2026-12-21T14:19:00+00:00",
+   "headline": "O incêndio que atingiu 255 BYD em Gijón continua sem causa oficial",
+   "headline_orig": "O incêndio que atingiu 255 BYD em Gijón continua sem causa oficial",
+   "lang": "pt",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Brazil",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "O incêndio que atingiu 255 BYD em Gijón continua sem causa oficial",
+     "title_en": "O incêndio que atingiu 255 BYD em Gijón continua sem causa oficial",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNHNCZEVDdXpsUHlqNWU4NVdINjJXRGN0QlhLRmV2RHNvd214bzg4VUtFV3h4XzJJVmpNT21DQnVHRzZ6T2hkTnRDSVJaZXRiUnF1X3BQSUs2QUN1cndldGw2Sl9RdFo3a2JtSWVoc1psYjFKQTA3Uzc0V1RSWkhpZXgtTVNtZExEWk9PSFRvaUJTbnBINkxhX3ZFcmQtaGpZR1ZRNzJrWDl3bnpuTERRRXA1eUI?oc=5",
+     "outlet": "SAPO",
+     "lang": "pt",
+     "published": "2026-12-21T14:19:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 242,
+   "first_seen": "2026-12-21T14:00:00+00:00",
+   "last_seen": "2026-12-21T14:00:00+00:00",
+   "headline": "CHP officer dies after being struck by Tesla in Pittsburg",
+   "headline_orig": "CHP officer dies after being struck by Tesla in Pittsburg",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "CHP officer dies after being struck by Tesla in Pittsburg",
+     "title_en": "CHP officer dies after being struck by Tesla in Pittsburg",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2ZhU1dOeXZqWmozb2wwd0VDTHBHRU44aE9oT1hyMUpJWkZkWVhXRFJyRXg1dG5fWVBHRUhJWTNRMjlRMk4ySjJFa0l0OTU2WGtQTnNFVnYxZlZXTm5RR2pMZFNSaktudG1kNnYtRVk5UGoySVpYSzFRVzJlMkZkZzJpWnN5MjhQZXIwVW1IX1dTWWtwMGk3cmlmS2pDVVlkYm5rdlRObVdpVDhUS1pldl9ibmNqTEtfU0d1M3VQbm1IRUQ2XzBMaFFXXzNOcUpWNUMtakNvVW9fYUk?oc=5",
+     "outlet": "The Desert Review",
+     "lang": "en",
+     "published": "2026-12-21T14:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": 230,
    "first_seen": "2026-12-21T12:08:27+00:00",
-   "last_seen": "2026-12-21T12:08:27+00:00",
+   "last_seen": "2026-12-21T15:46:47+00:00",
    "headline": "Sturm und Feuer zerstören Hunderte BYD-Neuwagen in Spanien",
    "headline_orig": "Sturm und Feuer zerstören Hunderte BYD-Neuwagen in Spanien",
    "lang": "de",
@@ -18,7 +186,7 @@
    "model": "",
    "country": "Germany",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Sturm und Feuer zerstören Hunderte BYD-Neuwagen in Spanien",
@@ -27,13 +195,21 @@
      "outlet": "Auto Motor und Sport",
      "lang": "de",
      "published": "2026-12-21T12:08:27+00:00"
+    },
+    {
+     "title": "Feuer zerstört 255 BYD-Neuwagen in schwerem Sturm",
+     "title_en": "Feuer zerstört 255 BYD-Neuwagen in schwerem Sturm",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkhzX0RtVlBTMUdGVDU2N0hrVURlY21hOUlNTWhxNW1Sc2NVX3RkdDN6Z2xvRmhDbUYwTE9YOTFpRU56QUp4VHdUVlJnUVJnQUVzbFlhdWpjcUxRUWUzaXRpSUtKY0lIRzlzZ05iczc1YnhEREo0YjVDSW1HbkdLbkRZb3VScC1meUtDNzRlNXlQS0FSNEhfeVF3?oc=5",
+     "outlet": "Luxemburger Wort",
+     "lang": "de",
+     "published": "2026-12-21T15:46:47+00:00"
     }
    ]
   },
   {
    "id": 227,
    "first_seen": "2026-12-21T12:00:53+00:00",
-   "last_seen": "2026-12-21T12:00:53+00:00",
+   "last_seen": "2026-12-21T14:11:00+00:00",
    "headline": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
    "headline_orig": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
    "lang": "en",
@@ -46,7 +222,7 @@
    "model": "",
    "country": "India",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
@@ -55,6 +231,14 @@
      "outlet": "Social News XYZ",
      "lang": "en",
      "published": "2026-12-21T12:00:53+00:00"
+    },
+    {
+     "title": "Delhi DTC Bus Accident: Several Killed as Electric Bus Runs Over Pedestrians in Sangam Vihar",
+     "title_en": "Delhi DTC Bus Accident: Several Killed as Electric Bus Runs Over Pedestrians in Sangam Vihar",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2RjeGJlNzJKZTlDUmtqQXVrdDV6UklGbEdTd2lJQXJtYUVUUmpxaXpwZHppMXhBWlVfaXNKX0VwRDU1eVVLR1NPdG1rR0tJRmh4Z1M3LV9LUkd5VURuaVZ2dVNXYllMMy1OSm9nZXVjOHFLOHB3czQ4dldBNEhueXVHOWl4OHVCWU1lcUZwR0V5REIz?oc=5",
+     "outlet": "theopenpress.in",
+     "lang": "en",
+     "published": "2026-12-21T14:11:00+00:00"
     }
    ]
   },
@@ -179,37 +363,37 @@
    ]
   },
   {
-   "id": 234,
-   "first_seen": "2026-12-21T09:00:00+00:00",
-   "last_seen": "2026-12-21T09:00:00+00:00",
-   "headline": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
-   "headline_orig": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
-   "lang": "es",
+   "id": 245,
+   "first_seen": "2026-12-21T09:19:08+00:00",
+   "last_seen": "2026-12-21T09:19:08+00:00",
+   "headline": "Jaguar EVs: 90% Charge Limit to Prevent Fires",
+   "headline_orig": "Jaguar EVs: 90% Charge Limit to Prevent Fires",
+   "lang": "en",
    "category": "passenger EV",
    "primary_type": "fire (unspecified)",
    "types": [
     "fire (unspecified)"
    ],
-   "make": "BYD",
-   "model": "HAN",
-   "country": "Spain",
+   "make": "Jaguar",
+   "model": "",
+   "country": "Australia",
    "suppression": [],
    "n_reports": 1,
    "sources": [
     {
-     "title": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
-     "title_en": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzJBRlNUZGlrbkk0SDY1aDBZWEx3UHVTUllWajB6N0Y5Qk43WUFGczNibWlCaHJrdUs4T3ZSTDRpYXpja29FbGdIS3hEWkM1b1cwYmppNDI4SmFSRzRFVW9YTkhGQV9kTHpXczlxSElXcDdzalBmbjJyMk5WNUtqMGoxX2Z2WUFhbUhhT1pqeERLRzdURjdhbHJFbmRYTmZuTFJickhoV1o2WlY4VEttOUIwUUtoUkxIaFBhLS1wX1RtdDZRZF9jNnZaVk9qUjFsdjZFNUlyUEJjSjg?oc=5",
-     "outlet": "Autobild",
-     "lang": "es",
-     "published": "2026-12-21T09:00:00+00:00"
+     "title": "Jaguar EVs: 90% Charge Limit to Prevent Fires",
+     "title_en": "Jaguar EVs: 90% Charge Limit to Prevent Fires",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBSazlFaTZMeGo4UDdSZTZmYXRmOEZadDVCSzh0T1dzWWVLT04waVFnd1VEWF8tLXZXMjJITWY0ZFN0dw?oc=5",
+     "outlet": "YouTube",
+     "lang": "en",
+     "published": "2026-12-21T09:19:08+00:00"
     }
    ]
   },
   {
    "id": 225,
    "first_seen": "2026-12-21T08:49:00+00:00",
-   "last_seen": "2026-12-21T11:45:16+00:00",
+   "last_seen": "2026-12-21T17:06:00+00:00",
    "headline": "DTC electric bus ploughs into several people in Delhi's Sangam Vihar, crashes into wall; 5 rushed to AIIMS",
    "headline_orig": "DTC electric bus ploughs into several people in Delhi's Sangam Vihar, crashes into wall; 5 rushed to AIIMS",
    "lang": "en",
@@ -220,12 +404,20 @@
    "model": "",
    "country": "India",
    "suppression": [],
-   "n_reports": 5,
+   "n_reports": 7,
    "sources": [
     {
      "title": "DTC electric bus ploughs into several people in Delhi's Sangam Vihar, crashes into wall; 5 rushed to AIIMS",
      "title_en": "DTC electric bus ploughs into several people in Delhi's Sangam Vihar, crashes into wall; 5 rushed to AIIMS",
      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcm1MRVY4NG1hTWJXZ0Nxekp3ZnJudWpHSWFkSFlfVUpHc0FnczJQaHRRUm81M2RwM1ZMa01ObV9zRllfQzlnZ0FxWkkzYTNjT2hWeDJmUmhlcU1ZbHBxTDlvNXhaT1lHMGpRc3djLXRpNUU3cDE1enFrRHc3TFhyYUpiRjR2NFBqMFVhb2RUYlRUUTZOS0RVZnpNNExxTnJ2QUxiQ3VKUFQ0b21lQXpPbC0wRVRURm03MDdkQ19HV3RSdVRPNWUxNWFucmU4SlhIV2tpTEllQ0h3TVA5MlAwN0pZRHJtQ3Q1VkhmOXJoalM1anJXVVhGMERaV3FPN3BJR0U2SXFXaw?oc=5",
+     "outlet": "The Times of India",
+     "lang": "en",
+     "published": "2026-12-21T08:49:00+00:00"
+    },
+    {
+     "title": "At least 7 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
+     "title_en": "At least 7 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcm1MRVY4NG1hTWJXZ0Nxekp3ZnJudWpHSWFkSFlfVUpHc0FnczJQaHRRUm81M2RwM1ZMa01ObV9zRllfQzlnZ0FxWkkzYTNjT2hWeDJmUmhlcU1ZbHBxTDlvNXhaT1lHMGpRc3djLXRpNUU3cDE1enFrRHc3TFhyYUpiRjR2NFBqMFVhb2RUYlRUUTZOS0RVZnpNNExxTnJ2QUxiQ3VKUFQ0b21lQXpPbC0wRVRURm03MDdkQ19HV3RSdVRPNWUxNWFucmU4SlhIV2tpTEllQ0h3TVA5MlAwN0pZRHJtQ3Q1VkhmOXJoalM1anJXVVhGMERaV3FPN3BJR0U2SXFXa9IBjAJBVV95cUxQUl9JX3lXQVhjVXZScnpzZmo1OG5Sd010OXZXbG1SUmRMLVNPSXBKREtYYW5PMVBma0kwaFlaT01nQTZxVExTWUwwQlZJWWtndVNiR2wwMHA3dmhNd2NTbGNlN3czc1R1dURnOWZOTVVSSHB3VlRRZGdqOUFndlJJU0otRjY0Nm5nWWtQQUxxczE2Vml2cVYtQ1hEX0dIekdiN25MMXRCUHhCVlhXVlVRY2I2Nm9KTE9JQkthTlpYX251bE9MWG45aHZvRFdEX2s2NElMWWNXZ1BTT1ZWNHFLYmpvYkdZMHhzRXVYOGdvck0zMy1SeGxhN2FZNW9xUG9UV2VNQjdxRkVLY1VL?oc=5",
      "outlet": "The Times of India",
      "lang": "en",
      "published": "2026-12-21T08:49:00+00:00"
@@ -261,6 +453,14 @@
      "outlet": "informalnewz",
      "lang": "en",
      "published": "2026-12-21T11:45:16+00:00"
+    },
+    {
+     "title": "Delhi bus crash: Eight killed, 36 injured as DTC e-bus hits traffic signal",
+     "title_en": "Delhi bus crash: Eight killed, 36 injured as DTC e-bus hits traffic signal",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm9Xd3lxN25YSG0wWHFmTHlQSjdIS0toQ1lCQWt6eEI1djlhaFJuR09OME9jY3RBdUp6SzY1VXhjTzZHQ0FkemZDWEtYbDJHOTY4ZVJhNHVrZkZwUjVoanhNbEZaamQxbmRsZWRYSEdvQUVzUnZQZG1IRVo3N0lwYkdjVHJqNWhmWUVremJaVW90UFR3aTFzZUlza0FDcmNLc0HSAacBQVVfeXFMTjNPVVE5SnNlbDF4bFQ4RXNCME5iNE1QU19VTWNlcVY1bVRBZ3VkYmFKajZ2Tjl2R1l0S2dQZVgyQWczbThiUTVyenBKbEtYaGlDZnBWQWZYWmpQZHhYdjRoV1c3X09iTDBvZzRETFVkak9ra25DbzRFUS1ubzhFZmQ2cHhhRGZrOUhmdXBaVWFhQXdVV24welpFY1FCLUtvcDhVdF9XVUE?oc=5",
+     "outlet": "OrissaPOST",
+     "lang": "en",
+     "published": "2026-12-21T17:06:00+00:00"
     }
    ]
   },
@@ -460,7 +660,7 @@
   {
    "id": 239,
    "first_seen": "2026-12-21T07:10:00+00:00",
-   "last_seen": "2026-12-21T11:09:00+00:00",
+   "last_seen": "2026-12-21T15:10:41+00:00",
    "headline": "Dihantam Ombak Besar, Ratusan Mobil BYD Rusak dan Terbakar",
    "headline_orig": "Dihantam Ombak Besar, Ratusan Mobil BYD Rusak dan Terbakar",
    "lang": "id",
@@ -473,7 +673,7 @@
    "model": "",
    "country": "Indonesia",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 4,
    "sources": [
     {
      "title": "Ratusan Mobil BYD Terbakar di Pelabuhan Gijon Spanyol, Air Laut Dituding Jadi Pemicu - disway.id",
@@ -490,6 +690,22 @@
      "outlet": "Kompas.com",
      "lang": "id",
      "published": "2026-12-21T11:09:00+00:00"
+    },
+    {
+     "title": "Dihantam Ombak Besar, Ratusan Mobil BYD Rusak dan Terbakar di Spanyol",
+     "title_en": "Dihantam Ombak Besar, Ratusan Mobil BYD Rusak dan Terbakar di Spanyol",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5TDc0X1l1dllPblBncklKcU9Jc2RMRWdVclZCcW9WVXBPS2lXNW5TQWdzSEQteTNWNUJWMER4MjZQTFZSbzctVUZQN0dELU1OTldVM2FibGR3NEpVV21YcWlpLXlYVVRULVA4WXB0MA?oc=5",
+     "outlet": "Aktualita.co",
+     "lang": "id",
+     "published": "2026-12-21T13:51:49+00:00"
+    },
+    {
+     "title": "Ratusan Mobil BYD Terbakar Dihantam Ombak Besar",
+     "title_en": "Ratusan Mobil BYD Terbakar Dihantam Ombak Besar",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWdBN1BJbmxOTk05cHdIdWhFSHNCbWZ2Zk02TUxyTzFwR3lyNjFhVmVWRkxTSVdwTTl3TmN3cDRZNl9PaWxfVlJVa3UtcVVTWUVVZU9tQ1ZJSWgzdlIyOTZWVXZvNElSUWxsbFo3c0UyenlHNnYtWmRmTTdSUnV4RVAzYzh5WEQ2cjlYNDJxbFo?oc=5",
+     "outlet": "JournalArta",
+     "lang": "id",
+     "published": "2026-12-21T15:10:41+00:00"
     }
    ]
   },
@@ -653,7 +869,7 @@
   {
    "id": 212,
    "first_seen": "2026-12-21T02:38:00+00:00",
-   "last_seen": "2026-12-21T02:38:00+00:00",
+   "last_seen": "2026-12-21T07:16:56+00:00",
    "headline": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
    "headline_orig": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
    "lang": "zh",
@@ -666,7 +882,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
@@ -675,6 +891,14 @@
      "outlet": "鏡報",
      "lang": "zh",
      "published": "2026-12-21T02:38:00+00:00"
+    },
+    {
+     "title": "討論牆 | 北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
+     "title_en": "討論牆 | 北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZNHk4ME1USFE1aFM0NVRZR1Z6X29ZbGh3ZGViVDVDR3dNMHNjSHFYYVNDZEhveUt5bm5JT25RU0xGdmNKTHJhS0VvRVRZR2lsVkJadGFEdUpxS2YtTmZPMzlrWkE?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2026-12-21T07:16:56+00:00"
     }
    ]
   },
@@ -1047,34 +1271,6 @@
    ]
   },
   {
-   "id": 200,
-   "first_seen": "2026-12-20T14:32:00+00:00",
-   "last_seen": "2026-12-20T14:32:00+00:00",
-   "headline": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
-   "headline_orig": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "BYD",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
-     "title_en": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFBrTDRLMXJKNDV0WVA0OVRtN2x2Q2tBWFlQQllKVE9kNXBuNUc3Ymw4dlh2eXUxVVAzZzBuTnFLNDMySk1NTWpQX0FaUHZsSUJHR2c2U0xOOGk3UGtneF94UDJKZmpqWFFfWWZ0dUJxV05CdzFHUktDSUFTN3c5TkdabDdwVTl2YmhiSkZZaExrQUZQN1dzaFNxYlpTOEh2aFIzbTZkRmFWZw?oc=5",
-     "outlet": "Electric Vehicles",
-     "lang": "en",
-     "published": "2026-12-20T14:32:00+00:00"
-    }
-   ]
-  },
-  {
    "id": 202,
    "first_seen": "2026-12-20T12:28:12+00:00",
    "last_seen": "2026-12-20T12:28:12+00:00",
@@ -1099,6 +1295,34 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "lang": "en",
      "published": "2026-12-20T12:28:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": 250,
+   "first_seen": "2026-12-20T08:00:00+00:00",
+   "last_seen": "2026-12-20T08:00:00+00:00",
+   "headline": "Mais de 300 carros elétricos da BYD danificados por tempestade e incêndio num porto espanhol",
+   "headline_orig": "Mais de 300 carros elétricos da BYD danificados por tempestade e incêndio num porto espanhol",
+   "lang": "pt",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Brazil",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mais de 300 carros elétricos da BYD danificados por tempestade e incêndio num porto espanhol",
+     "title_en": "Mais de 300 carros elétricos da BYD danificados por tempestade e incêndio num porto espanhol",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYjE0djN1NWVuOVVMOVZHdFppR3FUTVNhOFJHZDMyNGJYT3FKTV90aWdjaFh1TmZFQ3ktNkdxUU5BdXc5OXAxQjM1YmwxanJBYUJ2VmF6cUt6MnB6T21ILTZXTmZKcVNZZURZZkRJMTlfSHY5VFNEdTg4STNqbm50c0QxcG9INFRGSHlSbmk1ekJtY19jN1F5Z1J2U1hYQjJlUG9PWnE5dV9Fd1hndDNaTmtxQzg?oc=5",
+     "outlet": "Tá Bonito",
+     "lang": "pt",
+     "published": "2026-12-20T08:00:00+00:00"
     }
    ]
   },
@@ -1335,6 +1559,34 @@
    ]
   },
   {
+   "id": 246,
+   "first_seen": "2026-12-20T02:02:03+00:00",
+   "last_seen": "2026-12-20T02:02:03+00:00",
+   "headline": "BYD's Australian Showdown Over Ti 7 Lands as Vietnam Battery Plant Fires Up",
+   "headline_orig": "BYD's Australian Showdown Over Ti 7 Lands as Vietnam Battery Plant Fires Up",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Vietnam",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BYD's Australian Showdown Over Ti 7 Lands as Vietnam Battery Plant Fires Up",
+     "title_en": "BYD's Australian Showdown Over Ti 7 Lands as Vietnam Battery Plant Fires Up",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZlFMN3RQQmtJWjJFblQzZDFFbjhudnR5U0ZCcDZRZkdXdXhHVEZjT0p4Y1UyMndWd193V0dHd2FoMHB1eUdhYlhtWDl3YWlfV1FCR1NWTXdIM01mT2ZaR1FGNURXXzdTUW5GTWY3M18wOGowcUdVTVREcFRrNThJMjU0aUh1dEN3bUlJWXJfTG5TcU9HQ1ZSM3ZKSDNEck1vc0lvMm1PaTVLc2MwR0NITjlyN0hjbGkwbUl3ekY2SVg5VHdIYkczQlBvaWlnUldmX2hBUlM4T3QtUlVkZnV0cA?oc=5",
+     "outlet": "AD HOC NEWS",
+     "lang": "en",
+     "published": "2026-12-20T02:02:03+00:00"
+    }
+   ]
+  },
+  {
    "id": 169,
    "first_seen": "2026-12-19T17:28:50+00:00",
    "last_seen": "2026-12-19T17:28:50+00:00",
@@ -1366,7 +1618,7 @@
   {
    "id": 209,
    "first_seen": "2026-12-19T14:45:52+00:00",
-   "last_seen": "2026-12-21T11:34:09+00:00",
+   "last_seen": "2026-12-21T17:22:43+00:00",
    "headline": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
    "headline_orig": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
    "lang": "en",
@@ -1382,7 +1634,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 7,
    "sources": [
     {
      "title": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
@@ -1415,6 +1667,30 @@
      "outlet": "Asianet Newsable",
      "lang": "en",
      "published": "2026-12-21T11:34:09+00:00"
+    },
+    {
+     "title": "Tesla faces wrongful death lawsuit after father and son were trapped in car fire: “Why couldn’t they get out?”",
+     "title_en": "Tesla faces wrongful death lawsuit after father and son were trapped in car fire: “Why couldn’t they get out?”",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd2lZNzlfdzVnUEJQWTlGNWdRb0V6OElzUE1NRWZlY2R0eWxvcFljM19jcHJ2ZkFEb3V6bkw3TzBGQW43aXo2X2V0OVAyOXhjUTNSalY5OXNieEpBeW94ZFpYWEtPN3FFWEF1czFrS25PdlQtWEtQaEhKS0pVUzVCMTlCN1Z1THNQWGR0aWJZZ0lvNktYQjJ3RGstMWFwYnQtSVpDMFlrVUZDalFXaDlEd1dKNTczc3FfSmw3T1RUV241dGtRNWpZMHZXYWp2QQ?oc=5",
+     "outlet": "The Mary Sue",
+     "lang": "en",
+     "published": "2026-12-21T15:00:00+00:00"
+    },
+    {
+     "title": "Tesla doors trapped father, son in deadly fire, lawsuit says",
+     "title_en": "Tesla doors trapped father, son in deadly fire, lawsuit says",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbTFhLWNGQWo3UVU0R3ZIVGFZaXhpZ0hiYVN5RVJBVW9fc1RuUHh3czIyX2NFTnZvdmJNR3dBR29HT3d1aFQwWlRGSUtEZVJJSWg5QUdMaTY1cjFCR3ZtWGhlTjZGcERxWHRDVWtBSDg4VU5Ncnh0X0g4NUFDN2VwTTZsQ3Z1STR2czNnQllQT2FkSzVFd2ZZTFNRd9IBrwFBVV95cUxOOXo3TXNmYTdFbFBJd0xEX08tRXI0SVlwOFlJRjQ1bVAyYXpneVVka01IM1A1aW5sQnJ2Q0JIeDRMbG1ad2ZMMnQ2NkgtYnVfcTZZQWExbkFnVGZZOVJ4elFQUHlzeWdyMl9Xd2U2b2M0VFN4ZWUyd3V4QU9yT3Q0ME82TmpsOGtKclhFdlZRM0FqNVJ2aWFtNm9Va0ptQTc0cDZxY3VRZndYUjVkQU00?oc=5",
+     "outlet": "AL.com",
+     "lang": "en",
+     "published": "2026-12-21T17:22:00+00:00"
+    },
+    {
+     "title": "Father and son died in burning Tesla. A lawsuit says the doors trapped them",
+     "title_en": "Father and son died in burning Tesla. A lawsuit says the doors trapped them",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYnBPLXZKMUtCUTdwbFpuOTl0aUFoTldicU9CaGY3eXBaZ3lkTjFFc3REemItZ0pQbjNSbnhWX0FiLWRxY2kwRHFIU1BoMVVqZGVHdkIwbVdHMUpUQUpPWnREcEJBRFZ5anh2U1NnRVNTV3hYUW55X3lwbmUxQWJUN3pyWVpYbWkwU1hlU3pJOUpNa0pMWTFKWjVqN25xeF9zQzlqSjh3Wk4xRkJxYkkzYlZ0M3N2MUtRWE9HQkY4UkRFUjFreUE?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-21T17:22:43+00:00"
     }
    ]
   },
@@ -1742,7 +2018,7 @@
   {
    "id": 159,
    "first_seen": "2026-12-19T06:00:00+00:00",
-   "last_seen": "2026-12-21T00:32:00+00:00",
+   "last_seen": "2026-12-21T17:40:47+00:00",
    "headline": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "headline_orig": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "lang": "en",
@@ -1755,7 +2031,7 @@
    "model": "I-Pace",
    "country": "United States",
    "suppression": [],
-   "n_reports": 5,
+   "n_reports": 6,
    "sources": [
     {
      "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
@@ -1796,6 +2072,14 @@
      "outlet": "This is Money",
      "lang": "en",
      "published": "2026-12-21T00:32:00+00:00"
+    },
+    {
+     "title": "Jaguar owners face permanent charging cap as battery fire fears hit 17,700 EVs",
+     "title_en": "Jaguar owners face permanent charging cap as battery fire fears hit 17,700 EVs",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeERMempKVmRCZGhNT0FtX0pjSWF0VFgwSnZsaHY3WFpmRzNyc2RvQXloOWNoakJvMmR3S25ic3ZwaXVOUzl5ZkVJSTdVbVZNeEcyblN1SkYyQVNlbEp0RTVBNTBrN01MMXVDTXBYdGthUFNXZldtcXFZbm9MZkc4MWRsRUhOWTZQN1R4Q19ySkNyNEtLMUlTQmNYUGhYc3pwSmhyS0hRX24?oc=5",
+     "outlet": "EasternEye",
+     "lang": "en",
+     "published": "2026-12-21T17:40:47+00:00"
     }
    ]
   },
@@ -2728,20 +3012,21 @@
   {
    "id": 182,
    "first_seen": "2026-12-18T00:09:43+00:00",
-   "last_seen": "2026-12-18T09:34:51+00:00",
+   "last_seen": "2026-12-21T14:16:55+00:00",
    "headline": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
    "headline_orig": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
    "lang": "id",
    "category": "passenger EV",
    "primary_type": "fire while charging",
    "types": [
-    "fire while charging"
+    "fire while charging",
+    "fire (unspecified)"
    ],
    "make": "BYD",
    "model": "",
    "country": "Indonesia",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 6,
    "sources": [
     {
      "title": "Mobil BYD Diduga Terbakar Saat Mengisi Daya di Stasiun Flash Charging",
@@ -2774,6 +3059,22 @@
      "outlet": "www.suaralandak.co.id",
      "lang": "id",
      "published": "2026-12-18T09:34:51+00:00"
+    },
+    {
+     "title": "Badai Diane Picu Kebakaran 255 Mobil BYD di Pelabuhan Spanyol",
+     "title_en": "Badai Diane Picu Kebakaran 255 Mobil BYD di Pelabuhan Spanyol",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDQWEzd05JckZ3LUo2cGxzZHZIU2xVbjJuQ1VjMUJ4d29KTTRhWFgzS0hMZjhiRVljdVJaa0tYb09VNUlXd21yTTNDX1VTeGhjVTY1ZDhMTVRYQjkzTm5MV3FvSlV5emJ3ODNlYnVXakc?oc=5",
+     "outlet": "Limapagi",
+     "lang": "id",
+     "published": "2026-12-21T13:19:19+00:00"
+    },
+    {
+     "title": "Badai Diane Rusak 320 Mobil BYD di Spanyol, 255 Unit Terbakar di Pelabuhan Gijon",
+     "title_en": "Badai Diane Rusak 320 Mobil BYD di Spanyol, 255 Unit Terbakar di Pelabuhan Gijon",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0hFWGR5M1Jvai1HZTdGNlB1UWRubmRZQkZpeWVkRnhQdXlxM3dDb19ENm9RTm1BQkVEMnhIQUVsSTh2ajdXZi1uQWJsN0wwdFFveTlDMlUtbFF4ZTMxaXdCc0RRS2QwbDRxSEF0a0ZuLS0wQzBSQWlZYzFiTkJqX0ZXTGZVelI4dndvMElmc3JvU1lwVlN2azhSX2hlQ1dEaEEtdXhZLTdRdzRmT1ItT3RJR0l4bk0?oc=5",
+     "outlet": "HARIAN MISTAR",
+     "lang": "id",
+     "published": "2026-12-21T14:16:55+00:00"
     }
    ]
   },
@@ -4799,7 +5100,7 @@
   {
    "id": 90,
    "first_seen": "2026-12-15T04:00:00+00:00",
-   "last_seen": "2026-12-21T11:22:59+00:00",
+   "last_seen": "2026-12-21T15:48:54+00:00",
    "headline": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "headline_orig": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "lang": "en",
@@ -4813,7 +5114,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 86,
+   "n_reports": 90,
    "sources": [
     {
      "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
@@ -5488,6 +5789,22 @@
      "published": "2026-12-20T14:30:00+00:00"
     },
     {
+     "title": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
+     "title_en": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFBrTDRLMXJKNDV0WVA0OVRtN2x2Q2tBWFlQQllKVE9kNXBuNUc3Ymw4dlh2eXUxVVAzZzBuTnFLNDMySk1NTWpQX0FaUHZsSUJHR2c2U0xOOGk3UGtneF94UDJKZmpqWFFfWWZ0dUJxV05CdzFHUktDSUFTN3c5TkdabDdwVTl2YmhiSkZZaExrQUZQN1dzaFNxYlpTOEh2aFIzbTZkRmFWZw?oc=5",
+     "outlet": "Electric Vehicles",
+     "lang": "en",
+     "published": "2026-12-20T14:32:00+00:00"
+    },
+    {
+     "title": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
+     "title_en": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzJBRlNUZGlrbkk0SDY1aDBZWEx3UHVTUllWajB6N0Y5Qk43WUFGczNibWlCaHJrdUs4T3ZSTDRpYXpja29FbGdIS3hEWkM1b1cwYmppNDI4SmFSRzRFVW9YTkhGQV9kTHpXczlxSElXcDdzalBmbjJyMk5WNUtqMGoxX2Z2WUFhbUhhT1pqeERLRzdURjdhbHJFbmRYTmZuTFJickhoV1o2WlY4VEttOUIwUUtoUkxIaFBhLS1wX1RtdDZRZF9jNnZaVk9qUjFsdjZFNUlyUEJjSjg?oc=5",
+     "outlet": "Autobild",
+     "lang": "es",
+     "published": "2026-12-21T09:00:00+00:00"
+    },
+    {
      "title": "Storm-hit port of Gijón: fire damages newly arrived BYD cars",
      "title_en": "Storm-hit port of Gijón: fire damages newly arrived BYD cars",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ21aeDV1ZXBDd083Y3kxUmhFaWZkVER6SFdvUzctYnNYMXJQZXVhZ2lCSnVHaHFLanJBOGcwYmdWZFZVTDB0cm0xU3F1dEduakhiUlc2cWZVNFpibE52dUVHOW1uVEZidTUwWk02ZGFtWl9xVFQ2US1QZDctNk9BR0kwbURTaENmWGFNRGJnamVFeUFfenBtRzJwZjkxdFR3REt0ZmxxcU1RdDcxbTR4TWxCWjVGQi1lUXBVZA?oc=5",
@@ -5502,6 +5819,22 @@
      "outlet": "KarloBag.eu",
      "lang": "fr",
      "published": "2026-12-21T11:22:59+00:00"
+    },
+    {
+     "title": "BYD informa que los 320 coches dañados en el incendio del puerto de Gijón no son eléctricos: todos son híbridos enchufables",
+     "title_en": "BYD informa que los 320 coches dañados en el incendio del puerto de Gijón no son eléctricos: todos son híbridos enchufables",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTGZLZDFtNnhFT3o5SGJPU3RHTkV6OE9HcG1XMVNpMjB0TnVFaWdtazh0dk01T3FmRUU4TFJ6UEdZYnlhMUxpTW1kZlNldHJNRjRQanctY3dRZ0xjUDJ5Z1NublFOdVpsRzd0MFd3S1hXQkZudE5EMkI1Z243djlSY0d3SXJjLTVrVU5GY3lPcXVEcFFfS1RPN2xDUFpZMUU2WmFhaC1mZkJxRU14ejFhZ0V3WGkyQ2VqSV9RQnVubVlfR2x2Z0VNeUxRWmZOc2gwZ0VfcTkzYzhLZG1WdEtQSzJDOFZrWC1odW42bE1tRlhCZk5NMFRoM0hMd0bSAYICQVVfeXFMUDU5X3YyaVlYejh1aEtLcEk5Y21LQUVTWnF5WlhiUHNfODBXaFA0OGVqa29SMDc4N2hkTnBKSEdSZjVUR2ttQTZ1VGtMRFdUY3RSQk94MHNXdlU5ZktDNkpRSzhQbFdYdFZWNTBYb3pKRGkwX0pDRXY4YS0xNTV6clBUYXdvX3d2VnZqYllkWi1RQVNRSWVNZXNaQ0tmWUtkekxzcE9iQnp0bnhheE5PeE4weHlCcUdKYjFKUjUzemF5SWxFaEpBXzF6NnROLThCWDZIYTE0TTNibmxCeERDTlVWeW9tVzdNSjBvQklKbTV4RElJQlhiRE5yckZwa3Y0VVFB?oc=5",
+     "outlet": "La Vanguardia",
+     "lang": "es",
+     "published": "2026-12-21T14:57:10+00:00"
+    },
+    {
+     "title": "BYD cars burned in Gijón storm were hybrids, port authority says",
+     "title_en": "BYD cars burned in Gijón storm were hybrids, port authority says",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxcU5xaDNmbEloQkl4Q1ZCdjhteWd5S1AweEtEZ2Zad2xzYzFzUmplUVdqZENzYVV2a1piWmNtQ1hoU3FhZDZBTXBVU0lQU3RwbGRsTl9NOVoyaFNUM1JUYkpzaTAwU3M?oc=5",
+     "outlet": "AutoNext.co",
+     "lang": "en",
+     "published": "2026-12-21T15:48:54+00:00"
     }
    ]
   },
