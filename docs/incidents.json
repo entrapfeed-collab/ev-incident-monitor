@@ -1,7 +1,148 @@
 {
- "generated": "2026-12-21T19:09:00+00:00",
- "count": 170,
+ "generated": "2026-12-22T01:25:30+00:00",
+ "count": 176,
  "incidents": [
+  {
+   "id": 257,
+   "first_seen": "2026-12-21T23:24:56+00:00",
+   "last_seen": "2026-12-21T23:24:56+00:00",
+   "headline": "Tesla Autopilot: Neue Klage nach tödlichem Unfall",
+   "headline_orig": "Tesla Autopilot: Neue Klage nach tödlichem Unfall",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla Autopilot: Neue Klage nach tödlichem Unfall",
+     "title_en": "Tesla Autopilot: Neue Klage nach tödlichem Unfall",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDlvNWEyVWp0YzZINVhLbnVVMlhRQnFqcG5sNlJNQnBpcFhHVDNFNVN1YUZoMF9pb2FKVFJkeTJycFhpdG1XUXZzMzhDanBmTThENlpzbVg2dk4xbzRzOUlWamtianlUU3UzWWNDWFN4QklvY1hPRWNrZ2R1VURnalRFcHZVTU9DdklXdkpIVkRvZHpRdTlPT1NocmxBSHlhRUZvUWpySzdmdkh2enpBT0pTY1ROOVNWMlE?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "de",
+     "published": "2026-12-21T23:24:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": 261,
+   "first_seen": "2026-12-21T23:02:00+00:00",
+   "last_seen": "2026-12-21T23:02:00+00:00",
+   "headline": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
+   "headline_orig": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "China",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
+     "title_en": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkFDNFlsbU1XeGRjaUw2UGV5OWdaMkUtc1prN0VabHYwdmFBSGpMTHRfWnhYM2tRamNVZktpeGZKTWtYVGl0ZU1iSmhFWlIzYXBaQUNtVjlBYk1MSmN6LXRfRTVndnFjeEdhdnN4STIxbWxHRHN4N0VDdHEtSWxZRnRqTHFXTnJic2JsRDNKR2FXdm1tc0VsRGJXQXV4NWNzbnZ2ekwtQzNoY1hiVVFvLVpub0lFeGdYQ3VRTGJqSzdaVmVmS2FCdTY1aEpSTHho?oc=5",
+     "outlet": "Kompas.com",
+     "lang": "id",
+     "published": "2026-12-21T23:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 251,
+   "first_seen": "2026-12-21T21:04:00+00:00",
+   "last_seen": "2026-12-21T21:04:00+00:00",
+   "headline": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
+   "headline_orig": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "submersion",
+   "types": [
+    "submersion"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
+     "title_en": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanhYcTFjbGZDNVNFb29sTHZCZ3lQZXN5c05BSkJ5SEVGVkRTT19Fb2RaVmYweWdDbGd4dU1IUVBMMWlyZGpRTS1XempkcWFHWGozUWRIalRGVEpMdm91ZHdrV0FJZXlWbWJfOWdQckUwZVU5VmZJZFBOcGxfLW9UUEJ6LXlKT3NPV01BZmJMb1NhVFpWQk1yWXczVmtxWVNWQmdoMmJuMkhvdGxnY0ZpcWR3MA?oc=5",
+     "outlet": "The Maritime Executive",
+     "lang": "en",
+     "published": "2026-12-21T21:04:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 260,
+   "first_seen": "2026-12-21T20:32:57+00:00",
+   "last_seen": "2026-12-21T20:32:57+00:00",
+   "headline": "スペインで発生した火災により、BYDの乗用車250台以上が焼失",
+   "headline_orig": "スペインで発生した火災により、BYDの乗用車250台以上が焼失",
+   "lang": "ja",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Japan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "スペインで発生した火災により、BYDの乗用車250台以上が焼失",
+     "title_en": "スペインで発生した火災により、BYDの乗用車250台以上が焼失",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalc5QVRMOUlFbnFjX2ZBWGsyMHYtMzNFN29vVFlmUHotTWZCc0Z2dnFrYTRCdnFxZ3I3TGQ5anhUMTFPOFA1NG5JOUt1ZFc1T2VHT0lJcktQcFRzTlB1eVRIN0dTRHR5VTZOc2h4SnN1OXpyV2NNaUZfRl9BQjlGOTZjWHc2ZkkyckpUN3ZWbGY4ckFsaUlOSzBCdDZ2bi1PZXRXTmFfNA?oc=5",
+     "outlet": "Informat.ro",
+     "lang": "ja",
+     "published": "2026-12-21T20:32:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": 259,
+   "first_seen": "2026-12-21T20:02:35+00:00",
+   "last_seen": "2026-12-21T20:02:35+00:00",
+   "headline": "Incendio de coches eléctricos BYD en El Musel: 320 afectados",
+   "headline_orig": "Incendio de coches eléctricos BYD en El Musel: 320 afectados",
+   "lang": "es",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Spain",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Incendio de coches eléctricos BYD en El Musel: 320 afectados",
+     "title_en": "Incendio de coches eléctricos BYD en El Musel: 320 afectados",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRGpFZFAtYVAxZS1aTjRmaFdRcUJuYnREeWRNa0ZqbXRxRWxkVGRqVkJJNUgzTW5uLWMzVWZXcjlFcmI4Q05zY01CNEp0YnJ5a2ZpYjlGMUd0UWpYbTkzX3djWTFRMXRHenQ4WFFCV1l4T2RpbkV6cFBrdmMzQlhzeFluV20weEhTUmItbkF3QmljTUFSdW5xU1E3b3AzcXFnZkhGd2xVTDkzOC1Ic21Ic0JYSUphLTY0THI4TDhYdDloVXdLaWpmb1JGSGFXa3V3SHdET1h0ZWZZbVkzN05RZ0Z6RQ?oc=5",
+     "outlet": "Renovables Verdes",
+     "lang": "es",
+     "published": "2026-12-21T20:02:35+00:00"
+    }
+   ]
+  },
   {
    "id": 247,
    "first_seen": "2026-12-21T19:00:00+00:00",
@@ -207,42 +348,6 @@
    ]
   },
   {
-   "id": 227,
-   "first_seen": "2026-12-21T12:00:53+00:00",
-   "last_seen": "2026-12-21T14:11:00+00:00",
-   "headline": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
-   "headline_orig": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
-   "lang": "en",
-   "category": "bus",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)"
-   ],
-   "make": "",
-   "model": "",
-   "country": "India",
-   "suppression": [],
-   "n_reports": 2,
-   "sources": [
-    {
-     "title": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
-     "title_en": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
-     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQTlpyQmhDS2s1VEk3NGZKT2Z5SmxrSERpNS1XNVZwOG92VEczZ1QxZFJsNzRxNmtISTl3SjFNZXBKSVd5b1U5ZlZRSEpxRHhoN0xyZkdTbk5NWHE5MnNrSWNYU1dqdEF1MDJvRXFjMmJCTzVvci1wYnoxZ2p6LTQtckZIdFlkNmFqV21qWVRfLTZZSzB0SWZrRFVDcWZyeEJoZS0wbmhnUEFYS1c0S195V0RobjRNMFVQZWRmT2pCQ2JhU3RqZEd2NlBpaHJxNk0tbVpNSXVybkhXRE1HQ2xxUG5lbXBKR3pUWW1mb3FSRTNDN0VhU0dlOS1NYi1ULWxBdG9qbnFHTzB4dkl0OWEtV3VPSGtxSmNfMEtYZUc1ZTR0ZFdmdGNxYm1jMVQ5V2lOdGVSR0preFJjQWxxU01raDhJcS1Ya3o5WUR2SFVoVHlpZVIzMV94Unc5VDdGUdIB3gJBVV95cUxQTlpyQmhDS2s1VEk3NGZKT2Z5SmxrSERpNS1XNVZwOG92VEczZ1QxZFJsNzRxNmtISTl3SjFNZXBKSVd5b1U5ZlZRSEpxRHhoN0xyZkdTbk5NWHE5MnNrSWNYU1dqdEF1MDJvRXFjMmJCTzVvci1wYnoxZ2p6LTQtckZIdFlkNmFqV21qWVRfLTZZSzB0SWZrRFVDcWZyeEJoZS0wbmhnUEFYS1c0S195V0RobjRNMFVQZWRmT2pCQ2JhU3RqZEd2NlBpaHJxNk0tbVpNSXVybkhXRE1HQ2xxUG5lbXBKR3pUWW1mb3FSRTNDN0VhU0dlOS1NYi1ULWxBdG9qbnFHTzB4dkl0OWEtV3VPSGtxSmNfMEtYZUc1ZTR0ZFdmdGNxYm1jMVQ5V2lOdGVSR0preFJjQWxxU01raDhJcS1Ya3o5WUR2SFVoVHlpZVIzMV94Unc5VDdGUQ?oc=5",
-     "outlet": "Social News XYZ",
-     "lang": "en",
-     "published": "2026-12-21T12:00:53+00:00"
-    },
-    {
-     "title": "Delhi DTC Bus Accident: Several Killed as Electric Bus Runs Over Pedestrians in Sangam Vihar",
-     "title_en": "Delhi DTC Bus Accident: Several Killed as Electric Bus Runs Over Pedestrians in Sangam Vihar",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2RjeGJlNzJKZTlDUmtqQXVrdDV6UklGbEdTd2lJQXJtYUVUUmpxaXpwZHppMXhBWlVfaXNKX0VwRDU1eVVLR1NPdG1rR0tJRmh4Z1M3LV9LUkd5VURuaVZ2dVNXYllMMy1OSm9nZXVjOHFLOHB3czQ4dldBNEhueXVHOWl4OHVCWU1lcUZwR0V5REIz?oc=5",
-     "outlet": "theopenpress.in",
-     "lang": "en",
-     "published": "2026-12-21T14:11:00+00:00"
-    }
-   ]
-  },
-  {
    "id": 238,
    "first_seen": "2026-12-21T11:24:32+00:00",
    "last_seen": "2026-12-21T11:24:32+00:00",
@@ -393,7 +498,7 @@
   {
    "id": 225,
    "first_seen": "2026-12-21T08:49:00+00:00",
-   "last_seen": "2026-12-21T17:06:00+00:00",
+   "last_seen": "2026-12-21T20:32:23+00:00",
    "headline": "DTC electric bus ploughs into several people in Delhi's Sangam Vihar, crashes into wall; 5 rushed to AIIMS",
    "headline_orig": "DTC electric bus ploughs into several people in Delhi's Sangam Vihar, crashes into wall; 5 rushed to AIIMS",
    "lang": "en",
@@ -404,7 +509,7 @@
    "model": "",
    "country": "India",
    "suppression": [],
-   "n_reports": 7,
+   "n_reports": 11,
    "sources": [
     {
      "title": "DTC electric bus ploughs into several people in Delhi's Sangam Vihar, crashes into wall; 5 rushed to AIIMS",
@@ -417,6 +522,14 @@
     {
      "title": "At least 7 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
      "title_en": "At least 7 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcm1MRVY4NG1hTWJXZ0Nxekp3ZnJudWpHSWFkSFlfVUpHc0FnczJQaHRRUm81M2RwM1ZMa01ObV9zRllfQzlnZ0FxWkkzYTNjT2hWeDJmUmhlcU1ZbHBxTDlvNXhaT1lHMGpRc3djLXRpNUU3cDE1enFrRHc3TFhyYUpiRjR2NFBqMFVhb2RUYlRUUTZOS0RVZnpNNExxTnJ2QUxiQ3VKUFQ0b21lQXpPbC0wRVRURm03MDdkQ19HV3RSdVRPNWUxNWFucmU4SlhIV2tpTEllQ0h3TVA5MlAwN0pZRHJtQ3Q1VkhmOXJoalM1anJXVVhGMERaV3FPN3BJR0U2SXFXa9IBjAJBVV95cUxQUl9JX3lXQVhjVXZScnpzZmo1OG5Sd010OXZXbG1SUmRMLVNPSXBKREtYYW5PMVBma0kwaFlaT01nQTZxVExTWUwwQlZJWWtndVNiR2wwMHA3dmhNd2NTbGNlN3czc1R1dURnOWZOTVVSSHB3VlRRZGdqOUFndlJJU0otRjY0Nm5nWWtQQUxxczE2Vml2cVYtQ1hEX0dIekdiN25MMXRCUHhCVlhXVlVRY2I2Nm9KTE9JQkthTlpYX251bE9MWG45aHZvRFdEX2s2NElMWWNXZ1BTT1ZWNHFLYmpvYkdZMHhzRXVYOGdvck0zMy1SeGxhN2FZNW9xUG9UV2VNQjdxRkVLY1VL?oc=5",
+     "outlet": "The Times of India",
+     "lang": "en",
+     "published": "2026-12-21T08:49:00+00:00"
+    },
+    {
+     "title": "At least 8 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
+     "title_en": "At least 8 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcm1MRVY4NG1hTWJXZ0Nxekp3ZnJudWpHSWFkSFlfVUpHc0FnczJQaHRRUm81M2RwM1ZMa01ObV9zRllfQzlnZ0FxWkkzYTNjT2hWeDJmUmhlcU1ZbHBxTDlvNXhaT1lHMGpRc3djLXRpNUU3cDE1enFrRHc3TFhyYUpiRjR2NFBqMFVhb2RUYlRUUTZOS0RVZnpNNExxTnJ2QUxiQ3VKUFQ0b21lQXpPbC0wRVRURm03MDdkQ19HV3RSdVRPNWUxNWFucmU4SlhIV2tpTEllQ0h3TVA5MlAwN0pZRHJtQ3Q1VkhmOXJoalM1anJXVVhGMERaV3FPN3BJR0U2SXFXa9IBjAJBVV95cUxQUl9JX3lXQVhjVXZScnpzZmo1OG5Sd010OXZXbG1SUmRMLVNPSXBKREtYYW5PMVBma0kwaFlaT01nQTZxVExTWUwwQlZJWWtndVNiR2wwMHA3dmhNd2NTbGNlN3czc1R1dURnOWZOTVVSSHB3VlRRZGdqOUFndlJJU0otRjY0Nm5nWWtQQUxxczE2Vml2cVYtQ1hEX0dIekdiN25MMXRCUHhCVlhXVlVRY2I2Nm9KTE9JQkthTlpYX251bE9MWG45aHZvRFdEX2s2NElMWWNXZ1BTT1ZWNHFLYmpvYkdZMHhzRXVYOGdvck0zMy1SeGxhN2FZNW9xUG9UV2VNQjdxRkVLY1VL?oc=5",
      "outlet": "The Times of India",
      "lang": "en",
@@ -455,12 +568,36 @@
      "published": "2026-12-21T11:45:16+00:00"
     },
     {
+     "title": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
+     "title_en": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
+     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQTlpyQmhDS2s1VEk3NGZKT2Z5SmxrSERpNS1XNVZwOG92VEczZ1QxZFJsNzRxNmtISTl3SjFNZXBKSVd5b1U5ZlZRSEpxRHhoN0xyZkdTbk5NWHE5MnNrSWNYU1dqdEF1MDJvRXFjMmJCTzVvci1wYnoxZ2p6LTQtckZIdFlkNmFqV21qWVRfLTZZSzB0SWZrRFVDcWZyeEJoZS0wbmhnUEFYS1c0S195V0RobjRNMFVQZWRmT2pCQ2JhU3RqZEd2NlBpaHJxNk0tbVpNSXVybkhXRE1HQ2xxUG5lbXBKR3pUWW1mb3FSRTNDN0VhU0dlOS1NYi1ULWxBdG9qbnFHTzB4dkl0OWEtV3VPSGtxSmNfMEtYZUc1ZTR0ZFdmdGNxYm1jMVQ5V2lOdGVSR0preFJjQWxxU01raDhJcS1Ya3o5WUR2SFVoVHlpZVIzMV94Unc5VDdGUdIB3gJBVV95cUxQTlpyQmhDS2s1VEk3NGZKT2Z5SmxrSERpNS1XNVZwOG92VEczZ1QxZFJsNzRxNmtISTl3SjFNZXBKSVd5b1U5ZlZRSEpxRHhoN0xyZkdTbk5NWHE5MnNrSWNYU1dqdEF1MDJvRXFjMmJCTzVvci1wYnoxZ2p6LTQtckZIdFlkNmFqV21qWVRfLTZZSzB0SWZrRFVDcWZyeEJoZS0wbmhnUEFYS1c0S195V0RobjRNMFVQZWRmT2pCQ2JhU3RqZEd2NlBpaHJxNk0tbVpNSXVybkhXRE1HQ2xxUG5lbXBKR3pUWW1mb3FSRTNDN0VhU0dlOS1NYi1ULWxBdG9qbnFHTzB4dkl0OWEtV3VPSGtxSmNfMEtYZUc1ZTR0ZFdmdGNxYm1jMVQ5V2lOdGVSR0preFJjQWxxU01raDhJcS1Ya3o5WUR2SFVoVHlpZVIzMV94Unc5VDdGUQ?oc=5",
+     "outlet": "Social News XYZ",
+     "lang": "en",
+     "published": "2026-12-21T12:00:53+00:00"
+    },
+    {
+     "title": "Delhi DTC Bus Accident: Several Killed as Electric Bus Runs Over Pedestrians in Sangam Vihar",
+     "title_en": "Delhi DTC Bus Accident: Several Killed as Electric Bus Runs Over Pedestrians in Sangam Vihar",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2RjeGJlNzJKZTlDUmtqQXVrdDV6UklGbEdTd2lJQXJtYUVUUmpxaXpwZHppMXhBWlVfaXNKX0VwRDU1eVVLR1NPdG1rR0tJRmh4Z1M3LV9LUkd5VURuaVZ2dVNXYllMMy1OSm9nZXVjOHFLOHB3czQ4dldBNEhueXVHOWl4OHVCWU1lcUZwR0V5REIz?oc=5",
+     "outlet": "theopenpress.in",
+     "lang": "en",
+     "published": "2026-12-21T14:11:00+00:00"
+    },
+    {
      "title": "Delhi bus crash: Eight killed, 36 injured as DTC e-bus hits traffic signal",
      "title_en": "Delhi bus crash: Eight killed, 36 injured as DTC e-bus hits traffic signal",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm9Xd3lxN25YSG0wWHFmTHlQSjdIS0toQ1lCQWt6eEI1djlhaFJuR09OME9jY3RBdUp6SzY1VXhjTzZHQ0FkemZDWEtYbDJHOTY4ZVJhNHVrZkZwUjVoanhNbEZaamQxbmRsZWRYSEdvQUVzUnZQZG1IRVo3N0lwYkdjVHJqNWhmWUVremJaVW90UFR3aTFzZUlza0FDcmNLc0HSAacBQVVfeXFMTjNPVVE5SnNlbDF4bFQ4RXNCME5iNE1QU19VTWNlcVY1bVRBZ3VkYmFKajZ2Tjl2R1l0S2dQZVgyQWczbThiUTVyenBKbEtYaGlDZnBWQWZYWmpQZHhYdjRoV1c3X09iTDBvZzRETFVkak9ra25DbzRFUS1ubzhFZmQ2cHhhRGZrOUhmdXBaVWFhQXdVV24welpFY1FCLUtvcDhVdF9XVUE?oc=5",
      "outlet": "OrissaPOST",
      "lang": "en",
      "published": "2026-12-21T17:06:00+00:00"
+    },
+    {
+     "title": "Delhi Bus Accident: 7 Killed, 30 Injured as DTC Electric Bus Runs Over Pedestrians in Sangam Vihar",
+     "title_en": "Delhi Bus Accident: 7 Killed, 30 Injured as DTC Electric Bus Runs Over Pedestrians in Sangam Vihar",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZTlFWmIzRmlDSWFHT0c1RFptSklzT0xJbmpFd1B3Z1dvVGpjdlE1ZE9TSG5vcFpHTUdlYkJHOVhLTFdQLTdVdUhVQXNEdW9SNWJUR3RLWW1GNGRvQU1wUGtoVDN5eFdYTk9QQ0lSUFpyb2xhYk5zNWZ3ZElvSGZXcndJUEFjUERuTV92Qnl3bUZoWDAzWXA3UDdKMVA4alhMd0hheWQwamMwMS1PTTI4MTBGalB1bHQ0V2p6VGxEbmtPNkxoU0p6aw?oc=5",
+     "outlet": "asombarta.in",
+     "lang": "en",
+     "published": "2026-12-21T20:32:23+00:00"
     }
    ]
   },
@@ -710,6 +847,34 @@
    ]
   },
   {
+   "id": 256,
+   "first_seen": "2026-12-21T05:36:30+00:00",
+   "last_seen": "2026-12-21T05:36:30+00:00",
+   "headline": "250 BYD EVs Engulfed in Flames... Thermal Runaway? Possibilities Narrowed Down to Two",
+   "headline_orig": "250 BYD EVs Engulfed in Flames... Thermal Runaway? Possibilities Narrowed Down to Two",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "New Zealand",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "250 BYD EVs Engulfed in Flames... Thermal Runaway? Possibilities Narrowed Down to Two",
+     "title_en": "250 BYD EVs Engulfed in Flames... Thermal Runaway? Possibilities Narrowed Down to Two",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ha1Q3YklsZExjT1A3dlE5aGtDMlVqR05Fb1NyYzQzNUdhaldwNFZrUzk0TzZPdWpQZFNBdGctSGM0Mkl0eTQ4aXNqUldOTzZXSXhXYVlsT1lEZFlnNkNMU1Q1SjVNV3dUQ0k1TVh30gFmQVVfeXFMUENyNnVLTUtWTWZac0xWZFpqeDJqZFpZNnZEODhFd2l0WVVNalpUVGs0eDZZb19SOGhYTzZDT2Q5QmFXOUI5aVRGU1hjNUlUUy03UDNmX2doRXZoWUdLcG1Bc01MbTN3?oc=5",
+     "outlet": "SBS 뉴스",
+     "lang": "en",
+     "published": "2026-12-21T05:36:30+00:00"
+    }
+   ]
+  },
+  {
    "id": 211,
    "first_seen": "2026-12-21T05:24:00+00:00",
    "last_seen": "2026-12-21T05:24:00+00:00",
@@ -899,6 +1064,35 @@
      "outlet": "LINE TODAY",
      "lang": "zh",
      "published": "2026-12-21T07:16:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": 252,
+   "first_seen": "2026-12-21T02:09:16+00:00",
+   "last_seen": "2026-12-21T02:09:16+00:00",
+   "headline": "Tulare City Fire crews remove occupants after Tesla pinned beneath big rig",
+   "headline_orig": "Tulare City Fire crews remove occupants after Tesla pinned beneath big rig",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "entrapment/extrication",
+   "types": [
+    "entrapment/extrication",
+    "post-crash fire"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tulare City Fire crews remove occupants after Tesla pinned beneath big rig",
+     "title_en": "Tulare City Fire crews remove occupants after Tesla pinned beneath big rig",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWJGMUhpajdrMHNORUNBQW9ld01Kc2cteVNjamNCbTZKcDhPVTJZUDhaTXpwRFl5YzExVlBJdWlzZ3RfSVY5OC1RbFk3VnlJQWw1bWZXUXN0bGJGZTNsRGR2djZOeWg2cFBzeWtsamxuNGdSTVFZQTNHdTRDdUZtV015QnVQUFYxVG5xaHBvWk53V09USS1PbDhndTNZN0VoR29VWkVXTzlhZ1lmWGpRcVl6N3hiWWpOc3c?oc=5",
+     "outlet": "kmph.com",
+     "lang": "en",
+     "published": "2026-12-21T02:09:16+00:00"
     }
    ]
   },
@@ -1235,38 +1429,30 @@
    ]
   },
   {
-   "id": 201,
-   "first_seen": "2026-12-20T17:45:00+00:00",
-   "last_seen": "2026-12-20T18:48:49+00:00",
-   "headline": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
-   "headline_orig": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+   "id": 253,
+   "first_seen": "2026-12-20T15:07:38+00:00",
+   "last_seen": "2026-12-20T15:07:38+00:00",
+   "headline": "Electric vehicle fire behind Marsh Street home, Ruther Glen VA",
+   "headline_orig": "Electric vehicle fire behind Marsh Street home, Ruther Glen VA",
    "lang": "en",
    "category": "passenger EV",
-   "primary_type": "fire (unspecified)",
+   "primary_type": "fire in structure/garage",
    "types": [
-    "fire (unspecified)"
+    "fire in structure/garage"
    ],
    "make": "",
    "model": "",
-   "country": "China",
+   "country": "United States",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 1,
    "sources": [
     {
-     "title": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
-     "title_en": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE9acG1hd2tNNGtieVNQcG1rTFlsTUVVYXp0eHNuNzZJaEo0aXJhclhfWXpQeHRETklIeGlZUjRhUkRHMWNXanpqTnJQOHVRc3lFcW5Ud1FZWnpuV216bHVHWmN2RlhPaE83ZTBlVE5vRGhiazZiX0l3YWxPZTRjdVFhcEU?oc=5",
-     "outlet": "Olive Press News Spain",
+     "title": "Electric vehicle fire behind Marsh Street home, Ruther Glen VA",
+     "title_en": "Electric vehicle fire behind Marsh Street home, Ruther Glen VA",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzBWaUpBamJ5TV9uVndpNDZqWkg2ekJsaWVFd2NDT0ZWMzN5NllaMjExVUVGZ09TeXFTVUxUUmUzUklGNnRoX2VRRXd3enRXX0Z0cjVzSENWSUNLNGRMUy1WRUxFTWphV2Ixa2hGZm8wNUR1YzRmWVQ5ZnQ3UDZCZ1R3WU9tTllkbHlQcEY5TTdMUzZyaW80NEhBZ2k2TGtKOUhTbkRhVHUxcTRvWUhPc051LWV6VFlET0tz?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
      "lang": "en",
-     "published": "2026-12-20T17:45:00+00:00"
-    },
-    {
-     "title": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
-     "title_en": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHU1QWo1RXF5OWwwT2E4eXZZNkNzVHJFMDZUQU03VjZiQjVxQ3dfZlRqVVVRT2FweWx3eUQzY0JyQm5pM3BBS3pGWkZTQl8zaHpYT2xXRy05YVoxcVJzZnJhVmhXdW9zZjh1YU1WRkNRazh4dmtMUFRIc3BQQnFmMUZRMERlSDR3bG9RMXFrdzBwY2h2Z1BvMHQ3QnN5c2lHWC10dw?oc=5",
-     "outlet": "Nacionale",
-     "lang": "en",
-     "published": "2026-12-20T18:48:49+00:00"
+     "published": "2026-12-20T15:07:38+00:00"
     }
    ]
   },
@@ -3012,7 +3198,7 @@
   {
    "id": 182,
    "first_seen": "2026-12-18T00:09:43+00:00",
-   "last_seen": "2026-12-21T14:16:55+00:00",
+   "last_seen": "2026-12-21T23:33:57+00:00",
    "headline": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
    "headline_orig": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
    "lang": "id",
@@ -3026,7 +3212,7 @@
    "model": "",
    "country": "Indonesia",
    "suppression": [],
-   "n_reports": 6,
+   "n_reports": 7,
    "sources": [
     {
      "title": "Mobil BYD Diduga Terbakar Saat Mengisi Daya di Stasiun Flash Charging",
@@ -3075,6 +3261,14 @@
      "outlet": "HARIAN MISTAR",
      "lang": "id",
      "published": "2026-12-21T14:16:55+00:00"
+    },
+    {
+     "title": "255 Unit Mobil Listrik BYD Terbakar di Pelabuhan Gijon Spanyol, Ini Penyebabnya",
+     "title_en": "255 Unit Mobil Listrik BYD Terbakar di Pelabuhan Gijon Spanyol, Ini Penyebabnya",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHVNVUZkS1c1bUxxRXpmRHVacEVyaE5MSllia0ZmNU9qcXdjLVdrZzZEMnB3ME9Ma3VyTHphdVUwMmh1eW1xNFJENnd1b3FRaGR1NmE5bWpyd29Xc1FJX2M3V1lpbmZESFdJa2RCc0Z2LWd4aEdBd0VrZnBBSk9sb2JyNmZTWmN0TXNGZ2xrWVpwZ0FscWlXeDZkeGVqU1lXMk9PTk1oMEZLZkdobmtTaDBab2xEMEI0?oc=5",
+     "outlet": "TribunWow.com",
+     "lang": "id",
+     "published": "2026-12-21T23:33:57+00:00"
     }
    ]
   },
@@ -5114,7 +5308,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 90,
+   "n_reports": 93,
    "sources": [
     {
      "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
@@ -5797,6 +5991,30 @@
      "published": "2026-12-20T14:32:00+00:00"
     },
     {
+     "title": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+     "title_en": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE9acG1hd2tNNGtieVNQcG1rTFlsTUVVYXp0eHNuNzZJaEo0aXJhclhfWXpQeHRETklIeGlZUjRhUkRHMWNXanpqTnJQOHVRc3lFcW5Ud1FZWnpuV216bHVHWmN2RlhPaE83ZTBlVE5vRGhiazZiX0l3YWxPZTRjdVFhcEU?oc=5",
+     "outlet": "Olive Press News Spain",
+     "lang": "en",
+     "published": "2026-12-20T17:45:00+00:00"
+    },
+    {
+     "title": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
+     "title_en": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHU1QWo1RXF5OWwwT2E4eXZZNkNzVHJFMDZUQU03VjZiQjVxQ3dfZlRqVVVRT2FweWx3eUQzY0JyQm5pM3BBS3pGWkZTQl8zaHpYT2xXRy05YVoxcVJzZnJhVmhXdW9zZjh1YU1WRkNRazh4dmtMUFRIc3BQQnFmMUZRMERlSDR3bG9RMXFrdzBwY2h2Z1BvMHQ3QnN5c2lHWC10dw?oc=5",
+     "outlet": "Nacionale",
+     "lang": "en",
+     "published": "2026-12-20T18:48:49+00:00"
+    },
+    {
+     "title": "Why did BYD cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 burned",
+     "title_en": "Why did BYD cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 burned",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHU1QWo1RXF5OWwwT2E4eXZZNkNzVHJFMDZUQU03VjZiQjVxQ3dfZlRqVVVRT2FweWx3eUQzY0JyQm5pM3BBS3pGWkZTQl8zaHpYT2xXRy05YVoxcVJzZnJhVmhXdW9zZjh1YU1WRkNRazh4dmtMUFRIc3BQQnFmMUZRMERlSDR3bG9RMXFrdzBwY2h2Z1BvMHQ3QnN5c2lHWC10dw?oc=5",
+     "outlet": "Nacionale",
+     "lang": "en",
+     "published": "2026-12-20T18:48:49+00:00"
+    },
+    {
      "title": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
      "title_en": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzJBRlNUZGlrbkk0SDY1aDBZWEx3UHVTUllWajB6N0Y5Qk43WUFGczNibWlCaHJrdUs4T3ZSTDRpYXpja29FbGdIS3hEWkM1b1cwYmppNDI4SmFSRzRFVW9YTkhGQV9kTHpXczlxSElXcDdzalBmbjJyMk5WNUtqMGoxX2Z2WUFhbUhhT1pqeERLRzdURjdhbHJFbmRYTmZuTFJickhoV1o2WlY4VEttOUIwUUtoUkxIaFBhLS1wX1RtdDZRZF9jNnZaVk9qUjFsdjZFNUlyUEJjSjg?oc=5",
@@ -5897,7 +6115,7 @@
   {
    "id": 32,
    "first_seen": "2026-12-14T17:05:00+00:00",
-   "last_seen": "2026-12-21T02:56:01+00:00",
+   "last_seen": "2026-12-21T23:24:56+00:00",
    "headline": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "headline_orig": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "lang": "en",
@@ -5910,10 +6128,10 @@
     "fire (unspecified)"
    ],
    "make": "Tesla",
-   "model": "Model 3",
+   "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 8,
+   "n_reports": 12,
    "sources": [
     {
      "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
@@ -5978,6 +6196,38 @@
      "outlet": "People.com",
      "lang": "en",
      "published": "2026-12-21T02:56:01+00:00"
+    },
+    {
+     "title": "Stockton Crash: Tesla Driver Killed Between Two Semi-Trucks",
+     "title_en": "Stockton Crash: Tesla Driver Killed Between Two Semi-Trucks",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcmJFaWV1eWxwWEtPdHVlRmlXaEYybC1fQVpJT0h3WVRtT0tZdmJYYUExOVpZNS04RlpzZUprZUdrX3JNaEI0ZEYwYUNaYWhyYU5XYUdlRmxETXhtQ2tpR1RDZ2VMajlnNXBGcWVTb19BMFhCS0ZOU2QySTJ2TkQ2WXN3QzA2cXRlR21GNktBMzl1SFhacEh6aEtB?oc=5",
+     "outlet": "Hoodline",
+     "lang": "en",
+     "published": "2026-12-21T14:51:56+00:00"
+    },
+    {
+     "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+     "title_en": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM05UeldkVE96a1U0SFlUSXBkWmpVNWRUT1VlUlFPalRweUlPcTEwMFhrbGZXMnk0QmZ4Q2FfZ0ZYX0pYZGlDbTBmVzFKRFZfOEV0R2VCdUlhZ2tSWlBpRHNwWW13d29uNVhCVXllbG1RQVlXal9oZXhUR0JHM1lBQlF3aXd1enNB?oc=5",
+     "outlet": "Electrek",
+     "lang": "en",
+     "published": "2026-12-21T23:02:00+00:00"
+    },
+    {
+     "title": "Tesla Autopilot faces new lawsuit after fatal crash",
+     "title_en": "Tesla Autopilot faces new lawsuit after fatal crash",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWXdSRFRudWdYanRzN0NJdDlYQjE3T3l1V2dPOVloQXNWYTUtVDYybUZxbmk4am5HYWw3aVY5T1lQUmJ3TENIRzVaSTZKVHdER01GY1ppNVdoaW44WWFJNWVYT0RzVjc1TzU4QzBLY3NaYlBBQlJPMXhQSHA3RlNrX1ROSExoUUVaQkR5YkdvQkx2YjJUdGxnR3RCVDRtcUxfQWk2RGU2NWNFZkxnY3BNSkdVSGQ1NXlod2ZrbXB3?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "en",
+     "published": "2026-12-21T23:24:56+00:00"
+    },
+    {
+     "title": "Tesla Autopilot : nouvelle plainte après un accident mortel",
+     "title_en": "Tesla Autopilot : nouvelle plainte après un accident mortel",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYi1qRkJYS3BWREZ2NHFtQXRMdGFlTlR1V0dpckJLRUdMTUxYSW9WNktja0JiY3lrMng0OTBYTEtGTW51NzU4UmdpclhTbGhfMG9qZWliazdjaTRTSjBQQm5odVBTbDFBZGNscndEZXVNOEN3bWtBbnRLczE5eUtsQ1FzNUlMWHhqOG5VYk1CbDAyUFJNYXRwM0NLTUNLcXZiMm1nemlpVnlrMkMzTTl5Rmx3Wnlnd2VKdUZ6MHdrWQ?oc=5",
+     "outlet": "KarloBag.eu",
+     "lang": "fr",
+     "published": "2026-12-21T23:24:56+00:00"
     }
    ]
   },
