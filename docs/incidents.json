@@ -1,7 +1,228 @@
 {
- "generated": "2026-12-23T13:18:38+00:00",
- "count": 225,
+ "generated": "2026-12-23T19:09:12+00:00",
+ "count": 232,
  "incidents": [
+  {
+   "id": 338,
+   "first_seen": "2026-12-23T18:14:45+00:00",
+   "last_seen": "2026-12-23T18:14:45+00:00",
+   "headline": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
+   "headline_orig": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
+     "title_en": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ3E1LVZFSFNOV0JHeTJrRjFyb3lmZzk4b21MbmEzclNfSW5tNEJETjR0V0wzSHZIQk11S3VxdEcwUTBIVjZVZ2plZ3lLOVNOMHowLXcwaHdNNVVXd1ZReGQxVlNVSWMySUxhUXFDZF9xSUlhakp3bmt0amd4UFMwWjJWSm4xN3czLXRHUkw1dFRXUDRIcExLYXVrX0NmOE5naHRzUA?oc=5",
+     "outlet": "The American Bazaar",
+     "lang": "en",
+     "published": "2026-12-23T18:14:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": 337,
+   "first_seen": "2026-12-23T17:16:44+00:00",
+   "last_seen": "2026-12-23T17:16:44+00:00",
+   "headline": "Nissan electric car catches fire at Lincoln dealership",
+   "headline_orig": "Nissan electric car catches fire at Lincoln dealership",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Nissan",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Nissan electric car catches fire at Lincoln dealership",
+     "title_en": "Nissan electric car catches fire at Lincoln dealership",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjh6WDJIZ0FGclpvSXpXTTRMOFQ2bjM5aDZHZHBNSnZUTkVIQXpCTC1TV0w2eVlVRHpMU2lwN1p5OHFSM3ZncjlKNk5SVnJ6Y01RVi1QYnIyem1iSTVqbXk0OHB4ZU1WaFZoQnhYSWJoVkR6UXpwMFl6RWd4bHhHMFBCRl90Y3dkLVRsN19NNXg2UlNKQm5jUVpnRlM?oc=5",
+     "outlet": "Lexington Clipper-Herald",
+     "lang": "en",
+     "published": "2026-12-23T17:16:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": 341,
+   "first_seen": "2026-12-23T16:59:53+00:00",
+   "last_seen": "2026-12-23T17:45:01+00:00",
+   "headline": "Tesla poursuivi en justice après un accident mortel survenu en 2025 et lié à une technologie d’aide à la conduite",
+   "headline_orig": "Tesla poursuivi en justice après un accident mortel survenu en 2025 et lié à une technologie d’aide à la conduite",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 3,
+   "sources": [
+    {
+     "title": "Tesla poursuivi en justice après un accident mortel survenu en 2025 et lié à une technologie d’aide à la conduite",
+     "title_en": "Tesla poursuivi en justice après un accident mortel survenu en 2025 et lié à une technologie d’aide à la conduite",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4dkREZy0yZTdNcE5UNlA4OHJjQVZMc29aTlpUYlhhSXV6empydXVyM3ROVFJqeU53aDJJTHJtUDlwZG1PeUpMSzE4TmdzMkdrVEljMFMySFIyVktMNVYyRmJKS3d2TU9JU2ZRLS0xN21yQktWV1hJ?oc=5",
+     "outlet": "TradingView",
+     "lang": "fr",
+     "published": "2026-12-23T16:59:53+00:00"
+    },
+    {
+     "title": "Tesla poursuivi en justice après un accident mortel survenu en 2025 et lié à une technologie d’aide à la condu",
+     "title_en": "Tesla poursuivi en justice après un accident mortel survenu en 2025 et lié à une technologie d’aide à la condu",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdVRwRmxCLVlCeE1OVk5TOU1oMTJVRU9FNUt6X3R4RzZzblQ5VmNlOXVLYjc2bGo0VW5EMVVWTWE5MmFCeTVGemx4S2pvXzdhLWxZUlRicWZpWmQ3Q0pINVV0dUt0MTIzTUwzV3RVOGJuNFk1NTlvdkxCTlNCdDVuYXVWamhIcElyckJfczFZeGJpendydXNFVjVpVGc4TTkyemFpUWdoU25CaVljbk9FdkVEb3dZTTJjZHAxYVJHTm9jcU9TSXE4SG1lMUw1eUZIWUZiaFdRcUYzcy1LUzFaRTBqU1hTTG04SEozQW1iUlJCY3V0Smk1MC1ZU0lzQnBKbVQ1VmZWeW54YjIzeXpfT0hsZzdITnFJck9F0gGgAkFVX3lxTE43d05SMzIzejF3Q2dnTXNGN0h3V1FsdlVLaG1tU25jVEllaVBWY0s5SmcxSV82V05nOGJGUldCLUd0Q1pNRFdrV2VkOWdLWjhfUDZRbWxQcExYdGFheXdhN1ktRlRUT3RzeVkxTjU3eWF5aUxJYnhoNEszQ1FwVFBmUTFYMW8wYTRSR1laejAxU3JFMXJROXMtNmRSRUNlSmYtQjdwT3pFS2RmRVhYSXlQOWh2MXU0SWFGVmhxYkw5MmNHMjNaSTFtUmpIRzAydnJPVjY4SXp4dmVLVFdaV3dSclNlby1rdjNiX0tFVU9yNGZ4THlPSkJYTjFzeVR0VkRBb3g2TnFyOC10ZlVWQUhEdTJsTmYyM1htN2tZUEVOdA?oc=5",
+     "outlet": "Boursorama",
+     "lang": "fr",
+     "published": "2026-12-23T16:59:53+00:00"
+    },
+    {
+     "title": "Un accident mortel relance les poursuites contre l'assistance de conduite Tesla",
+     "title_en": "Un accident mortel relance les poursuites contre l'assistance de conduite Tesla",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2luTjVyS3JGLXF6eG90VXprQjZycVJWRmRlYkRuTkdFRTlqcmFUR25hRTN0WFk4VUJ3bG9WQzREV2lWYXdrd3Y2SHFtUkpmLTdCcV9VXzBUVV9KLWlsNDRQcy0yRW9ucm4xMmZfeXZGc2NhQXNDMUNIakhJc3UyNFpxbnAycjd5UV96Z0ZKOXVsQdIBlwFBVV95cUxPS2hQMWtSYVBFNndzUUlGS3RoemxvRVVpWGJoYmVVVUR2anU3OGtmUjVFM0pSb3ZmcnljNEpjTkJ4V3BHWUZQd3YzVEZldGgzMnFOTDNaZ1lSeW9KTXB5N1BZXy1rcjRwNG5QNW1NVHZtM3lVbkhmd0pfN1VJQVdCWm84Q2ZxOG5Kc2pvYno4Y1VJMWYyTjdV?oc=5",
+     "outlet": "Génération NT",
+     "lang": "fr",
+     "published": "2026-12-23T17:45:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": 348,
+   "first_seen": "2026-12-23T16:14:51+00:00",
+   "last_seen": "2026-12-23T16:14:51+00:00",
+   "headline": "테슬라와 스페이스X, 합병 협상 중단: 밸류에이션 충돌, AI 야망, 그리고 2027년의 다음 단계",
+   "headline_orig": "테슬라와 스페이스X, 합병 협상 중단: 밸류에이션 충돌, AI 야망, 그리고 2027년의 다음 단계",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "테슬라와 스페이스X, 합병 협상 중단: 밸류에이션 충돌, AI 야망, 그리고 2027년의 다음 단계",
+     "title_en": "테슬라와 스페이스X, 합병 협상 중단: 밸류에이션 충돌, AI 야망, 그리고 2027년의 다음 단계",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVmtTczF0RXF5c0RTMmMtcGh4WmhkQW5vNmV6d2Z3ZFNyTXlFS1hJOTlreUcxZzhmNS15VTN1YXNwWE1HQ2g4YnZqYXA4cmNQbTZ6UHRZNVJibmlCMmY2SHdqd3FyYnlTZW1OenhjeVpvbXNlVDd5MkZtRk80RmtEc0dXRUIwSzRSaUZXVlg3VXNueGYwbWxEZXdtdkFfRHdzRzRNZ0lxeGJqcUk2QXZpTUE1d1hlOWlqTllJZXU1cFpxdWJz?oc=5",
+     "outlet": "HackerNoon",
+     "lang": "ko",
+     "published": "2026-12-23T16:14:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 340,
+   "first_seen": "2026-12-23T16:01:56+00:00",
+   "last_seen": "2026-12-23T16:01:56+00:00",
+   "headline": "EV Fire Sparks Evacuation At Bethesda's Westfield Montgomery Mall Garage",
+   "headline_orig": "EV Fire Sparks Evacuation At Bethesda's Westfield Montgomery Mall Garage",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United Kingdom",
+   "suppression": [
+    "evacuation: Evacuation"
+   ],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "EV Fire Sparks Evacuation At Bethesda's Westfield Montgomery Mall Garage",
+     "title_en": "EV Fire Sparks Evacuation At Bethesda's Westfield Montgomery Mall Garage",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjRMSl9HME1PbDVQaHl2enYwNzFOQkZ5c0tzZjA1aWUtOUVSOExTT2Z2RDlTTUVSaXZlX0xhM0FldzNTUDVBZHhiZmRCRk1DLUZxeU4yUDJlT0ZQamZVN2NuUHlnX1AxZmlYcGRwZ3JGX3FoRHZ5RUhweGFDT1I3Yll3UnB3dGxhd2RaYmNEcU9XM1hrSU1BRWstYzViTkMyUUZIUg?oc=5",
+     "outlet": "Hoodline",
+     "lang": "en",
+     "published": "2026-12-23T16:01:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": 344,
+   "first_seen": "2026-12-23T14:06:29+00:00",
+   "last_seen": "2026-12-23T14:06:29+00:00",
+   "headline": "Un adolescent reconstruit une Tesla accidentée et retrouve les images de la collision",
+   "headline_orig": "Un adolescent reconstruit une Tesla accidentée et retrouve les images de la collision",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Un adolescent reconstruit une Tesla accidentée et retrouve les images de la collision",
+     "title_en": "Un adolescent reconstruit une Tesla accidentée et retrouve les images de la collision",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3BfVG5kNnpvVndUbHNtNno1OW9YVlRzUDJYTmJzamRKelBEWlIzcGFlekVCZ1lhYWZNb0l3MjVOcjIwVzhEM1h1UDBSWlRZcDVmTTRCRW9kNlAtbTliaTk4S1hrV1Azb21mMExpRjFvamdMcW01Sm9oSjNGa094X3hmM0phT0NaNUVXNVpUc3NQMS1mREVzV21tWU5iX3BFc3dsc3ZxSXZvWG9pX0RQZnNkdTNBUWc3QzRv?oc=5",
+     "outlet": "Newsner",
+     "lang": "fr",
+     "published": "2026-12-23T14:06:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": 342,
+   "first_seen": "2026-12-23T13:30:22+00:00",
+   "last_seen": "2026-12-23T13:30:22+00:00",
+   "headline": "Un accident de la route s'est produit à Boryspil : un passager d'une Tesla a été hospitalisé après une collision avec une Denza N7.",
+   "headline_orig": "Un accident de la route s'est produit à Boryspil : un passager d'une Tesla a été hospitalisé après une collision avec une Denza N7.",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [],
+   "make": "Tesla",
+   "model": "",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Un accident de la route s'est produit à Boryspil : un passager d'une Tesla a été hospitalisé après une collision avec une Denza N7.",
+     "title_en": "Un accident de la route s'est produit à Boryspil : un passager d'une Tesla a été hospitalisé après une collision avec une Denza N7.",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY21ENE02cEhMQTAxWXpoX29mQkxWd2VkMEpKd1FoQlhfTVB4aC15RW0tN0RTczBzSlR2SVpCejhXd1NRcHJZbzF5dDhidDlYNVpZc3BoQXJFRVVUYzNvaTJtcGJTakwtTWx0eThfUUMzZXFWY0VBQUFqMl8wZDlfbEIwcWtyMS1HZlZnQmZVRjh1TG5lcmpkM3c4ZmlKMGNLb0o5NFE2NjNySU4z?oc=5",
+     "outlet": "Kyiv1",
+     "lang": "fr",
+     "published": "2026-12-23T13:30:22+00:00"
+    },
+    {
+     "title": "A Boryspil si è verificato un incidente stradale: un passeggero di una Tesla è stato ricoverato in ospedale in seguito a una collisione con una Denza N7.",
+     "title_en": "A Boryspil si è verificato un incidente stradale: un passeggero di una Tesla è stato ricoverato in ospedale in seguito a una collisione con una Denza N7.",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWFnRGdsUXhEVlVYMEZrUFZEVTFMZnBZdWxMSVprYmxGZmVNZm1tODZYcG9BSG00NDY1TmUtR0xHZ2JPOWxBNjl4RzNtNXV4bEZGRFpKMjVWeFdwV1J4Z1llSDVqbzkxVVMwSDVEeklUVE5JVGhUSnVLZWd0ZEZVODFfRThSSXd1WGVfMTJlSjhqdDhUX1Z1OFQ3RVdNaHhSbHRteXd4ZDd2ZUJj?oc=5",
+     "outlet": "Kyiv1",
+     "lang": "it",
+     "published": "2026-12-23T13:30:22+00:00"
+    }
+   ]
+  },
   {
    "id": 332,
    "first_seen": "2026-12-23T12:01:00+00:00",
@@ -230,7 +451,7 @@
   {
    "id": 318,
    "first_seen": "2026-12-23T02:22:02+00:00",
-   "last_seen": "2026-12-23T02:22:02+00:00",
+   "last_seen": "2026-12-23T16:59:41+00:00",
    "headline": "特斯拉因涉駕駛輔助致命車禍遭起訴",
    "headline_orig": "特斯拉因涉駕駛輔助致命車禍遭起訴",
    "lang": "zh",
@@ -244,7 +465,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "特斯拉因涉駕駛輔助致命車禍遭起訴",
@@ -253,6 +474,14 @@
      "outlet": "TradingView",
      "lang": "zh",
      "published": "2026-12-23T02:22:02+00:00"
+    },
+    {
+     "title": "特斯拉因涉駕輔技術致命車禍遭起訴",
+     "title_en": "特斯拉因涉駕輔技術致命車禍遭起訴",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LZDc5U1llUVQ5ZFVRMl9ObEVYUEpINUZuazlmNFB6ZUNKdGNQeVVaaFR1UWRibW1TVW9mYnR0c2hyd0dWTi1NQzhNelBaOXJlQlhIWTVDSExfM01hSlBYTXRMYURxVEhsUlJUTlp1OS00M0RCb0Rr?oc=5",
+     "outlet": "TradingView",
+     "lang": "zh",
+     "published": "2026-12-23T16:59:41+00:00"
     }
    ]
   },
@@ -343,7 +572,7 @@
   {
    "id": 304,
    "first_seen": "2026-12-22T21:42:45+00:00",
-   "last_seen": "2026-12-23T01:23:16+00:00",
+   "last_seen": "2026-12-23T15:42:12+00:00",
    "headline": "Charging EV Car Catches Fire At Montgomery Mall",
    "headline_orig": "Charging EV Car Catches Fire At Montgomery Mall",
    "lang": "en",
@@ -357,7 +586,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "Charging EV Car Catches Fire At Montgomery Mall",
@@ -374,6 +603,14 @@
      "outlet": "WTOP News",
      "lang": "en",
      "published": "2026-12-23T01:23:16+00:00"
+    },
+    {
+     "title": "Electric Vehicle Catches Fire At Charging Station In Westfield Montgomery Mall Parking Garage",
+     "title_en": "Electric Vehicle Catches Fire At Charging Station In Westfield Montgomery Mall Parking Garage",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZGNPZEFqMDRpYkVfVnNJeVpWTHlncTVHbFRXSG5SYjN6LTg0eXZZdC12R29mOUJBOVZEcGVTZWlQRjBMaXdBTGVYdHBfNFhMWWNnRW1tYnNrOE1kT1hXaEdUMGt4V1UtMXZaWktYc0w1TTFMdlhoWS1vS1FmdndVN2FpQjlIS2w1Vzg4UzVwQjRITE9RaHZLSW1TWnpWYmppZW5KOVlKUHUzdGE3bDJXOG4tQXV2SEU?oc=5",
+     "outlet": "The BayNet",
+     "lang": "en",
+     "published": "2026-12-23T15:42:12+00:00"
     }
    ]
   },
@@ -1590,7 +1827,7 @@
   {
    "id": 264,
    "first_seen": "2026-12-21T19:10:31+00:00",
-   "last_seen": "2026-12-23T10:20:21+00:00",
+   "last_seen": "2026-12-23T12:12:00+00:00",
    "headline": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "headline_orig": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "lang": "en",
@@ -1603,7 +1840,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 33,
+   "n_reports": 36,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -1726,6 +1963,14 @@
      "published": "2026-12-23T02:35:58+00:00"
     },
     {
+     "title": "Family of Man Killed in Tesla Autopilot Crash Sues, Says Vehicle Detected Trailer but Neither Warned nor Braked",
+     "title_en": "Family of Man Killed in Tesla Autopilot Crash Sues, Says Vehicle Detected Trailer but Neither Warned nor Braked",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93UnJieU9aV2JlMHVPT3JKUUd1WUVhbDRjUktabHlkN0NZd205ZC0xd2ZOOVZIaFNlaHI3dzBYTUpTczYyTnRSVW4tWDRyS05CbGF0THlFNHkxdGVKSjFITVlzUlI3MUdsVEJEN0FkcUN4RVBOaHc?oc=5",
+     "outlet": "BigGo Finance",
+     "lang": "en",
+     "published": "2026-12-23T02:36:00+00:00"
+    },
+    {
      "title": "Tesla sued after fatal Autopilot crash killed Illinois doctor",
      "title_en": "Tesla sued after fatal Autopilot crash killed Illinois doctor",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2pGRUR0QjBOeUd5Yk5ZS0tpNGZoOE1WWWZ5VlllNUdSSGFSXzBBakdNVzVESlhYdFg1dHA1NUM4dENONFV0eWpKM2U3TUxsTnFmU0hoSUFva1NPME5aQ0ZBbkkxdDBXbUZSS2ZfVnpiVkFSSFkxaW1Cdkg3bmpDNVVQYlAyMTc4MFdENEhqN1ZRbVZ5SS1IeVJuSjh5Uzg0VHo4c0l3cGw?oc=5",
@@ -1846,6 +2091,14 @@
      "published": "2026-12-23T07:13:00+00:00"
     },
     {
+     "title": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash",
+     "title_en": "Tesla facing wrongful death lawsuit after Illinois doctor decapitated in Autopilot crash",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGZCX1BtbDhBS05QREVwR3pjV3RnUzF5b3Y5eG1kMXMyUlhzemdzRmJpTU9BWGVhQzVPTjcwZVhEYTFjMklva1RVTEhSOUFYbHdlalR2YXZzY1h3aWV3elFVYTBaZ1JMUFZsSElhNzdlV3BqclJyS1luMDV0R3hRcVFvWGlzYk5DQ2dQNzBoc3B0WGVXYm9vZHhITmktUk43SHQ0MlhydzZLeld3Zk5mM3RZeGtiSkVzdXptcHJLeFRfZ9IBxwFBVV95cUxQbFhuWFVUeXJ6R2dkVmluQkNsVHROSUlBSXRuUGpkZ0pRbFM2b0RaS0hiSVBINVJLUGxiM1MxV1NHR3Jyd0lRVVByWnlUYW1xbXJfc1Ixa0RyQUdhTW9uTXdKZkNSUDBXR2lybjg4MUlsTnNQVHZWOVNVY1ZfVktJY1JMbWNKeEU4VU9PNFFVd3NKOEI5Y18xMERFWm9qVGVTTDlVSHVSUi1BSGNFYW9kQkVRVndHUm1RaHdvTy1xaE1Jbzh0Vlg0?oc=5",
+     "outlet": "Fox Business",
+     "lang": "en",
+     "published": "2026-12-23T07:13:00+00:00"
+    },
+    {
      "title": "Illinois doctor was killed in Tesla Autopilot crash in 2025. His widow now sues Elon Musk's company, alle",
      "title_en": "Illinois doctor was killed in Tesla Autopilot crash in 2025. His widow now sues Elon Musk's company, alle",
      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOaEZrR2k5ZHdOZ1A3dEFtWTN3ZDNrV3BoMllPamdOYWR2U3FlREYyejhxSnNwdFpMS0F4M2dlYWtRdEZKNkpPbEdleG9rX3d1d3p5NTRPTy1DdXlPdkV6MkxFSjJWSEtNRXd1UFc3UVM5OGh5LUNDT2NLZHhEWl9weXJwUEloVE0xSzVCVmthUk5COGZQcl8xVGpKanh5UkExZVZLUUxYd3Job3hsSlJkNUtVSEJUd2VxYkdCZk85MENNeTdlSkJCWGhpTmRxb29oQWkwRmR1MUFvbnhxWU5xYngwbVd1TEozWGpIR3o1dUQ2MnZXUlY5aXU1NUJ2bXpkZUc4Q3lfQlNQTWVHb3JkUHJGSXJ4d3VjYUt5QWtpZFljSWdqdjQzb0VXc25vOFhoVTBB0gG4AkFVX3lxTE1IcXN4TDZ5VzE4Tkw3a1Z3SGZVREVabEpNQkFBc19LU2xWRDZpakNsNUZBS1NsMV9vZHdBNTlFcEZXaVdnemFKSC1mSkxOU0hKQUpfbGsyTHBiQ28tODVRN3UxaE01ZV9UTFlCZUJ6SXBncVprZ1ltS3FPdW9YUVQtZ3gtMVdNU2UybjFLYk8wa1JFZzM4OG1PVnllakE1Z1lwckY1MG5uc29uSksyemxDWUNXWk43U2NKWFpBX0NJcFpERGdrZWlHdC10SVV2dXJVOGhpcl9xSkhnNTVwRXZIR0VrR2Uta2lmRkk3cTBuRlhEclVxV3BOMmh3aGlIbmlTM29UUk9md2tUOFdHQk1jRkJ4cldXOV9EWXZEQmNaeWhicFBVWVBQU0FuNXpTSXBMZnpIeDB1Ug?oc=5",
@@ -1868,6 +2121,14 @@
      "outlet": "Zonebourse Suisse",
      "lang": "fr",
      "published": "2026-12-23T10:20:21+00:00"
+    },
+    {
+     "title": "Family of Peoria doctor sues Tesla after deadly crash",
+     "title_en": "Family of Peoria doctor sues Tesla after deadly crash",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFNRRXNCb2J2dkp1UHZTd242d0VCY09LSXAzendhNWU1NFU4RVZEOVFTQmlMZDhDbi1aby1SUEdqTkppVG14cG1PeUowMG5nZDVsU0tpMkxJcjVOcFVuMHN3RG96cUJTNkw0eFBoeEhfVk9jSl9NVDF5VS1jZWwxN295aFBVZkZyQ3V5UHJyUUhld9IBpgFBVV95cUxNc0ZGamNqeHMzcXdRS1BDc0t0eEExNTZnNk1UQThacUhNRDk2VjBzekJCUnI2VkNVWTBkdk56eWo3LTZHSXlXc05PbUNRbGZ3OXlLenZ3VjN4andyaTVma3Q3bDFzeHE0RU1xWUdiZnVBd1BsdHAxNmJ6d29CSF8wTnZUeEU2eC1CSDFSY1RhRE5fckZsLWNweVA1bTloTS1ZblNDaVNn?oc=5",
+     "outlet": "WEEK | 25 News Now",
+     "lang": "en",
+     "published": "2026-12-23T12:12:00+00:00"
     }
    ]
   },
@@ -3427,7 +3688,7 @@
   {
    "id": 250,
    "first_seen": "2026-12-20T08:00:00+00:00",
-   "last_seen": "2026-12-22T13:00:00+00:00",
+   "last_seen": "2026-12-23T17:41:00+00:00",
    "headline": "Mais de 300 carros elétricos da BYD danificados por tempestade e incêndio num porto espanhol",
    "headline_orig": "Mais de 300 carros elétricos da BYD danificados por tempestade e incêndio num porto espanhol",
    "lang": "pt",
@@ -3440,7 +3701,7 @@
    "model": "",
    "country": "Brazil",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "Mais de 300 carros elétricos da BYD danificados por tempestade e incêndio num porto espanhol",
@@ -3457,6 +3718,14 @@
      "outlet": "AutoPapo",
      "lang": "pt",
      "published": "2026-12-22T13:00:00+00:00"
+    },
+    {
+     "title": "Tempestade provoca incêndio e danifica cerca de 320 carros elétricos da BYD em porto da Espanha. Veja o vídeo",
+     "title_en": "Tempestade provoca incêndio e danifica cerca de 320 carros elétricos da BYD em porto da Espanha. Veja o vídeo",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2tNZEdyYmNEVHM2R2E1N1liY0lGaTRUQlpIQWhxUmliSDAtaHA0VnVpa1V3bEx2WExTT005b3BaMGFMX1pPU2ltNWE0TFZBaU1pa1JLb2dkVWlySVZOWTVkdTVHTi13eTczY1gtNWwtYmt1bjBlZDZDSFNkVFhYS0VBRkdxZkdXOFpwem9UbUlDQWNmUW1ib2ZoWlVwUDU2Vms1Umk5RFFSMHN0TEN5TUpKTXhWYmRhenYwY0w2WTY5aGpCVU5Xckt3OE15UDk0UHhvMEE5ZTMwdkNpTHcxM2V4ZnRiOHdZYlRFbg?oc=5",
+     "outlet": "Aliados Brasil",
+     "lang": "pt",
+     "published": "2026-12-23T17:41:00+00:00"
     }
    ]
   },
@@ -7192,7 +7461,7 @@
   {
    "id": 90,
    "first_seen": "2026-12-15T04:00:00+00:00",
-   "last_seen": "2026-12-23T08:11:00+00:00",
+   "last_seen": "2026-12-23T18:10:00+00:00",
    "headline": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "headline_orig": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "lang": "en",
@@ -7206,7 +7475,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 108,
+   "n_reports": 109,
    "sources": [
     {
      "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
@@ -8071,6 +8340,14 @@
      "outlet": "www.movilidadelectrica.es",
      "lang": "es",
      "published": "2026-12-23T08:11:00+00:00"
+    },
+    {
+     "title": "BYD aclara el incendio de coches híbridos en Gijón: los 320 siniestrados son PHEV, no eléctricos puros (BEV)",
+     "title_en": "BYD aclara el incendio de coches híbridos en Gijón: los 320 siniestrados son PHEV, no eléctricos puros (BEV)",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkN5d3NsQU9fOU9ROEFPcXN0YTc5RUxwU3p3VTNIZlRiaXBXSGlxdkJVTklsNXpyQURXa3FZLXBuSlZDVHk4WUV4bFVoMFNZOTNQTXNvRDFsa0pBcUdlUjR4ZFZYdmRDRU15ZU5zXy1MeDg5RnZMU1RaRjhGUXd1RlBKTUhaejQ?oc=5",
+     "outlet": "Motor16",
+     "lang": "es",
+     "published": "2026-12-23T18:10:00+00:00"
     }
    ]
   },
@@ -8133,7 +8410,7 @@
   {
    "id": 32,
    "first_seen": "2026-12-14T17:05:00+00:00",
-   "last_seen": "2026-12-22T21:01:44+00:00",
+   "last_seen": "2026-12-23T16:51:30+00:00",
    "headline": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "headline_orig": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "lang": "en",
@@ -8149,7 +8426,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 15,
+   "n_reports": 16,
    "sources": [
     {
      "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
@@ -8270,6 +8547,14 @@
      "outlet": "Goldesel.de",
      "lang": "de",
      "published": "2026-12-22T21:01:44+00:00"
+    },
+    {
+     "title": "Father and 14-Year-Old Son Died After Tesla Doors Wouldn’t Open During Fiery Crash, Lawsuit Alleges",
+     "title_en": "Father and 14-Year-Old Son Died After Tesla Doors Wouldn’t Open During Fiery Crash, Lawsuit Alleges",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOHpXcXpodWpFTUVIRlo1QVR5N0pzMkhFc242a2Y1aFBKbFpiUHd6OHp2Mmt6TGtLX3RrRmVWWDhuMTlYeE9MQlVfUXRBNld5aW9saW5OYTBYUVZjYldITGlfSzh2bVBXcTdUbzE5bVNBWUVQbG1SUXhDNDhjSWYxRkFxUHltWFppUWRGX2ttQ0t5VlYwVzBWX0NlUUVLQnJrMFNNNU9xRVpjRlJvT1gxQkpmbV9sUG5ueW43Y1dTdXNTZkc5N2J4VU1n?oc=5",
+     "outlet": "Wide Open Country",
+     "lang": "en",
+     "published": "2026-12-23T16:51:30+00:00"
     }
    ]
   },
@@ -8699,7 +8984,7 @@
   {
    "id": 16,
    "first_seen": "2026-12-13T20:59:30+00:00",
-   "last_seen": "2026-12-21T09:16:00+00:00",
+   "last_seen": "2026-12-23T15:59:18+00:00",
    "headline": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
    "headline_orig": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
    "lang": "en",
@@ -8710,7 +8995,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 42,
+   "n_reports": 43,
    "sources": [
     {
      "title": "Tesla Cybercab: Polizei schildert Unfall in Miami",
@@ -9047,6 +9332,14 @@
      "outlet": "Softonic",
      "lang": "fr",
      "published": "2026-12-21T09:16:00+00:00"
+    },
+    {
+     "title": "Musk Calls Cybercab “Something Special.” Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date",
+     "title_en": "Musk Calls Cybercab “Something Special.” Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkFTNlE5Z2JFaW5iaXNoTDJ6a181QWJuNGZpXzJEOTJ5dUxteVFpbnhMSUhvLUpMS1NMaE1rWTdPNHY2V1RUZFd4bE9SVE9RUlROYjJQZ3A4dTQzT1RKeVYwRGpwQzZ4emt5Njc1anRJZUpWdkRZelZjNTU2VlpSS3l2elIxak5uMXBjTUVfTkpQblFuUFhnUU83UVVidDVhTnRhc2lSTkZkWDljSlhNcmZWUVlLSTh6dlZXMHM1dTY0OWlMd3JmMHJ6UDdLcTl1WFNBcTlUeXBscm05?oc=5",
+     "outlet": "TIKR.com",
+     "lang": "fr",
+     "published": "2026-12-23T15:59:18+00:00"
     }
    ]
   },
@@ -9351,7 +9644,7 @@
   {
    "id": 26,
    "first_seen": "2026-12-11T22:25:00+00:00",
-   "last_seen": "2026-12-23T11:15:30+00:00",
+   "last_seen": "2026-12-23T18:08:48+00:00",
    "headline": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
    "headline_orig": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
    "lang": "en",
@@ -9367,7 +9660,7 @@
    "model": "Model 3",
    "country": "United States",
    "suppression": [],
-   "n_reports": 54,
+   "n_reports": 56,
    "sources": [
     {
      "title": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
@@ -9778,6 +10071,14 @@
      "published": "2026-12-23T05:53:13+00:00"
     },
     {
+     "title": "테슬라 자율주행 '사망사고' 유족 소송 제기",
+     "title_en": "테슬라 자율주행 '사망사고' 유족 소송 제기",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HNW5Ubk96Ykd6ZWdyZDItYXF5c1l5QmItcWhXYU1FUUtqMWdqQm1WbndVWjF0ZWRHUVF0VnR5VXQ2NkxBNTRaWlVKMmRTcTQzelJnWkoxeFhvbWJ3UXl4ZE54cEt5UDVnS2g4Qnc5UdIBc0FVX3lxTE1VSmVjZ1ZBQ2lJWE5veTh6Mm5CYUg3YjA4YVJyWktrWnlsVVJJam53allmczFoMzlhSWRRbWZUaHJXMHNUWTA1R2dDVEd5OTZ5NUxYQWJiczc4VzhRSVlQWXF2WWRzZGRlckdaVWFzQXVueTQ?oc=5",
+     "outlet": "세이프타임즈",
+     "lang": "ko",
+     "published": "2026-12-23T08:41:44+00:00"
+    },
+    {
      "title": "테슬라 오토파일럿의 경고등…잇단 사망사고·소송",
      "title_en": "테슬라 오토파일럿의 경고등…잇단 사망사고·소송",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZNFltYnNTSDVQZGF6X3E1eUxFdV9RYnJWaWhONVhpd0NFRkcwOW9qUXF3OXdvVGRJNnZLN1J3dkJTMDBjbWRVWnA3QXlNdlhFVTNmMktYalBpMkp4YzVsdHRfYw?oc=5",
@@ -9800,6 +10101,14 @@
      "outlet": "이데일리",
      "lang": "ko",
      "published": "2026-12-23T11:15:30+00:00"
+    },
+    {
+     "title": "교통사고로 숨진 일리노이 의사 유족, 테슬라 상대 손해배상 소송",
+     "title_en": "교통사고로 숨진 일리노이 의사 유족, 테슬라 상대 손해배상 소송",
+     "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNUnVsd3p2UHc1a2NjVDQwN2lkbEg0dWwzME5kSVU1LVVrSkd1dE9LeXFJd29QZkJ3SUpPYmJoWjZHdWN2VjlDN04yUDFkeWx1Z21LcVloeDI3Z0YyYTNUVjZka25tREtsZFJQbHFVTlJrSnFmVEhnMTRHWXVHWk1WX2VMbG1mdjI5QVpHc0h3UWN2dGt6TzJ2ZnFYdlp5X3dfR3RuWnlncm55MzBPbzVZY3FQdkhRbmVTN2ZzOVF3UEVDcTl0dVNMRXctSHZTYU5DX2NHbE1tYkpFNTVRZUJCSHJ6RXc2amhOU3NFMlplaEJJTi1DMHZPVUNpMjJDcHBhbklINXhMY0hWYmNtVXExZUJvWVdxaWo2RWdRTl9ldHYxbXRJLTRFQjBXRWZIUDJlN3MwX0JGYXpFQ010bzh5YXYwZmRjdTZ5YUJ6a2FvZnNYZWo0OHJubHczMmRLZGp1QnhlbWJMRW52QUMzVHg0WWVDNUlzZC1wYXkxWXQ3cUhlT2EtdVdGeG1DMmstQUg2V1BJWTNqLWp5a1hUeWxvV0RucDZIWUxxdHhUM0J5VmhMZE93ZW5J?oc=5",
+     "outlet": "Korea Times Chicago",
+     "lang": "ko",
+     "published": "2026-12-23T18:08:48+00:00"
     }
    ]
   },
