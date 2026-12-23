@@ -1,7 +1,167 @@
 {
- "generated": "2026-12-22T19:11:14+00:00",
- "count": 207,
+ "generated": "2026-12-23T01:25:11+00:00",
+ "count": 213,
  "incidents": [
+  {
+   "id": 304,
+   "first_seen": "2026-12-22T21:42:45+00:00",
+   "last_seen": "2026-12-22T21:42:45+00:00",
+   "headline": "Charging EV Car Catches Fire At Montgomery Mall",
+   "headline_orig": "Charging EV Car Catches Fire At Montgomery Mall",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Charging EV Car Catches Fire At Montgomery Mall",
+     "title_en": "Charging EV Car Catches Fire At Montgomery Mall",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0dQU3BjdE9IZkM1Nm1NZ01lQVpwOFV0RV9za0Fvc0lOa2NhMVNNeV9FbEJxSGpmX1lUQXFJTmdWbVZ4bmdkWXpPMVdMVy00WG1KU1o1a1FwVlNwY25vNTdqbWo2d3JpLXVJZUM5MmYxa3BPaEhZZlo1clItRTl5Qy1JSUdVb2c5Z3JVb3BWdG5ZRnJIaVHSAasBQVVfeXFMT0lGaHB4OTA4WmwzU3l0OWlCMUZaWmtHZVJGZHZ1U2lCSnRZMnhNVW5ZbHZmU1RhV1VNRkdCMTJlLUVfXzlkYmdNanRncEp4ZmZBZmJGWUNvRTFoTUhfVEM3czFBclM3RS00UDVIREZZM1FER3RtWWJRa1pZWDB3cjVXd2twYVZmZ2pjelJjTElxTG1qYmxtS0FRQmNvWW5vY0hsNExpTE5BdUhn?oc=5",
+     "outlet": "Patch",
+     "lang": "en",
+     "published": "2026-12-22T21:42:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": 303,
+   "first_seen": "2026-12-22T21:14:01+00:00",
+   "last_seen": "2026-12-23T00:25:33+00:00",
+   "headline": "Electric vehicle fire outside Montgomery Mall prompts evacuation of garage, parking lot",
+   "headline_orig": "Electric vehicle fire outside Montgomery Mall prompts evacuation of garage, parking lot",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [
+    "evacuation: evacuation",
+    "evacuation: Evacuation"
+   ],
+   "n_reports": 3,
+   "sources": [
+    {
+     "title": "Electric vehicle fire outside Montgomery Mall prompts evacuation of garage, parking lot",
+     "title_en": "Electric vehicle fire outside Montgomery Mall prompts evacuation of garage, parking lot",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW5HMDlWeGo1dGhqeTd3TVdKdm9JYm8zZ21IVEdaNjIxYnRQVFJEU2VBSkxib1psYi1PLVU5N1NMeF83bnl5VXhKVWtRdzFaWTdMVWZHQWpkaWk1YlJSalJJTnZnU1VkcEhTSEkycTdlNW1UY3FZS09hWFAyQXJmcjFvR2lqbHB0VlNQV2loNGV6TkI2RVVua3NkdFZaYzRpcm1weUNR0gGrAUFVX3lxTE1ya2M5RGJ5SkhzMzBsUDVBTjVtTjM4NGJDbURRYjRuaUd4VGhtN2taRW1UVldUTEdQd3BZdkRoN25mZm1fMFRjWkVBV0stcDc4a2U2QUxqS1BvUm1hZ0FCa1gzWmtoN0JyMFltTkxtM0h4MWZaSC1aVFU5a21yak9oaFJkR29mbFdKNTRwVjdybHZmNkozR0FSeF94ek42ZTdvajJMcWlTSEZ6QQ?oc=5",
+     "outlet": "FOX 5 DC",
+     "lang": "en",
+     "published": "2026-12-22T21:14:01+00:00"
+    },
+    {
+     "title": "Electric vehicle fire at Montgomery Mall prompts evacuation of garage, parking lot",
+     "title_en": "Electric vehicle fire at Montgomery Mall prompts evacuation of garage, parking lot",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjlqUEhXYWVNN1lGTFNOY3VBRGhsZWZXbFJELXYxOUhDSVNJQ1lVa2V4Zl9tbEJUXzQ4dDV1U0I3OFczYjJEdm9EdUlNRGFTN3hNeFBzZUFFMXgwZGt6OUcyTUtTd0RCeXNIR2hyU0RZX0ZUT1cwYzhhN1o5akFjdnF6aDUtOHUzcGNZdGRBbU9iTnhFU3FUdGRlWlo5Zw?oc=5",
+     "outlet": "cedarnews.net",
+     "lang": "en",
+     "published": "2026-12-22T21:26:42+00:00"
+    },
+    {
+     "title": "Update: EV Fire Prompts Partial Evacuation of Montgomery Mall Parking Garage",
+     "title_en": "Update: EV Fire Prompts Partial Evacuation of Montgomery Mall Parking Garage",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZmJjMXZ0WFI1TXA2TkUxeGlMVk5MaEw2UG1qcE1sc0xHOEpHTUFlQVg4TDNlczJWNldlZk9OdWY1eDhXQUVqMF9fUU5nYUtJelFRZmJyT0xfaWwyZm9wRjhzeGg2R1pDdk1oOXBJMjVCRzBzOXBnVUhIaWx1TzlkX1B5SUJoLUhrcm5uTmRlUW91RGZmZFJxR05wTllCNTlyUFNv?oc=5",
+     "outlet": "The MoCo Show -",
+     "lang": "en",
+     "published": "2026-12-23T00:25:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": 305,
+   "first_seen": "2026-12-22T20:41:49+00:00",
+   "last_seen": "2026-12-22T20:41:49+00:00",
+   "headline": "WATCH: Electric Car Goes Up In Flames While Plugged In At Montgomery Mall Days Before Christmas",
+   "headline_orig": "WATCH: Electric Car Goes Up In Flames While Plugged In At Montgomery Mall Days Before Christmas",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "WATCH: Electric Car Goes Up In Flames While Plugged In At Montgomery Mall Days Before Christmas",
+     "title_en": "WATCH: Electric Car Goes Up In Flames While Plugged In At Montgomery Mall Days Before Christmas",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFhzUW9zanpCX3BMRVFXRVUtN19TaHdZV1Fqb2hhejd0dTJ4dWUwQ2JVaU54UU82UUNGY2RjWS1mZW5hTTA2bGtSVVpNclRLQWsxUkRyNkNmYTNKUlllUTZUcmVHc0pEQmU4YTdMZjhiZ285N0g3aGZpWUlKSXV4STZDZVpna3JUdEdhNnlYaw?oc=5",
+     "outlet": "DailyVoice.com",
+     "lang": "en",
+     "published": "2026-12-22T20:41:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": 311,
+   "first_seen": "2026-12-22T20:27:32+00:00",
+   "last_seen": "2026-12-22T20:27:32+00:00",
+   "headline": "電動車撞穿牆墮20米坡起火爆炸62歲外籍司機被困不治「天眼」揭車輛突加速向前衝- 香港",
+   "headline_orig": "電動車撞穿牆墮20米坡起火爆炸62歲外籍司機被困不治「天眼」揭車輛突加速向前衝- 香港",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "entrapment/extrication",
+   "types": [
+    "entrapment/extrication",
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Hong Kong",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "電動車撞穿牆墮20米坡起火爆炸62歲外籍司機被困不治「天眼」揭車輛突加速向前衝- 香港",
+     "title_en": "電動車撞穿牆墮20米坡起火爆炸62歲外籍司機被困不治「天眼」揭車輛突加速向前衝- 香港",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KS0g4Z2twSnljd21WZENOcGxYdXNONGxQYkRBWW50WVVETnRoczlEcnVPZWxNa1NSX0xfM2JKYnlXYkhabFFQb1ItdE5IMUxySHY1SlBQSTVqVXZ5QVYzdVdlMEgwUjZJOGxRTy1GNWp0cW11NEo0?oc=5",
+     "outlet": "香港文匯報",
+     "lang": "zh",
+     "published": "2026-12-22T20:27:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": 312,
+   "first_seen": "2026-12-22T19:36:44+00:00",
+   "last_seen": "2026-12-22T19:36:44+00:00",
+   "headline": "東方日報A1：撞穿圍牆從天降 電動車爆炸司機亡",
+   "headline_orig": "東方日報A1：撞穿圍牆從天降 電動車爆炸司機亡",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "東方日報A1：撞穿圍牆從天降 電動車爆炸司機亡",
+     "title_en": "東方日報A1：撞穿圍牆從天降 電動車爆炸司機亡",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTVweTV4bGRGVi1ZTUlKanpLeDk5YUVuQWZmSkUySnkzSWF4Um9JOTBxeFhXb0JNX1VLQkNnR1diTVZKWlI2aDRFVVU3UFRZSFMzVGRYV0tJNGI4WEw1czEyQklxTlVNSTVwZnV4cWVuc05qa2VxaU9mdHVmbENGMzB4czZQNDN1TDNn?oc=5",
+     "outlet": "on.cc東網",
+     "lang": "zh",
+     "published": "2026-12-22T19:36:44+00:00"
+    }
+   ]
+  },
   {
    "id": 297,
    "first_seen": "2026-12-22T18:24:32+00:00",
@@ -31,6 +191,34 @@
    ]
   },
   {
+   "id": 307,
+   "first_seen": "2026-12-22T15:47:36+00:00",
+   "last_seen": "2026-12-22T15:47:36+00:00",
+   "headline": "E-Auto in der Garage: Beton, Wallbox und Brandschutz",
+   "headline_orig": "E-Auto in der Garage: Beton, Wallbox und Brandschutz",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "E-Auto in der Garage: Beton, Wallbox und Brandschutz",
+     "title_en": "E-Auto in der Garage: Beton, Wallbox und Brandschutz",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2s1b1ZhU0dpTlI4UV9rMUVLWXBuRVhGUnFkZC01SVZZRTNtSmJYZTlkR0JjeDQ1RXVGQXo4dVVYRGJXdFJ0cmdSVm92amxEYVdZY1R4VHpCdkpDZ2JFWmE3Y0ZoTGhuS1BGYVlzZEpmWnVMeUl1eFpGQTJSOU9fV3R1QlFiRnppOUQzVXMzZU95bFBpeHVhbGd3bFg1Tmh3ZXE5MjdjSVY?oc=5",
+     "outlet": "Wochenblatt Reporter",
+     "lang": "de",
+     "published": "2026-12-22T15:47:36+00:00"
+    }
+   ]
+  },
+  {
    "id": 301,
    "first_seen": "2026-12-22T15:07:00+00:00",
    "last_seen": "2026-12-22T15:07:00+00:00",
@@ -55,42 +243,6 @@
      "outlet": "東森新聞",
      "lang": "zh",
      "published": "2026-12-22T15:07:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 300,
-   "first_seen": "2026-12-22T13:11:00+00:00",
-   "last_seen": "2026-12-22T13:11:00+00:00",
-   "headline": "BYD Flash Charging: video toont brandende elektrische auto",
-   "headline_orig": "BYD Flash Charging: video toont brandende elektrische auto",
-   "lang": "nl",
-   "category": "passenger EV",
-   "primary_type": "fire while charging",
-   "types": [
-    "fire while charging"
-   ],
-   "make": "BYD",
-   "model": "",
-   "country": "Netherlands",
-   "suppression": [],
-   "n_reports": 2,
-   "sources": [
-    {
-     "title": "BYD Flash Charging: video toont brandende elektrische auto",
-     "title_en": "BYD Flash Charging: video toont brandende elektrische auto",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFFUYndDLXMtX1RBNmY1VHU0UUtwQ0pheFAxYkxtM0RfRU1oNW9sVVBhNTUzSDRacnkxX195MnJwZVpZUE1GakZ6NXpNQW4zNnlEeS00U3JtWEw3MzhBNk1Hb1dsYVVuaXF3N01JaDdjVFpkb3hyMnVsWnFDbEtJVVJ0N2taZXNLWWRORFZWQTd1aFZXVlE?oc=5",
-     "outlet": "www.evactueel.nl",
-     "lang": "nl",
-     "published": "2026-12-22T13:11:00+00:00"
-    },
-    {
-     "title": "BYD Flash Charging: un vídeo muestra un coche eléctrico en llamas",
-     "title_en": "BYD Flash Charging: un vídeo muestra un coche eléctrico en llamas",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlQ3cHU5MkpyV3Ita0hVaElMMl9GaW5yWkZjMGFoMVJGSjdJYnI4X2pLaHloUFlLTzlvdDlkb1VPUERaQWNNSG1XY3RISGFMT0RicTR6dUoyUWxrS3A4aW52V0FyazNxeGhuMWttaVlDRW1kOGtVVzJIQkVvUl9hamhDajdPWFRDYXdnUEZZaVRpUHI5SHY1dTd3OG9hZ3laUTd1cHVfM2ZUTjg?oc=5",
-     "outlet": "www.movilidadelectrica.es",
-     "lang": "es",
-     "published": "2026-12-22T13:11:00+00:00"
     }
    ]
   },
@@ -571,35 +723,6 @@
    ]
   },
   {
-   "id": 264,
-   "first_seen": "2026-12-22T05:20:41+00:00",
-   "last_seen": "2026-12-22T05:20:41+00:00",
-   "headline": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-   "headline_orig": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)",
-    "follow-up: lawsuit/legal"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-     "title_en": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWRiclRBVjMtODdlcFdBeGdwaDBkRlgtLWxYQm1MMUEtSDBYT0hTZGtxZzFKMnF5MVdkQWZ1UklVMVh1T0ZJMXpOMUhFMjNBRHZjd0FOMHo3YTItbHFJZ25RS2RxaEZfMXk2d1dDdHl6ZEJxelJHUkp3Z2hlWjVMbmxOdFVrSlBBaEtUZktCNnN5UWVQUWZFbkJIdFhyeWJYektMOS00STdRZ2I1MUVzOWtMWVhJaDczRWdaZU93b1RmT05FUzY1SlY5MWVqMnV1eER0blRtRmdRUUJyaHFmanRWdlRpd3hXc2c?oc=5",
-     "outlet": "WQAD",
-     "lang": "en",
-     "published": "2026-12-22T05:20:41+00:00"
-    }
-   ]
-  },
-  {
    "id": 275,
    "first_seen": "2026-12-22T05:19:11+00:00",
    "last_seen": "2026-12-22T05:19:11+00:00",
@@ -1021,6 +1144,114 @@
    ]
   },
   {
+   "id": 264,
+   "first_seen": "2026-12-21T19:10:31+00:00",
+   "last_seen": "2026-12-23T00:49:00+00:00",
+   "headline": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+   "headline_orig": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "follow-up: lawsuit/legal"
+   ],
+   "make": "Tesla",
+   "model": "SEMI",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 11,
+   "sources": [
+    {
+     "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+     "title_en": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
+     "outlet": "NBC News",
+     "lang": "en",
+     "published": "2026-12-21T19:10:31+00:00"
+    },
+    {
+     "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
+     "title_en": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWRiclRBVjMtODdlcFdBeGdwaDBkRlgtLWxYQm1MMUEtSDBYT0hTZGtxZzFKMnF5MVdkQWZ1UklVMVh1T0ZJMXpOMUhFMjNBRHZjd0FOMHo3YTItbHFJZ25RS2RxaEZfMXk2d1dDdHl6ZEJxelJHUkp3Z2hlWjVMbmxOdFVrSlBBaEtUZktCNnN5UWVQUWZFbkJIdFhyeWJYektMOS00STdRZ2I1MUVzOWtMWVhJaDczRWdaZU93b1RmT05FUzY1SlY5MWVqMnV1eER0blRtRmdRUUJyaHFmanRWdlRpd3hXc2c?oc=5",
+     "outlet": "WQAD",
+     "lang": "en",
+     "published": "2026-12-22T05:20:41+00:00"
+    },
+    {
+     "title": "Doctor Decapitated After Tesla 'Autopilot' Slammed Into Semi After Tracking The Truck For 11 Seconds, Lawsuit Claims",
+     "title_en": "Doctor Decapitated After Tesla 'Autopilot' Slammed Into Semi After Tracking The Truck For 11 Seconds, Lawsuit Claims",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdE9OSkNGb0FRQzVHWU1lYVNmQ3dpZjdOcVdsVkpONUppNVdBWWJ1NGh2VkR0bk9ldjRPUGUxYzRaZlkxNW9nMllkZkRaMmdhVmZXZ1NOc0NlaGYzbUluZU9VZ0huYTZLckdpbl9OZjJaY00wb29PMkx2bjRaekViR0VZU2I5dHkx?oc=5",
+     "outlet": "Jalopnik",
+     "lang": "en",
+     "published": "2026-12-22T15:59:42+00:00"
+    },
+    {
+     "title": "La veuve d'un médecin de l'Illinois poursuit Tesla après un accident mortel en Autopilot avec un semi-remorque.",
+     "title_en": "La veuve d'un médecin de l'Illinois poursuit Tesla après un accident mortel en Autopilot avec un semi-remorque.",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU3pEdGx4VHltc0tCUWxoMnN6RFhrSW1VUmF3WUszaW5OX1IyQkFuUkIwLVFPMnN5eHdPUjNjeTJWa0Mwd0Z0RjExTzlPSWVjaGxyQmZSUGV3OU1LWFVkWlZsazlHcW1wb2x1emxMaEhBZXJheXkxbXVpLTRzWDd3ZQ?oc=5",
+     "outlet": "Quartz en Français",
+     "lang": "fr",
+     "published": "2026-12-22T19:31:45+00:00"
+    },
+    {
+     "title": "Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says",
+     "title_en": "Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVprOG81YXQtQ19XSE9LcTd0QzJUSy1EejZqTlBzNFdwNHJiZGUyZ0Q4THA3bjgxdWI0NkpESWUxcGpvMHpaWjNXT29aSFBRQmxYbVdLc1FWUGkzX0I5bUQxWlNDN1pnaWN3T0JndjRYTGxvMjBjTkVpWmJzNm1vSXdzQkYtR3NMcGVFeWNR?oc=5",
+     "outlet": "Global News",
+     "lang": "en",
+     "published": "2026-12-22T20:00:37+00:00"
+    },
+    {
+     "title": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
+     "title_en": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3RobVRnYmFsR1FadU9XZHJjeF8wM2xKN2R6QXplLXJnZ2FGTU9waTRLdXpKNUF1RFdCQUd1ajQ5aDhpZGNCQ0xTVTRuWC1KRmVkMVAzTlpfS3RsYUZPa0dvS1NNSUVYMDlhTWFKZUo0UmJkSEZmRFlMMzJ2ZTZiUWlaVjhySHdjVmJNRWFaQUtCeGI5QUFLaGtvcjZVM05GYVZ1TVNHNDVGdDlidjJpSlZn0gG6AUFVX3lxTE5Db0VNUE5mVXdFMjlwWFJOM0ZlM0hITm41U3N5RGgySnc1VmZGbzZsb1F5YTlad3ZYY0N3UTdFcjMxNXNNRHQ1UnI5b1FnUlJzN2FGN0dJU0ZkdjQ2cGg2eHdPMkY2Rkt1RGg1N2ZwbEpzVkxPM3ppWmNuWWw1OHlpdjJBUE4ycHkyQTI0U0hNeEJCdXZyMEV0ajVTNEVUcFpTSTJkMlhNTWxYY3pMWFpmV2F1SVU0ek0wZw?oc=5",
+     "outlet": "NBC 5 Chicago",
+     "lang": "en",
+     "published": "2026-12-22T20:16:08+00:00"
+    },
+    {
+     "title": "Doctor decapitated in Tesla crash; widow sues over Autopilot, lawsuit says",
+     "title_en": "Doctor decapitated in Tesla crash; widow sues over Autopilot, lawsuit says",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaHhlTnE1elZzMUozR2xJMmdaUkNnSWQ0TWFxRUZjT3dmTS1FaFBGcFRmWXdNX1pDLWhqaHh4SXB2RzdMN25scFJqOHAxRlBGYlloUmxvMEVsa1ljQlF0YXJiN1EtX2Y5SUlJd192dmd5Q3hkZGh0c1VPcjg5aFR2dlJDQnBuYTZyN2JDV09hMGlLUGxjZUtxeWhtaGdkZVBzdmpDNTF5ZTI?oc=5",
+     "outlet": "Periskopi",
+     "lang": "en",
+     "published": "2026-12-22T20:20:24+00:00"
+    },
+    {
+     "title": "Family of Peoria doctor killed in 2025 crash adds Tesla to lawsuit",
+     "title_en": "Family of Peoria doctor killed in 2025 crash adds Tesla to lawsuit",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb0V1d2NVSGVtbGJVUnJaWVpyeVNBRDdIUTQ2dUNVcVFRQVQxX1MwdGdjWHNjb1k1Y3JQdnRTZGcydHAtYUxacE81VWVCS1gzWjdwcGxSWEw3cnpDaGlJY2RweFM0bFZCVHF5Yk1Ic0FRNm5ZWWhUaWdBcEoyZEktZ0RSdnp5dS1nZGhvYksyOE5GcTQ5cUtiZzh2VzZBWVVxNGpfRTRDQVlTemFJWHc?oc=5",
+     "outlet": "WCBU Peoria",
+     "lang": "en",
+     "published": "2026-12-22T21:33:46+00:00"
+    },
+    {
+     "title": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash",
+     "title_en": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTd5SFdWMDlWQ3JLaFdSdVJxSUhHRzZkdU5Ka3B3RlpjMjVwanBTeTZmazBHNWZ3elp6TGZabS1kZTNGWjZ6b1NZVl9IREZOU241M29lbDN3dU5lTTlNblN6TGhTZG5YYnhhOExLQlJyTFRuWElKN3RaVEJ1dVRsc0N6eFZad2lHOW8tdzBEbFV3Z2dFcGFmbi1iSdIBoAFBVV95cUxNNmpLYURjbi1ubWNYa3k5YkNETl9CTkE3c0dyWFpaaXZtVl9Ea2UwcUNSX3FrbnZycEszbDlpWlpxMXRVTlBBaUU5a0tjRkt6UEN5OFZ3cmFqWXVMVEFQcTgxTzFpeTU3cnFSeUFHbUhaOXZlYkFBS2pOWVh3Zy1MSmNNdDNxUm5iYWFfaWRnSDBVal91cmlFd0xVTXl4NGRj?oc=5",
+     "outlet": "FOX 10 Phoenix",
+     "lang": "en",
+     "published": "2026-12-22T21:37:16+00:00"
+    },
+    {
+     "title": "Man killed after 'autopilot' Tesla slammed into truck, lawsuit says",
+     "title_en": "Man killed after 'autopilot' Tesla slammed into truck, lawsuit says",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHV1SVVuQUdhYmFncXRHdkhvazlpSmJOMHhfNmR3N1dIYktWX1hGZW9SZHB3aFM3N3VOdFdPSnVLRWYtWFF3RHp0aWRmRElPTTl3bk4wMXNVV3I5VzRDNW85WFlJSWtpclZ3ZDktM083MnA2OTV5NVNGRS1oSEloTERQVC1EUm1FTjlOa05BOFdMOGtnaEQ3ODdtUFlsY1pUd2N2RksteExaSzBlQzYySEY0dEs2ZmVLVjRQX0xR?oc=5",
+     "outlet": "Daily Mail",
+     "lang": "en",
+     "published": "2026-12-22T21:52:32+00:00"
+    },
+    {
+     "title": "Family of Illinois doctor files lawsuit against Tesla for fatal 2025 crash",
+     "title_en": "Family of Illinois doctor files lawsuit against Tesla for fatal 2025 crash",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS1BoZUsyX3JDSC1MdUpYU1IySnlaMlhWSnJlOF9SejdhalJIc3VuLWxkYTlBdFdNNF9ueExQdGlGdVk2M1ZaZDdSRkt5cFVFSGV6SWY4QjNqY0hMZERTSFNtRFh5Wi1zcDJ2YmpGdkJleXlKSXh0b3NFUVdCZDduOWQ3M052TlIxeTdieVA0cXY5dHhydDFPU2dDQy1Dd1BYX1hUdXIxeldQQlpERHRBaXMxbw?oc=5",
+     "outlet": "CBS News",
+     "lang": "en",
+     "published": "2026-12-23T00:49:00+00:00"
+    }
+   ]
+  },
+  {
    "id": 247,
    "first_seen": "2026-12-21T19:00:00+00:00",
    "last_seen": "2026-12-21T19:00:00+00:00",
@@ -1345,6 +1576,34 @@
    ]
   },
   {
+   "id": 310,
+   "first_seen": "2026-12-21T09:45:00+00:00",
+   "last_seen": "2026-12-21T09:45:00+00:00",
+   "headline": "Nieves Roqueñí, presidenta del Puerto de Gijón, tras el incendio que calcinó 255 coches de BYD: “Pese a los daños materiales, no se detectó peligro alguno para la población”",
+   "headline_orig": "Nieves Roqueñí, presidenta del Puerto de Gijón, tras el incendio que calcinó 255 coches de BYD: “Pese a los daños materiales, no se detectó peligro alguno para la población”",
+   "lang": "es",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Spain",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Nieves Roqueñí, presidenta del Puerto de Gijón, tras el incendio que calcinó 255 coches de BYD: “Pese a los daños materiales, no se detectó peligro alguno para la población”",
+     "title_en": "Nieves Roqueñí, presidenta del Puerto de Gijón, tras el incendio que calcinó 255 coches de BYD: “Pese a los daños materiales, no se detectó peligro alguno para la población”",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNDl0UDVPY1RTOXZidnBlZ3dKdzNsRWN3OG5GWko4b1hwLVNPUVVUUHhzZGRvUGR4VElIRlBlZm4ybGctMTFKQ0lZOXd4c0N0S1ZoSzVQSzJBOHhXSmFyQjl1bW9rSE1tTHZkTTIwSUxHS2ticGQxSjE0SnJ6Y0U3UXFkcEZBa0VKVm4xRDVQVWpDTUdhVHNuQy12bDVrVW5hR3BkYmZsTDJYMjBmMVFxcEJRbGhQWWd1SjdndHFtR0FwSEFra2RSN0VXbGh3UdIB0wFBVV95cUxPMGVnNGRYaUJKRGxfYWZMYWp3cGJGVlBsMUhuQVlCREMySjRzbTJwdTBEVHdOd2FCUDMyaVA4ZGhQME9ZOHpaZTVEaUxWM3diNEVBMDBwaktLMVNIcS1xZkZNRjBvVkZEajFVTG1jTDJFOVZCTXM5amJva2JQdWk0X2JRWm91aGtXQ0tROW13TUtnYXJ3Uk9pcE1Yc2hYLUJZUnhUZm1tMU1WRGwtQkJSd1dZUF9Bc1JVd2psWERDWmlVZjdTZXo4MmRCM2ZaTDJWd1I4?oc=5",
+     "outlet": "Motorpasión",
+     "lang": "es",
+     "published": "2026-12-21T09:45:00+00:00"
+    }
+   ]
+  },
+  {
    "id": 245,
    "first_seen": "2026-12-21T09:19:08+00:00",
    "last_seen": "2026-12-21T09:19:08+00:00",
@@ -1614,7 +1873,7 @@
   {
    "id": 220,
    "first_seen": "2026-12-21T07:28:00+00:00",
-   "last_seen": "2026-12-21T09:27:00+00:00",
+   "last_seen": "2026-12-23T00:45:03+00:00",
    "headline": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
    "headline_orig": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
    "lang": "vi",
@@ -1623,11 +1882,11 @@
    "types": [
     "fire (unspecified)"
    ],
-   "make": "",
+   "make": "BYD",
    "model": "",
    "country": "Vietnam",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
@@ -1644,6 +1903,14 @@
      "outlet": "CafeBiz",
      "lang": "vi",
      "published": "2026-12-21T09:27:00+00:00"
+    },
+    {
+     "title": "Hơn 250 xe điện của BYD bốc cháy do... nước biển?",
+     "title_en": "Hơn 250 xe điện của BYD bốc cháy do... nước biển?",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkJaSVpQTE4zMTA2ZG8wMHNxUjVtQUhYLWVMVUZTOFJ4SXZ5TXdRZjcyYWtETHJFRktQU0JSdzQ1aEVVU3gxaFVRcm83QnlzLTRKb3NEbm1RVGw2amwtVmpMSFI0ZW5SWGJjY3ZoMElMa2VBLU1OdlNFOW1MbGhYTi1qTFVIR1l2OE44bDROZTI?oc=5",
+     "outlet": "Znews",
+     "lang": "vi",
+     "published": "2026-12-23T00:45:03+00:00"
     }
    ]
   },
@@ -3820,7 +4087,7 @@
   {
    "id": 141,
    "first_seen": "2026-12-18T11:12:15+00:00",
-   "last_seen": "2026-12-21T07:26:31+00:00",
+   "last_seen": "2026-12-23T00:48:19+00:00",
    "headline": "比亞迪電動車在閃充過程中起火",
    "headline_orig": "比亞迪電動車在閃充過程中起火",
    "lang": "zh",
@@ -3833,7 +4100,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 4,
    "sources": [
     {
      "title": "比亞迪電動車在閃充過程中起火",
@@ -3858,6 +4125,14 @@
      "outlet": "Mobile01",
      "lang": "zh",
      "published": "2026-12-21T07:26:31+00:00"
+    },
+    {
+     "title": "比亞迪320輛新車在西班牙港口毀損！「海浪打壞防波堤」後起火",
+     "title_en": "比亞迪320輛新車在西班牙港口毀損！「海浪打壞防波堤」後起火",
+     "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQTURDd000M3lHZm96YWg5NFMzb0NSblYzbWxITlYwUXZmbXZBTXZjV01xUTNXVllod0Q4RnhRQXVrTEpZa21XTThTSzRCSkpUM0NvRE0weFI4TDhSbXNzdnU1MEg2bFZBa2R0cjdUX2FXU2R3TWpxNVRXX1pvS01aTUl4V0RpZGZ1MlF1QXdjdkRwdTZMNmE2TGMwR1dydk1FQUVLOUxHeDZMUHVVSU4zcXlnblFGdGFsSDd1blA1eTJSZThTaVBzYjkwSmhiaVMtOGZlUWF1MWkwdnNMSHBIZ2J0RUNoM1J2QjAzaXpqdVJFY0c4MFV2eG5KY1oxUHQtaUNVdHpIcm1RWV8yaEZydlc4c1MxaWFXOG4tU3YtaC02LUR0OEI2MFM5a29TMlVsdDlBWEdQMTVWWDl6OXdSbnFVUVdBU3paWlN2RGR3?oc=5",
+     "outlet": "TEEPR 亮新聞",
+     "lang": "zh",
+     "published": "2026-12-23T00:48:19+00:00"
     }
    ]
   },
@@ -6418,7 +6693,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 103,
+   "n_reports": 105,
    "sources": [
     {
      "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
@@ -7237,6 +7512,22 @@
      "published": "2026-12-22T06:11:12+00:00"
     },
     {
+     "title": "BYD Flash Charging: video toont brandende elektrische auto",
+     "title_en": "BYD Flash Charging: video toont brandende elektrische auto",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFFUYndDLXMtX1RBNmY1VHU0UUtwQ0pheFAxYkxtM0RfRU1oNW9sVVBhNTUzSDRacnkxX195MnJwZVpZUE1GakZ6NXpNQW4zNnlEeS00U3JtWEw3MzhBNk1Hb1dsYVVuaXF3N01JaDdjVFpkb3hyMnVsWnFDbEtJVVJ0N2taZXNLWWRORFZWQTd1aFZXVlE?oc=5",
+     "outlet": "www.evactueel.nl",
+     "lang": "nl",
+     "published": "2026-12-22T13:11:00+00:00"
+    },
+    {
+     "title": "BYD Flash Charging: un vídeo muestra un coche eléctrico en llamas",
+     "title_en": "BYD Flash Charging: un vídeo muestra un coche eléctrico en llamas",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlQ3cHU5MkpyV3Ita0hVaElMMl9GaW5yWkZjMGFoMVJGSjdJYnI4X2pLaHloUFlLTzlvdDlkb1VPUERaQWNNSG1XY3RISGFMT0RicTR6dUoyUWxrS3A4aW52V0FyazNxeGhuMWttaVlDRW1kOGtVVzJIQkVvUl9hamhDajdPWFRDYXdnUEZZaVRpUHI5SHY1dTd3OG9hZ3laUTd1cHVfM2ZUTjg?oc=5",
+     "outlet": "www.movilidadelectrica.es",
+     "lang": "es",
+     "published": "2026-12-22T13:11:00+00:00"
+    },
+    {
      "title": "Actualizado: BYD confirma que en total 320 coches híbridos enchufables han quedado afectados por el temporal, no solo por el incendio",
      "title_en": "Actualizado: BYD confirma que en total 320 coches híbridos enchufables han quedado afectados por el temporal, no solo por el incendio",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzJBRlNUZGlrbkk0SDY1aDBZWEx3UHVTUllWajB6N0Y5Qk43WUFGczNibWlCaHJrdUs4T3ZSTDRpYXpja29FbGdIS3hEWkM1b1cwYmppNDI4SmFSRzRFVW9YTkhGQV9kTHpXczlxSElXcDdzalBmbjJyMk5WNUtqMGoxX2Z2WUFhbUhhT1pqeERLRzdURjdhbHJFbmRYTmZuTFJickhoV1o2WlY4VEttOUIwUUtoUkxIaFBhLS1wX1RtdDZRZF9jNnZaVk9qUjFsdjZFNUlyUEJjSjg?oc=5",
@@ -7305,7 +7596,7 @@
   {
    "id": 32,
    "first_seen": "2026-12-14T17:05:00+00:00",
-   "last_seen": "2026-12-22T16:44:52+00:00",
+   "last_seen": "2026-12-22T21:01:44+00:00",
    "headline": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "headline_orig": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "lang": "en",
@@ -7321,7 +7612,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 13,
+   "n_reports": 15,
    "sources": [
     {
      "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
@@ -7426,6 +7717,22 @@
      "outlet": "Gadget Review",
      "lang": "en",
      "published": "2026-12-22T16:44:52+00:00"
+    },
+    {
+     "title": "Witwe eines Arztes aus Illinois verklagt Tesla wegen tödlichem Autopilot-Unfall mit Lkw.",
+     "title_en": "Witwe eines Arztes aus Illinois verklagt Tesla wegen tödlichem Autopilot-Unfall mit Lkw.",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVm1OYlI2Z1kzdkxqVzN5WE5RZVZGVGVzQnlGU0NidE1pNTF0TjRZa3NUNHhoQ0s5QkNEUm9pNzdZb1VVNmhQZEdPVWNUYXhRSzFfT1JWamJ5X2xGVmNzMHBFazdxQXdGOVpXT3E1RDNGQV9rRzhtbXEzYWxCYklPcg?oc=5",
+     "outlet": "Quartz auf Deutsch",
+     "lang": "de",
+     "published": "2026-12-22T19:31:38+00:00"
+    },
+    {
+     "title": "Tesla Aktie: Witwe verklagt Tesla nach tödlichem Autopilot-Unfall",
+     "title_en": "Tesla Aktie: Witwe verklagt Tesla nach tödlichem Autopilot-Unfall",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDhLZkxUR2p4Ty0xWGZ0RHc1UXN4Q2NXM0d6amduOXZfaEZEeVBaUDd3RTk5RzRoMklzUGQxbF9IYjFfRm44RHdoaUY2bGhKWHNMTmJoZzVmMi1UVy1DdXZqcFQxNjRaZlE5RXR1bmtJd2dXRTAzc3Y0b0RVcWVPNDh4dzVoSDBUWnRzUDJ3eGVRT1dmRE1CUzJZeE8?oc=5",
+     "outlet": "Goldesel.de",
+     "lang": "de",
+     "published": "2026-12-22T21:01:44+00:00"
     }
    ]
   },
