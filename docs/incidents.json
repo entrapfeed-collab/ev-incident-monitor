@@ -1,7 +1,191 @@
 {
- "generated": "2026-12-24T07:29:54+00:00",
- "count": 242,
+ "generated": "2026-12-24T13:15:49+00:00",
+ "count": 251,
  "incidents": [
+  {
+   "id": 368,
+   "first_seen": "2026-12-24T12:22:24+00:00",
+   "last_seen": "2026-12-24T12:22:24+00:00",
+   "headline": "Hong Kong Horror: Electric Vehicle Plunges 20m From Car Park, Driver Dies After Catching Fire (WATCH)",
+   "headline_orig": "Hong Kong Horror: Electric Vehicle Plunges 20m From Car Park, Driver Dies After Catching Fire (WATCH)",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Hong Kong",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Hong Kong Horror: Electric Vehicle Plunges 20m From Car Park, Driver Dies After Catching Fire (WATCH)",
+     "title_en": "Hong Kong Horror: Electric Vehicle Plunges 20m From Car Park, Driver Dies After Catching Fire (WATCH)",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ2FZdUc4Q0FOUU9pbXc1QUdBb1JHZmdzSnk1bVY3OHNpOVRFRG1rOUNLLVI1WGkwcDBrZ0YwZGNwMU5rY2I3YVJvVEhFd05EMjZ3THpuTnhHaUFpdzZzR3c3N250ZUh5eDdSUHpUUzVvWGs0ak5sbGpHMW9MS1VxVWh2SlRnV21Bc2lublhxRmJreXNtSjl6RlRRdjMyZlBuSGtFaV8tMExkcU00R3N2YWozTkhrN3hxQ1JuRDJlREhSZ2daVDludTYwdl9Ha2RsX2JkcEVRTnhmT2MweXFSZ0FlazU1eHpGZ0REddIB8gFBVV95cUxQN3ozeUZWUHAxYmhETkRJX1l3b05RbFFqcnB4WUxFcG9RdE1zVlZYcDIxb1p0ZXVlakEyXzVPck1QLTJfYzNmbWt2RTJIeU9YSWVpNEdmUXJVaWd2cjg0NGh1d3lCa2RPZ250YnJlcGZtR0x4ZUpwNm5nY0ctZ2JaUUtpSHFnMHVMQzhjX1FWbDQ5dUJlbkVUU3k1ODFWVVZYekctbW9SSk1MaGtVUk1OMVBHUVNRdmotbjlKQXBNbjdZRlphc3dsYTZ1ZnlFNXd3UGNiYmZ3T1d5R1htT2lXNXRTNnhHYXpzcjh5S0ZOM0tNUQ?oc=5",
+     "outlet": "Asianet Newsable",
+     "lang": "en",
+     "published": "2026-12-24T12:22:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 374,
+   "first_seen": "2026-12-24T09:08:02+00:00",
+   "last_seen": "2026-12-24T09:08:02+00:00",
+   "headline": "(有片) 粉嶺充電站電動車起火街頭濃煙密布途人走避- 香港",
+   "headline_orig": "(有片) 粉嶺充電站電動車起火街頭濃煙密布途人走避- 香港",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Hong Kong",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "(有片) 粉嶺充電站電動車起火街頭濃煙密布途人走避- 香港",
+     "title_en": "(有片) 粉嶺充電站電動車起火街頭濃煙密布途人走避- 香港",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15SW5VYWdPMHh2Rlk4T1pER3Z1Q1BZX2x3Z09jLXltUGlGemFVbFdEbUs2dzJ3bEM0OV95N0VfRDhMblNxRzdVRTVleHQ5RmxBQnd5bU5wZFhwLWNTT295NFdIa0cyazI4UEVrSUIzZWVyN2FpOFBz?oc=5",
+     "outlet": "香港文匯報",
+     "lang": "zh",
+     "published": "2026-12-24T09:08:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 376,
+   "first_seen": "2026-12-24T09:04:20+00:00",
+   "last_seen": "2026-12-24T09:44:33+00:00",
+   "headline": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+   "headline_orig": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "粉嶺電動車充電站起火冒濃煙 消防開喉救熄查原因",
+     "title_en": "粉嶺電動車充電站起火冒濃煙 消防開喉救熄查原因",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY0Jma2lZd0tPY01DdVU1NThsWnB0ZG00VjBBSU5jalRIT2xMM25qMHpLNlUtdTVKTkxWYnhSRGlLUDJVLXl5MkZ2aVBjX2o1eVQzSGxMaHJmVEpkQlpNZy10bDVpankyM3I2SVdoX2l6aTk4MDJaNzFRTzlIVGRPWnRLYlZHMWhHU3hV?oc=5",
+     "outlet": "on.cc東網",
+     "lang": "zh",
+     "published": "2026-12-24T09:04:20+00:00"
+    },
+    {
+     "title": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+     "title_en": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+     "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQbmwtSzdqTjljU0tzMDNRVWRTbi1TbE0wMGVDTnpGNXVheGtUbllJRWpSQnkydTd3TTNzd0xyMFBEeE1WZ2ZKUW9lMkdWTUJhbFJOdFJSemtPbm0yeDJqWmhmRFNXWHRJSmdvZjJWdVZRTmttQjRBSEZ0a2VoVm5OZDdEOFNBVjFNeFl5bFNlVW9oMTl3WDlOaUFkUmRjZUpYTTZheS05UEY1MWxGR1NuZVZUSlhMWmpvd0ptMzdqV256MUN1REFkSW82aHpyRVdkUmExakdmdWxvRkZZRGt1TFZ5WGRWOTlWdkxJdVN1dUhHMzlzOTBkOXlTaVkwVkZaUXdyUTk4OVhBcGRkS1N3aHFwV0xUOGRKZ2h0Y19lNXU3UlZZZzZ0ZFZlZ0hXWU5EbGxidE1lakpnSDJwNTlCdHdFaEhpaWpOYkpLT2ZTdVpVc00zVFhrMW4yRldRME42enlqNTIxaUw5dUpNRVl6QjJkS3FKdXZQb282bmk4VG8xcjNjMU9YQ0ZVdUlVR2ZpYkp1NzVGTGFwd016WmlOOGliSmNEZGV0bDQwR2ZkQVFGRTI4azF0SFVKVFo0c3U2NFIwanBKWEpMLWljb0x0dC1wZE9kUExYQ284WUdia2tTZm13Y19xRGFqRnB5S3VlaGo5Z1VQeDlVS0hzLXljd3BHOTF1Q3NibHlxelBR?oc=5",
+     "outlet": "全民新聞",
+     "lang": "zh",
+     "published": "2026-12-24T09:44:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": 366,
+   "first_seen": "2026-12-24T08:41:32+00:00",
+   "last_seen": "2026-12-24T08:41:32+00:00",
+   "headline": "Fire breaks out at Hong Kong electric vehicle charging station, no injuries reported",
+   "headline_orig": "Fire breaks out at Hong Kong electric vehicle charging station, no injuries reported",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Hong Kong",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Fire breaks out at Hong Kong electric vehicle charging station, no injuries reported",
+     "title_en": "Fire breaks out at Hong Kong electric vehicle charging station, no injuries reported",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVFZhUF9pYk52UTJaUEwxTFphdkVMYU1EdGh3MXowd0N1SGJnY0h0ZjdtQlZpOHhFeXFsU2RrTXNCLVQycjlidnZtMUhEd0JvY0ZmcFlLaG9BNXl1TkxnZUEwRVBaSWttYnllUFVqLVAxUlU4VktLQktnanpvVjhpaFhyRFZUTy1reFNoRW1mdlpiNWNLdngwMlhvajJWMzNm?oc=5",
+     "outlet": "China Labour Bulletin",
+     "lang": "en",
+     "published": "2026-12-24T08:41:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": 375,
+   "first_seen": "2026-12-24T08:41:32+00:00",
+   "last_seen": "2026-12-24T08:55:59+00:00",
+   "headline": "粉嶺電動車充電期間起火",
+   "headline_orig": "粉嶺電動車充電期間起火",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "電動車充電站起火無人傷",
+     "title_en": "電動車充電站起火無人傷",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUVVsVmZhMlNqRnUyWmNjaHVQSURwOE03RHlqSFZsZ2dzc0pWWHc0MmVLVTJLeFc5djhJRkY1VUxlaEwxOFhvSzRyRHN2c0pIbi1SQXFWUU1sNHhYbjRqOW8yZ0pZQ1JNX3NvdlN2aU1yYVZUcVoxdDBlR2NheEhzaC1pRW51ZDhPOTM0a1hLTjBySzhkZzhlR1pmZk80bXNyVE5CZjFkNXN1bzJ0WHJoLW9RLXN6STFEM2x6cTBzSlhyRENmN0xBZjJUM3h3cFFFYV91ZnIzV1NHeVlWU1hPRUlB?oc=5",
+     "outlet": "metrohk.com.hk",
+     "lang": "zh",
+     "published": "2026-12-24T08:41:32+00:00"
+    },
+    {
+     "title": "粉嶺電動車充電期間起火",
+     "title_en": "粉嶺電動車充電期間起火",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPS0I2M3Y1T0c4Wk1lUmt5R0d4RWJfSmZpaGdfYUlLQWRCOFhHYjFudVhFOTBxZmtsc3hfdVRoNlQxYjFQSFY2V1Ixb0dicmg4NVJ3d2NreHVXWW5sLXVpdGwtaXJYYUxRbU81bVR3bFhRSGZLdUNtaVk5Tnd1aDAtR2Z3ZEQyWlBGelhvZUJqcFFiSjhXUFRVdjBuQVhtdXpUTmlKRURfYnJTSTVfSUtsYU9nNm1YVmxRMTAxTW5MeEtjVFl2YWV1SjNxSzBQYXNZSjRPMFQxT1NRbVE5ODhfd3JoTWR0dWFidFcwNElDeDBzVkdOZTR2amRYWQ?oc=5",
+     "outlet": "i-CABLE",
+     "lang": "zh",
+     "published": "2026-12-24T08:55:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": 377,
+   "first_seen": "2026-12-24T07:36:38+00:00",
+   "last_seen": "2026-12-24T07:36:38+00:00",
+   "headline": "공영주차장 전기차 화재, AI가 감지한다",
+   "headline_orig": "공영주차장 전기차 화재, AI가 감지한다",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "fire while parked",
+   "types": [
+    "fire while parked"
+   ],
+   "make": "",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "공영주차장 전기차 화재, AI가 감지한다",
+     "title_en": "공영주차장 전기차 화재, AI가 감지한다",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZVEFma09NdFpOMmxNYzhaZ0dUM3l6UXc0M29xdHVjSHFIRk9oczlqUjhZa2FhSGdTOEt6YW5aQThrQkd5Q3BhRmtRX0lfQkhUNk1rQVI5bVU2UFZ6R1E?oc=5",
+     "outlet": "시흥타임즈",
+     "lang": "ko",
+     "published": "2026-12-24T07:36:38+00:00"
+    }
+   ]
+  },
   {
    "id": 356,
    "first_seen": "2026-12-24T05:14:23+00:00",
@@ -27,6 +211,34 @@
      "outlet": "edhat",
      "lang": "en",
      "published": "2026-12-24T05:14:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": 367,
+   "first_seen": "2026-12-24T03:30:00+00:00",
+   "last_seen": "2026-12-24T03:30:00+00:00",
+   "headline": "Tesla driver struck two firefighters while fleeing crash, North Vancouver RCMP say",
+   "headline_orig": "Tesla driver struck two firefighters while fleeing crash, North Vancouver RCMP say",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Canada",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla driver struck two firefighters while fleeing crash, North Vancouver RCMP say",
+     "title_en": "Tesla driver struck two firefighters while fleeing crash, North Vancouver RCMP say",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcHlTaHRmOXU2SGVHQ1lZNGhnd0RxSTNWelBhbWdJMjdpTGhVS3ZyMTdzNHRTdFI4a05LMFI3VHV4ZDdTSEJrQjdWaFFONERjNGdwc29GdldiM2IzSzB6cDVKVm9aOEVRR3dsSnNpMEpXNFZHVmhDT1V0OE1ROVd0eHRGSl9uVU84TFBZYmw0cy1kQUhxNThXVjV0ZVdqeTUtTTJRLVJpWHNuc0lzQ1BqTHVnOU9OeVlaTE1Kb3Y2RWlOZw?oc=5",
+     "outlet": "North Shore News",
+     "lang": "en",
+     "published": "2026-12-24T03:30:00+00:00"
     }
    ]
   },
@@ -359,7 +571,7 @@
    "model": "",
    "country": "Mexico",
    "suppression": [],
-   "n_reports": 4,
+   "n_reports": 5,
    "sources": [
     {
      "title": "Un accident de la route s'est produit à Boryspil : un passager d'une Tesla a été hospitalisé après une collision avec une Denza N7.",
@@ -391,6 +603,14 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcl8xX2Yzam5Wd2tWUmVMcFNZWUZXTXFFVUpVT2NmZGZjZ0VFT2JTdUhSSXdwVTlES3NlQlBVODVJT1NSXzBNaDNCMUd6TVFtVzhyVHlKeTZEbXpmV2tQZDZDUmg0N3o5OWQwSHFJdlJfN1lXdzY5ZU5RUzd4MUcwbWNjaTVidVN0QTQ3bUM2RHBDbmc0c2ZKaUR6ckdydlE1NGszbVQ3SzdqcW9t?oc=5",
      "outlet": "Kyiv1",
      "lang": "pt",
+     "published": "2026-12-23T13:30:22+00:00"
+    },
+    {
+     "title": "Kecelakaan lalu lintas terjadi di Boryspil: seorang penumpang Tesla dilarikan ke rumah sakit setelah bertabrakan dengan Denza N7.",
+     "title_en": "Kecelakaan lalu lintas terjadi di Boryspil: seorang penumpang Tesla dilarikan ke rumah sakit setelah bertabrakan dengan Denza N7.",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1h4ZGVSd0c0NlJwM2g4b1lTdlJPNXFjUENTRHdFdXBYWVdFR3N0TkhwMENKbHd5Z0g5b3JiOFBSNWFVdmllZ0hnLUdKZjV6bjBHMlkxZ21mdTFrVnFGNnpoaUZoaXdBMlAwWXhIQmxESlRyWktIS2pvTnV5ZFR6a3U3b1JLYjJqMm5rYWVqRGdSMi1MUi1KakNYN2FDZjJRaU9Hb2lmdGVMVzNw?oc=5",
+     "outlet": "Kyiv1",
+     "lang": "id",
      "published": "2026-12-23T13:30:22+00:00"
     }
    ]
@@ -456,6 +676,34 @@
      "outlet": "autobild.jp",
      "lang": "ja",
      "published": "2026-12-23T11:43:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": 373,
+   "first_seen": "2026-12-23T10:47:48+00:00",
+   "last_seen": "2026-12-23T10:47:48+00:00",
+   "headline": "BYD, il rogo in Spagna riapre il dibattito sulla sicurezza di ibride ed elettriche",
+   "headline_orig": "BYD, il rogo in Spagna riapre il dibattito sulla sicurezza di ibride ed elettriche",
+   "lang": "it",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Italy",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BYD, il rogo in Spagna riapre il dibattito sulla sicurezza di ibride ed elettriche",
+     "title_en": "BYD, il rogo in Spagna riapre il dibattito sulla sicurezza di ibride ed elettriche",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0xPUk1UM1dULXNyLUxoaTI5NVBSenhPT3ZnUmhmOWpoS3kzNS1qdlJ6dHlKSTVkc05qZEJTbjhWVW5VZWZwS1RoLUN4YlZhaWxqUk1YVmpQYW92Qi12elA4dEQ0Vml3WmF4TDAyNkpsNmYwWGlUSDhGek50bDFRUFlYWQ?oc=5",
+     "outlet": "HDmotori",
+     "lang": "it",
+     "published": "2026-12-23T10:47:48+00:00"
     }
    ]
   },
@@ -2127,7 +2375,7 @@
   {
    "id": 264,
    "first_seen": "2026-12-21T19:10:31+00:00",
-   "last_seen": "2026-12-23T19:55:00+00:00",
+   "last_seen": "2026-12-24T06:52:29+00:00",
    "headline": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "headline_orig": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "lang": "en",
@@ -2140,7 +2388,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 39,
+   "n_reports": 40,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -2453,6 +2701,14 @@
      "outlet": "TechSpot",
      "lang": "en",
      "published": "2026-12-23T19:55:00+00:00"
+    },
+    {
+     "title": "Tesla Driver Killed in Crash Involving Two Semi-Trucks on Interstate 5 in San Joaquin County",
+     "title_en": "Tesla Driver Killed in Crash Involving Two Semi-Trucks on Interstate 5 in San Joaquin County",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2JLdTBjOEUydFRRVHN4N1ppbGNRWE1TSWFwTkxiTDF0Y2lPQVJ3R3VrVHRsU203SEZfLThERHU5UUJZOU40UTlQVWlNX2w4ZzFwSjNZb3pSb2tMUmp3NVFiajZFa01MVTAxOXFEU3ZFWnhydWVNa0ppQU5GWVNpZndBN3hNa2dmRkFwYTlVMXRCb2tnQU9pbFR3a1JVZnpJbzNrcVVCSDRQYlNGdTRNM0s4QkVQYjlwVDgxbjh0UUw2LVJ3cHRNWE1ubTlZVlZrc0dGNFpR?oc=5",
+     "outlet": "sacramentoinjuryattorneysblog.com",
+     "lang": "en",
+     "published": "2026-12-24T06:52:29+00:00"
     }
    ]
   },
@@ -2481,6 +2737,34 @@
      "outlet": "Motor.es",
      "lang": "es",
      "published": "2026-12-21T19:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 372,
+   "first_seen": "2026-12-21T17:39:31+00:00",
+   "last_seen": "2026-12-21T17:39:31+00:00",
+   "headline": "Gijón : 255 voitures BYD en flammes après la tempête Diane",
+   "headline_orig": "Gijón : 255 voitures BYD en flammes après la tempête Diane",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Gijón : 255 voitures BYD en flammes après la tempête Diane",
+     "title_en": "Gijón : 255 voitures BYD en flammes après la tempête Diane",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRTZGdGo2aWp6TUFpTGU1eTN0QzlReXVOM0tiWU04Mjl1WldZdnozTFJ5cFpmTDlFcDEwVklZMzlRcFlFaHRVV0cwd3lBc3d4TDJxbmpWQVVKQXNxSlZacFlzY0QzWUk3T2ZuQlZhc1dJRU1jMTljaThwYU03RlVYcVRTNEV4RWFsOVc3TXcyQkhXOVZvU1ZKRzhIc0JFVUVkMElvY0N1VEFkUEhyR0Y0?oc=5",
+     "outlet": "20 Minuten",
+     "lang": "fr",
+     "published": "2026-12-21T17:39:31+00:00"
     }
    ]
   },
@@ -3971,7 +4255,7 @@
    "model": "",
    "country": "Indonesia",
    "suppression": [],
-   "n_reports": 13,
+   "n_reports": 14,
    "sources": [
     {
      "title": "255 Mobil BYD Terbakar di Spanyol Usai Dihantam Ombak 12 Meter",
@@ -4060,6 +4344,14 @@
      "outlet": "TribunWow.com",
      "lang": "id",
      "published": "2026-12-22T06:28:40+00:00"
+    },
+    {
+     "title": "Dihantam Ombak 12 Meter, Ratusan Mobil BYD di Spanyol Rusak dan Terbakar",
+     "title_en": "Dihantam Ombak 12 Meter, Ratusan Mobil BYD di Spanyol Rusak dan Terbakar",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ2lpcndfZXV4a0N6aFUzdGNGc2RLNWV6ZXhVbXZod1hDZlM0dnhDY3Z5X2VUNzdwTi0zNTRfMEtYSXV4X3IzY1pobnQ0ZlFTZHNiWk5IZmFaTjJlOVdIWU93MHAyVldyU01uQ3pSSmplNnRITGlwNThWUWpVSHJ6NEc4WjFLeWpfb0tmcWRrVlNaRnF6WjZrWDNlVS1uQ3Nza1E?oc=5",
+     "outlet": "Berita11.com",
+     "lang": "id",
+     "published": "2026-12-22T07:10:34+00:00"
     },
     {
      "title": "Diterjang Badai di Pelabuhan, Kok Bisa Ratusan Mobil BYD Terbakar?",
@@ -10038,7 +10330,7 @@
   {
    "id": 26,
    "first_seen": "2026-12-11T22:25:00+00:00",
-   "last_seen": "2026-12-23T23:48:24+00:00",
+   "last_seen": "2026-12-24T12:01:10+00:00",
    "headline": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
    "headline_orig": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
    "lang": "en",
@@ -10054,7 +10346,7 @@
    "model": "Model 3",
    "country": "United States",
    "suppression": [],
-   "n_reports": 61,
+   "n_reports": 64,
    "sources": [
     {
      "title": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
@@ -10543,6 +10835,30 @@
      "outlet": "tippinsights",
      "lang": "en",
      "published": "2026-12-23T23:48:24+00:00"
+    },
+    {
+     "title": "Tesla Sued Over Autopilot Crash That Killed Pakistani-Origin Doctor in US",
+     "title_en": "Tesla Sued Over Autopilot Crash That Killed Pakistani-Origin Doctor in US",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPajJLUjJkQnFrcTg5aDNsUW1zMkxfY3A2N1c2ODctNEJ4Q3dDY1I4T0xYbWFzOVkyMDZwa3dJVlZYRTBtM3JrNjNzVHJObFRxaldQSDYxZkcwMUR0N2Jwa2dWUHpGZzR3Qm1BemVHMnpXbFJwS1hqLTZGVjVPT1pvRTdsRFpWajRpOVJSOTZEdU54ZVRlZVBqQzZlR1dUY2pHTUpuUWM3SjBydGk5MWfSAbMBQVVfeXFMUGdHSVNlQ19WUnVtQzJvbzdsVU84aENldGRORE1CSHA4T0Iyc1N4VDVZZHl6dGRCZlVqaFV3aWJiR2pEZXRZUGxZTE5meU80Q0xzTXRMRFU2SmRxY3c0ekZiZEh2emM4cmNxSS0wYWJya3J5aXYxaU16YmNJazFMeHFjZnZ6X1I4ZEx0aHIybkFpRmRZbXBzbEhCRHRhUFBlTU1wOVoxZ3VOaHRKclRvZ0pUTzA?oc=5",
+     "outlet": "ProPakistani",
+     "lang": "en",
+     "published": "2026-12-24T07:55:29+00:00"
+    },
+    {
+     "title": "Tesla (TSLA) Faces Autopilot Lawsuit Over Fatal 2025 Crash",
+     "title_en": "Tesla (TSLA) Faces Autopilot Lawsuit Over Fatal 2025 Crash",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV1gzYWhUOXJqYnliUnRsQjZQdGRyZGt3TUxweTA2a0VrLUdPS3ZZUzB3Zkd1Yk9ObXVhbmhvV2JYWmZzSWktdWlkRERVeEtMLV91eU1yZ0pDbDdmV2RnLUVVdFNSdGVQamN2SzBlMjZxX1FXWFhNOE5lbUZNdEpNMnk3X1RjUTlnNEZ2cnpR?oc=5",
+     "outlet": "Gotrade",
+     "lang": "en",
+     "published": "2026-12-24T10:00:00+00:00"
+    },
+    {
+     "title": "Pakistani-American Doctor Syed Imam Killed in Tesla Autopilot Crash; Wife Sues Company",
+     "title_en": "Pakistani-American Doctor Syed Imam Killed in Tesla Autopilot Crash; Wife Sues Company",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWDBEWjFINm10ZGRQLVMtRnNESFkyajhOb1NVTmY5U2dhVlVGZEk4Zm03OGxzNktSS09Cb2VNZTBrUTFxVnVzeTlUQXlkYlE3MmRobmVvNVpNWVJYYTNvTTVIVHlHek5uWHlSZEJlV2JsTEwwcFBHbUNINDMzVXRQeUIzWGJhekRTMXR5bHd1NHBMaDQ?oc=5",
+     "outlet": "UrduPoint",
+     "lang": "en",
+     "published": "2026-12-24T12:01:10+00:00"
     }
    ]
   },
