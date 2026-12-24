@@ -1,7 +1,64 @@
 {
- "generated": "2026-12-24T13:15:49+00:00",
- "count": 251,
+ "generated": "2026-12-24T19:06:16+00:00",
+ "count": 255,
  "incidents": [
+  {
+   "id": 380,
+   "first_seen": "2026-12-24T18:14:00+00:00",
+   "last_seen": "2026-12-24T18:14:00+00:00",
+   "headline": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+   "headline_orig": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "Jaguar",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+     "title_en": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mYjZJUENHbGlKVmk2UExwQ1Y2dU1vaHhsTUlGdkE4MHJGbHRuVVEySUJ1aHBxZXFCaldlTm9KQ1VMcC00a1RkekY0REFLNVNKNW1TcEljWXF0OWNQS0FoMUc0cm9kcDVFU3c?oc=5",
+     "outlet": "cwibc.co.id",
+     "lang": "en",
+     "published": "2026-12-24T18:14:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 379,
+   "first_seen": "2026-12-24T15:51:00+00:00",
+   "last_seen": "2026-12-24T15:51:00+00:00",
+   "headline": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
+   "headline_orig": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)",
+    "follow-up: lawsuit/legal"
+   ],
+   "make": "Mercedes-Benz",
+   "model": "EQB",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
+     "title_en": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2VXZnBBdFAtUldnQ2l3NmptSHVFbE9qcWZ2M1VLSHZuUGRDdkg2QzZNZE1OaS1KTFpCWTNfZFB3MzRCUUZHNHQ1eFlybmtEZTZKbDRIaEhTYllwZVJSNFRuaDk1RVVjaUNmdTNGcG56VzFkN2hDQ1ptcF9kdUdWNUZxNXZ2czl2TjJndw?oc=5",
+     "outlet": "Drive Tesla Canada",
+     "lang": "en",
+     "published": "2026-12-24T15:51:00+00:00"
+    }
+   ]
+  },
   {
    "id": 368,
    "first_seen": "2026-12-24T12:22:24+00:00",
@@ -27,6 +84,62 @@
      "outlet": "Asianet Newsable",
      "lang": "en",
      "published": "2026-12-24T12:22:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 383,
+   "first_seen": "2026-12-24T10:25:22+00:00",
+   "last_seen": "2026-12-24T10:25:22+00:00",
+   "headline": "웨이모, 정밀 사고 데이터로 안전성 입증…테슬라 방식과 차별화 선언",
+   "headline_orig": "웨이모, 정밀 사고 데이터로 안전성 입증…테슬라 방식과 차별화 선언",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "웨이모, 정밀 사고 데이터로 안전성 입증…테슬라 방식과 차별화 선언",
+     "title_en": "웨이모, 정밀 사고 데이터로 안전성 입증…테슬라 방식과 차별화 선언",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQXBzb3ZGTEY2Q0tyanlZeS1VWmpYdUJHV2phNjVrd3Y5TUhiWERBUkdkM1o1UmpTWE9EMHkyV3ZUdTlRS050dy1zRGQ1SW5JQWZZRk41Q2lNTzd1ek1kZXNxMkV5ZFQxZHhwZjVyV1pfcWxLUzZfVm9kX2czVzJLbmJWekdCWkxyVUJ2dnZDZ3EzRnZIZFlMVDU3TXFGX0JEQ2JVeVplMzR2UXR1NFk1bXMxWS1NVUpzYTdFWmwwMjBRV1NYcXdPMTZmUVAxS1k1b3k4MzZZT09Gb0ZkclcyaVMxOA?oc=5",
+     "outlet": "다나와 자동차",
+     "lang": "ko",
+     "published": "2026-12-24T10:25:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": 382,
+   "first_seen": "2026-12-24T09:16:00+00:00",
+   "last_seen": "2026-12-24T09:16:00+00:00",
+   "headline": "上汽大通電動車墜落起火 運輸署提醒的士車隊留意MIFA 7",
+   "headline_orig": "上汽大通電動車墜落起火 運輸署提醒的士車隊留意MIFA 7",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "上汽大通電動車墜落起火 運輸署提醒的士車隊留意MIFA 7",
+     "title_en": "上汽大通電動車墜落起火 運輸署提醒的士車隊留意MIFA 7",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WbXEtcGxwLTBrZmZnMmxiYUZtUGNkZ21hNGJCTVRibU9MRWtJMlM0VEtNTTY1UU8xVnJwTUhyVmp6R21NZDBPZ2lhTzY4cXVGb1pCS05CS2FIQkpvMFhGMHdfekJvSUZtajVHa0psOEpUaTRlV1NBc0Y0VQ?oc=5",
+     "outlet": "香港商报",
+     "lang": "zh",
+     "published": "2026-12-24T09:16:00+00:00"
     }
    ]
   },
@@ -365,7 +478,7 @@
   {
    "id": 338,
    "first_seen": "2026-12-23T18:14:45+00:00",
-   "last_seen": "2026-12-23T18:14:45+00:00",
+   "last_seen": "2026-12-24T12:44:29+00:00",
    "headline": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
    "headline_orig": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
    "lang": "en",
@@ -379,7 +492,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
@@ -388,6 +501,14 @@
      "outlet": "The American Bazaar",
      "lang": "en",
      "published": "2026-12-23T18:14:45+00:00"
+    },
+    {
+     "title": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
+     "title_en": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0xzWGN0c1lxTG4yMmhNb3ZmbXByazBTcFNKbnhnS0ZlWnRXa1JLUVRlQ3NmMWFMZU14NTJmRFlsZk5WMkNhNF90dUpCMFM0NndwOU1xTkZhVXNLYkIyaFdRNW4zSVdHb0lrS0ZGLWF6QmRaRmoxWG9qUDBBa0JPa3RxRkNva2JSZHp6elJJVmJFVXJIZGtJSHBCdGl3UF9vMnpSODAzMlp4WDhvYW9qN0N2UExVOFRIc0E?oc=5",
+     "outlet": "CTV News",
+     "lang": "en",
+     "published": "2026-12-24T12:44:29+00:00"
     }
    ]
   },
@@ -2388,7 +2509,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 40,
+   "n_reports": 41,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -2701,6 +2822,14 @@
      "outlet": "TechSpot",
      "lang": "en",
      "published": "2026-12-23T19:55:00+00:00"
+    },
+    {
+     "title": "Illinois family sues Tesla over deadly crash",
+     "title_en": "Illinois family sues Tesla over deadly crash",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWSWp5UmoxeWNHNkk2a1dhNmNtMENhNi1pTUUxZElXUWZaX3pNQ0ZfUEg1UXlFRXVkdkxLOXpJTEtpR1VYa2Jaa1piX1JKWlh5akJBTUlaSUc3el85b0lHZWJHRE1oaFM0RDhGUjJsX3c3TW9YMzVj0gF8QVVfeXFMTnpINzREZmZXYU92ZzRzd0xTdktyYWVHV2loNDhTU3Y1dnkzd2ZiMmVRNUFZR092QThzYmpWZzNzWVQyT0tmRk9qdTlBZE5CRHhNdXV3NDZaQ0JiM2ZnaTUwY1l5bjVUWG9RZFo1SUF1eXZ1cDVxTHhTUjZNcQ?oc=5",
+     "outlet": "WGN-TV",
+     "lang": "en",
+     "published": "2026-12-24T01:50:18+00:00"
     },
     {
      "title": "Tesla Driver Killed in Crash Involving Two Semi-Trucks on Interstate 5 in San Joaquin County",
