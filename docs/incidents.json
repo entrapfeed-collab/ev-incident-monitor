@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-24T19:06:16+00:00",
+ "generated": "2026-12-25T01:26:10+00:00",
  "count": 255,
  "incidents": [
   {
-   "id": 380,
-   "first_seen": "2026-12-24T18:14:00+00:00",
-   "last_seen": "2026-12-24T18:14:00+00:00",
-   "headline": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
-   "headline_orig": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
-   "lang": "en",
+   "id": 386,
+   "first_seen": "2026-12-24T20:59:00+00:00",
+   "last_seen": "2026-12-24T20:59:00+00:00",
+   "headline": "Capacete se solta após batida violenta entre moto e BYD e motociclista morre na hora na Rodovia do Xisto, em Araucária",
+   "headline_orig": "Capacete se solta após batida violenta entre moto e BYD e motociclista morre na hora na Rodovia do Xisto, em Araucária",
+   "lang": "pt",
    "category": "passenger EV",
-   "primary_type": "fire in structure/garage",
+   "primary_type": "crash (no fire reported)",
    "types": [
-    "fire in structure/garage"
+    "crash (no fire reported)"
    ],
-   "make": "Jaguar",
+   "make": "BYD",
    "model": "",
-   "country": "United States",
+   "country": "Brazil",
    "suppression": [],
    "n_reports": 1,
    "sources": [
     {
-     "title": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
-     "title_en": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mYjZJUENHbGlKVmk2UExwQ1Y2dU1vaHhsTUlGdkE4MHJGbHRuVVEySUJ1aHBxZXFCaldlTm9KQ1VMcC00a1RkekY0REFLNVNKNW1TcEljWXF0OWNQS0FoMUc0cm9kcDVFU3c?oc=5",
-     "outlet": "cwibc.co.id",
-     "lang": "en",
-     "published": "2026-12-24T18:14:00+00:00"
+     "title": "Capacete se solta após batida violenta entre moto e BYD e motociclista morre na hora na Rodovia do Xisto, em Araucária",
+     "title_en": "Capacete se solta após batida violenta entre moto e BYD e motociclista morre na hora na Rodovia do Xisto, em Araucária",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21DWG4zSjFCcXVDZ2JGQVBnd3ZlRENGN1Y0ZzloVVJGdDdBcnhmNnFNaGUzbWlveXdENUY3b1ZmWjlXVEtJNzFieGlMNjlaWnVpdHdYLW5QSGt6VmpHOEY3Y1VvYVR6aFREdE9qQzhQWENiSDVJX0dvekV3blM1M1ppYzE2MXhPY1hhVXA0Q1U5Z0hLS2hyeEVnNWtIOG4xSVkwU3lPaHVsbVgzMWJoaUxJc9IBuAFBVV95cUxNa3FqVzVGdU5jR1BRWWNBaTE2X0I5UnZaS1E5WndmcFE2OTFXUHNLZ0dXSmdTcnNfRVR3dDU0TEpwWGZIZzlmZi1BSXdsd1dIUHpvTE5HQUVPV3Mza1N3Yjd6QlBydEQwb3dTNl9YVWwyUzZ6cExZeF82dkRlY3B5cktqZmhzV2w0aGZXVGpoOFp6djQ0OGIwdnN4YndNaXhOSUd5b1l4amxnekVpTDBnTEE3WWt4Y29v?oc=5",
+     "outlet": "Banda B",
+     "lang": "pt",
+     "published": "2026-12-24T20:59:00+00:00"
     }
    ]
   },
@@ -174,7 +174,7 @@
   {
    "id": 376,
    "first_seen": "2026-12-24T09:04:20+00:00",
-   "last_seen": "2026-12-24T09:44:33+00:00",
+   "last_seen": "2026-12-24T23:14:33+00:00",
    "headline": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
    "headline_orig": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
    "lang": "zh",
@@ -187,7 +187,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "粉嶺電動車充電站起火冒濃煙 消防開喉救熄查原因",
@@ -204,6 +204,14 @@
      "outlet": "全民新聞",
      "lang": "zh",
      "published": "2026-12-24T09:44:33+00:00"
+    },
+    {
+     "title": "《全民新聞台》［港聞］粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+     "title_en": "《全民新聞台》［港聞］粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+     "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQbmwtSzdqTjljU0tzMDNRVWRTbi1TbE0wMGVDTnpGNXVheGtUbllJRWpSQnkydTd3TTNzd0xyMFBEeE1WZ2ZKUW9lMkdWTUJhbFJOdFJSemtPbm0yeDJqWmhmRFNXWHRJSmdvZjJWdVZRTmttQjRBSEZ0a2VoVm5OZDdEOFNBVjFNeFl5bFNlVW9oMTl3WDlOaUFkUmRjZUpYTTZheS05UEY1MWxGR1NuZVZUSlhMWmpvd0ptMzdqV256MUN1REFkSW82aHpyRVdkUmExakdmdWxvRkZZRGt1TFZ5WGRWOTlWdkxJdVN1dUhHMzlzOTBkOXlTaVkwVkZaUXdyUTk4OVhBcGRkS1N3aHFwV0xUOGRKZ2h0Y19lNXU3UlZZZzZ0ZFZlZ0hXWU5EbGxidE1lakpnSDJwNTlCdHdFaEhpaWpOYkpLT2ZTdVpVc00zVFhrMW4yRldRME42enlqNTIxaUw5dUpNRVl6QjJkS3FKdXZQb282bmk4VG8xcjNjMU9YQ0ZVdUlVR2ZpYkp1NzVGTGFwd016WmlOOGliSmNEZGV0bDQwR2ZkQVFGRTI4azF0SFVKVFo0c3U2NFIwanBKWEpMLWljb0x0dC1wZE9kUExYQ284WUdia2tTZm13Y19xRGFqRnB5S3VlaGo5Z1VQeDlVS0hzLXljd3BHOTF1Q3NibHlxelBR?oc=5",
+     "outlet": "全民新聞",
+     "lang": "zh",
+     "published": "2026-12-24T23:14:33+00:00"
     }
    ]
   },
@@ -2509,7 +2517,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 41,
+   "n_reports": 42,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -2542,6 +2550,14 @@
      "outlet": "TradingView",
      "lang": "fr",
      "published": "2026-12-22T18:08:00+00:00"
+    },
+    {
+     "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+     "title_en": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NzdrMER6OUxOSE03b3YyaEl5UGdxbUtkeDNpVndmM3cydUFUamd5TjhrMDRydUpZSXN4eHdxTXdvcmwtRnU0NzZHaTloZy1NUEpHcXBROHpBbFIxcnhzZGVxOVRMazQ1RW9qYzRuS1g?oc=5",
+     "outlet": "Bloomberg.com",
+     "lang": "en",
+     "published": "2026-12-22T19:00:00+00:00"
     },
     {
      "title": "La veuve d'un médecin de l'Illinois poursuit Tesla après un accident mortel en Autopilot avec un semi-remorque.",
@@ -5157,7 +5173,7 @@
   {
    "id": 159,
    "first_seen": "2026-12-19T06:00:00+00:00",
-   "last_seen": "2026-12-22T07:13:31+00:00",
+   "last_seen": "2026-12-24T18:14:00+00:00",
    "headline": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "headline_orig": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "lang": "en",
@@ -5165,13 +5181,14 @@
    "primary_type": "fire while charging",
    "types": [
     "fire while charging",
-    "fire (unspecified)"
+    "fire (unspecified)",
+    "fire in structure/garage"
    ],
    "make": "Jaguar",
    "model": "I-Pace",
    "country": "United States",
    "suppression": [],
-   "n_reports": 11,
+   "n_reports": 13,
    "sources": [
     {
      "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
@@ -5260,6 +5277,22 @@
      "outlet": "Vietnam.vn",
      "lang": "tr",
      "published": "2026-12-22T07:13:31+00:00"
+    },
+    {
+     "title": "Electric Jaguar explosion covers home in ‘molten car’",
+     "title_en": "Electric Jaguar explosion covers home in ‘molten car’",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNmFka0YwT0RaRS1NSnBXNnRLRVV0LUJ1a0w3T1YwZnBSQ2tNYTlycHdqVU5oZEdWMDhLUDdENE1mTF80M0NlSkV6YU5CeFQzX091V2V4a0tMMjJFN01FZWY0SUxCQV9tb0pFWFBDeGlvOWpLanp5ZlM1WTZwUzBLMlBEbmlvQQ?oc=5",
+     "outlet": "The Telegraph",
+     "lang": "en",
+     "published": "2026-12-24T16:55:00+00:00"
+    },
+    {
+     "title": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+     "title_en": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mYjZJUENHbGlKVmk2UExwQ1Y2dU1vaHhsTUlGdkE4MHJGbHRuVVEySUJ1aHBxZXFCaldlTm9KQ1VMcC00a1RkekY0REFLNVNKNW1TcEljWXF0OWNQS0FoMUc0cm9kcDVFU3c?oc=5",
+     "outlet": "cwibc.co.id",
+     "lang": "en",
+     "published": "2026-12-24T18:14:00+00:00"
     }
    ]
   },
@@ -10475,7 +10508,7 @@
    "model": "Model 3",
    "country": "United States",
    "suppression": [],
-   "n_reports": 64,
+   "n_reports": 66,
    "sources": [
     {
      "title": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
@@ -10918,6 +10951,14 @@
      "published": "2026-12-23T10:20:00+00:00"
     },
     {
+     "title": "Tesla faces new lawsuit following fatal Autopilot crash",
+     "title_en": "Tesla faces new lawsuit following fatal Autopilot crash",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT3VoUEtKcUozS2czSGNDMm8zR0xUZlF2SE9BVmp1VzN0RnlsOHdUbzRkZFBwNTZxTWRiR095NnA1UDRwdXpkZHdzSDA5bUYtcDNRcDBNS3NHV0N3ajJHcFFjcjVpZ0tQRjZ0TzVkX0huc1BLRzdoUnV1M3dwN09oZjhiZjBvVWpJdlRzSGJuc1dkaU5hOGxHNHNjOWw?oc=5",
+     "outlet": "IDNFinancials",
+     "lang": "en",
+     "published": "2026-12-23T10:20:00+00:00"
+    },
+    {
      "title": "[美특징주]테슬라, 오토파일럿 사망사고로 유족측 소송…개장전 '약보합'",
      "title_en": "[美특징주]테슬라, 오토파일럿 사망사고로 유족측 소송…개장전 '약보합'",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMl9uTkZPdVFNTThYN21IR2JUMlVpUlUyYXk3UjNKOFMyRmVka1k5UDlDYzZuclJrVzBMRXlPMGZ6aFV5dEhWRG9tRmlHVHhjNF80UlZvcXR2UTRhWUh4aElHdUd2U0xNRnFLTWp4QWt6SERRM0JBTnhIemVKNk9VYg?oc=5",
@@ -10948,6 +10989,14 @@
      "outlet": "Korea Times Chicago",
      "lang": "ko",
      "published": "2026-12-23T18:08:48+00:00"
+    },
+    {
+     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+     "title_en": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3fSAY8BQVVfeXFMUHNoTWp0VXBCT0V2cWNqeTVqRnNUZEZON3RHMjZEWl9henYwX21sSENuTVh4QmxqcV82OXhjaWM0OExWeV95SnZZamx3Vi11Rjk2a0pXeHNmMjBITUllUXU4OF8tLU1KQTVScFFOZjFXX29ubXd4Sk1iOUZnN3RBcDM0NmJ1VEdCV1BrVjBlWmc?oc=5",
+     "outlet": "The Hill",
+     "lang": "en",
+     "published": "2026-12-23T21:25:00+00:00"
     },
     {
      "title": "테슬라, 2025년 오토파일럿 사망 사고로 피소",
