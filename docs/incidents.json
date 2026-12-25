@@ -1,13 +1,41 @@
 {
- "generated": "2026-12-25T07:28:10+00:00",
- "count": 261,
+ "generated": "2026-12-25T13:08:19+00:00",
+ "count": 264,
  "incidents": [
   {
-   "id": 392,
-   "first_seen": "2026-12-25T06:53:56+00:00",
-   "last_seen": "2026-12-25T06:53:56+00:00",
-   "headline": "Elazığ'da elektrikli araç alev alev yandı",
-   "headline_orig": "Elazığ'da elektrikli araç alev alev yandı",
+   "id": 396,
+   "first_seen": "2026-12-25T11:30:51+00:00",
+   "last_seen": "2026-12-25T11:30:51+00:00",
+   "headline": "寧夏高速貨車起火 4大學生保住8新能源車 其中3人曾送校友奔喪",
+   "headline_orig": "寧夏高速貨車起火 4大學生保住8新能源車 其中3人曾送校友奔喪",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "寧夏高速貨車起火 4大學生保住8新能源車 其中3人曾送校友奔喪",
+     "title_en": "寧夏高速貨車起火 4大學生保住8新能源車 其中3人曾送校友奔喪",
+     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxNMnE2dVVndUU3Z2l3anlxQVdYVzloSHBNdWpkbGxNbTA2NEZvbDF3REYyLU0xOXZwTEpySHFncE9LVkEyYVRhQndvcUhsNkkyeUlrZ01ETXB2RFhGMjJnUFRxQkowUERfLS01elh0TkY0SkNLX1BWS1hZYWlCZ0JEOEdOYXphQUM1WkdVN0NXWlZkczMtTWJPaUFqVzR3b1ZmZjU0Q3ZOaHZXRHdTTjJaQVo1XzdpWFdCY2QyVVMwUTF1VTVJOVNwanZScjFTelUtLUhlckMyYkE1X0tFLXZSVEdQNm4wM3U3UmJfQ0FFWWktT19za1E0Mm56QXFiX2JfX3h2Rld6OG9tLXNCMzRyVXZ3NUxHanMteGFWeDdkanRKT2NVenc4bGdQbzZqSFFhWmFNSGJrMGZfLVdFYWwwRHdmdm5RV19NaUxBWEJFSHh0Yld2M1JoQTBSbzhqQ1hkOGktUnpEcGhrUU9oT3lMN09yOUVMT2JUWDZFTFlEaEVLU0JFMmxISGdGa2I5NEJoTkVmemxlcUlOYlU1UDQ5ODg4eHFyMFd4OWdHek95QnpGQXJF?oc=5",
+     "outlet": "香港01",
+     "lang": "zh",
+     "published": "2026-12-25T11:30:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 398,
+   "first_seen": "2026-12-25T07:32:43+00:00",
+   "last_seen": "2026-12-25T07:32:43+00:00",
+   "headline": "Elazığ Karakoçan'da evin bodrumundaki elektrikli otomobil yangınını itfaiye söndürdü",
+   "headline_orig": "Elazığ Karakoçan'da evin bodrumundaki elektrikli otomobil yangınını itfaiye söndürdü",
    "lang": "tr",
    "category": "passenger EV",
    "primary_type": "fire (unspecified)",
@@ -21,40 +49,48 @@
    "n_reports": 1,
    "sources": [
     {
+     "title": "Elazığ Karakoçan'da evin bodrumundaki elektrikli otomobil yangınını itfaiye söndürdü",
+     "title_en": "Elazığ Karakoçan'da evin bodrumundaki elektrikli otomobil yangınını itfaiye söndürdü",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMUVpd2FZa3pKbk13YkhxZ0NGUTV0SUJOanpabDJRYTBiU04zYTRvWThpU0dxNk5SNHp2S2Z1QUM4RWVEUG9tVFdkc0RKMk9yY0NHRlVPS3FDaWV2cDFOYW5mZlZ6YW9XRXl2eHctNUcyYi14bG04N09QZFFabF94d1VKVFNZTDdFSElvNEJOMzFQdEFURnRuQU9KSDkxcUVwNVdFTGRJeS0xbFd6SnZ1R0pSSHJvZzVFcC1veU9HUQ?oc=5",
+     "outlet": "https://www.gazeteburdur.com.tr/",
+     "lang": "tr",
+     "published": "2026-12-25T07:32:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": 392,
+   "first_seen": "2026-12-25T06:52:37+00:00",
+   "last_seen": "2026-12-25T06:53:56+00:00",
+   "headline": "Elazığ'da elektrikli araç alev alev yandı",
+   "headline_orig": "Elazığ'da elektrikli araç alev alev yandı",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Elazığ’da park halindeki elektrikli otomobil yandı",
+     "title_en": "Elazığ’da park halindeki elektrikli otomobil yandı",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkxKSzFjNEYwU1M5VW1fcnFySENlVGNINHZqbHNQZ2ZUa3VmMUgyRDhCTjFwQVFDVi1BdHJoN2l0Y1BRdnRKYTd1bnhJZVdjdUpuZFBYdlV2TlZCV0FRc0RycGhBcFpVUU5tZjRIaHhxTmU5Vk90U0dSWWE1eUR4VVpGR3VwOVVsZHRadzB3?oc=5",
+     "outlet": "Canlı Gaste",
+     "lang": "tr",
+     "published": "2026-12-25T06:52:37+00:00"
+    },
+    {
      "title": "Elazığ'da elektrikli araç alev alev yandı",
      "title_en": "Elazığ'da elektrikli araç alev alev yandı",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVmlUNmJPaTRuVWVKaFY4TnBRQkJpUEp1NlhBazY5VEdkUWRqaHZKMWt0NW1IQ1p6Z1U1VFlDVGl2cVpWUVFaTjIyZUZtV2kzTzZXV29udnNZRG52QmRCOHpzTWxTY252Qk5iSlZSLUdwRk84eGdUeEVKRHhHczVQajUwa9IBiAFBVV95cUxNSk1NbjJaX3FBREp3VkEtR1hqZ0xBZFZPWi13eTk2X3hiZ01GRHlnSS1VSTJSWDNiLXp5NHo0Sl9Bd1E5bjRYYXFQdm1sZGRJdlVDUVZpU1FabXZQbWNxejcwd0hZZTFYTnpxLUhNb0lyOU9hLVBSeDJtUFVtTnpTYWtlY3VHUHdn?oc=5",
      "outlet": "Son Dakika 23",
      "lang": "tr",
      "published": "2026-12-25T06:53:56+00:00"
-    }
-   ]
-  },
-  {
-   "id": 390,
-   "first_seen": "2026-12-25T01:28:59+00:00",
-   "last_seen": "2026-12-25T01:28:59+00:00",
-   "headline": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
-   "headline_orig": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
-     "title_en": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUUw5eE5NaVZZZDRTa2ctX25Ha24telZQbkJTOXBNWHQ3NExFaS05RHlBczJEaHgtVEtrZERCUVRfY2RFU3BpZ2tBMGdTTDhkS19Gd2ZLNEs2UzFtR2thZXZNQW1BLXZfWDUwalplbmxLMkpPcVZiWjlJd28xM0c4N0xHLVM2SGItcWRCNmRMNVJRYUtRMzU2ZDFpRXN2b21CM1RVblBXS3V3NWs?oc=5",
-     "outlet": "Carrazco Law",
-     "lang": "en",
-     "published": "2026-12-25T01:28:59+00:00"
     }
    ]
   },
@@ -83,6 +119,70 @@
      "outlet": "Banda B",
      "lang": "pt",
      "published": "2026-12-24T20:59:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 390,
+   "first_seen": "2026-12-24T20:56:58+00:00",
+   "last_seen": "2026-12-25T01:28:59+00:00",
+   "headline": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
+   "headline_orig": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Tesla driver killed in gruesome dual big-rig crash on I-5 near Stockton identified",
+     "title_en": "Tesla driver killed in gruesome dual big-rig crash on I-5 near Stockton identified",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVZORjVTSjZtVkdObjVlbkE2V0NscE0zQnBJMHJXLWttMHc1VEtBX0VfR2lpSmpIWW9zS2FucHBDZHVIVHYzZUxVX3JMNXBmRkJGSmhwVy1sN2t0aUlaVWIwWExlcTNxUUViQndYY3Ezck9OR0ZGNURLUmdjb1QxV3hXMkFQV0JsRURXV0ZuNTVFU3A5d0daU0NZNERHNTBZS0lCOW9PR2J3c2RGQ3NpZzlZMmpBQkowWnhDRjlpMDV1X2hvLVE?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-24T20:56:58+00:00"
+    },
+    {
+     "title": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
+     "title_en": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUUw5eE5NaVZZZDRTa2ctX25Ha24telZQbkJTOXBNWHQ3NExFaS05RHlBczJEaHgtVEtrZERCUVRfY2RFU3BpZ2tBMGdTTDhkS19Gd2ZLNEs2UzFtR2thZXZNQW1BLXZfWDUwalplbmxLMkpPcVZiWjlJd28xM0c4N0xHLVM2SGItcWRCNmRMNVJRYUtRMzU2ZDFpRXN2b21CM1RVblBXS3V3NWs?oc=5",
+     "outlet": "Carrazco Law",
+     "lang": "en",
+     "published": "2026-12-25T01:28:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": 395,
+   "first_seen": "2026-12-24T16:45:39+00:00",
+   "last_seen": "2026-12-24T16:45:39+00:00",
+   "headline": "Hit-and-run crash involving Tesla at Williamsburg and Sproul, Broomall PA",
+   "headline_orig": "Hit-and-run crash involving Tesla at Williamsburg and Sproul, Broomall PA",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Canada",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Hit-and-run crash involving Tesla at Williamsburg and Sproul, Broomall PA",
+     "title_en": "Hit-and-run crash involving Tesla at Williamsburg and Sproul, Broomall PA",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZFFpVWRDeHVDcnE1S095TUZLRDJQc0loTTE5SFpUbmcySmFfRnZVT3RGMmF2UGxzOE9IT0xCVEdsUUI4aXVMNkpjZlF1dEdNUl9OQXBKYWFJR05GWHlrOVBCWTl5SDJUTkhSbE5hcVRkWHpwY3UzZUVmbWxMYWRFWGdzWXJKWEFsaWpmWnhnM09ITzlxNm9CMXFPc0pNWUdndnJOaHIzQjRfTFpMT3AzczhpNjZRbHVUdFpxNFdjZUgyaVdmNHVPUA?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-24T16:45:39+00:00"
     }
    ]
   },
@@ -2687,7 +2787,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 42,
+   "n_reports": 43,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -3000,6 +3100,14 @@
      "outlet": "WEEK | 25 News Now",
      "lang": "en",
      "published": "2026-12-23T12:12:00+00:00"
+    },
+    {
+     "title": "Tesla sued over fatal 2025 autopilot crash after allegedly spotting semi-truck",
+     "title_en": "Tesla sued over fatal 2025 autopilot crash after allegedly spotting semi-truck",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUxZbDFxTjdWU2dPY1duRjFYY1gxMEtWcW9INmJMZUM5aEdTdDdDQU9YNndnM2poZmVqbGVSampIN1JRZHdnOGgtWFdsRm80STZSYXhjSkFsNTZHSElqVlBzeGZxX0FCX1ZwR0ozVzlBaWpKbUlTTXdLclBOd29HTmhLU3BNd1FJMHEyOW9QRjlnb0NnUzBuanVPdjVWU0lSWTluUWFPRmhpVmtJWjlhb1haY2hIeEtnMENtbNIBuAFBVV95cUxNdTd3Rzc5UXVlTE9ITGtyeHUyS1BKdUd4amdtZi15SVdWLWRTVFdPX3BRdFk4YWp6Nzc1NmdvSzRGLTJ2U3I3ejZRUWd2M2w2aFM2X3ZVN3FCUjYxSUYtZVJKaWJHbDNMRzF3WkpEbjgyWUY1U052NWdwVmpRU1AtTFcyWnBWXzB6d2F6a0ZsYzZpWThSbE9sQmhmcWhEYlNCc0x1NEpOSEhvc2sxVjBQUVNnMFVEU3pI?oc=5",
+     "outlet": "The News International",
+     "lang": "en",
+     "published": "2026-12-23T17:13:00+00:00"
     },
     {
      "title": "Tesla sued over fatal Autopilot crash with a crossing semi truck",
@@ -8479,7 +8587,7 @@
   {
    "id": 90,
    "first_seen": "2026-12-15T04:00:00+00:00",
-   "last_seen": "2026-12-23T18:10:00+00:00",
+   "last_seen": "2026-12-25T11:18:02+00:00",
    "headline": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "headline_orig": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
    "lang": "en",
@@ -8493,7 +8601,7 @@
    "model": "SEAL",
    "country": "China",
    "suppression": [],
-   "n_reports": 109,
+   "n_reports": 110,
    "sources": [
     {
      "title": "Nabrak Truk di Tol, BYD M6 Terbakar!",
@@ -9366,6 +9474,14 @@
      "outlet": "Motor16",
      "lang": "es",
      "published": "2026-12-23T18:10:00+00:00"
+    },
+    {
+     "title": "BYD says all 320 cars hit by Gijón port fire were plug-in hybrids",
+     "title_en": "BYD says all 320 cars hit by Gijón port fire were plug-in hybrids",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTl5MTZPWkJJbGVPQUlkUU5QUzh1TlRvRVptUTFuZzZmX2pUSVJrSlM2Rl9YU0JFNEk5eVJuakEzdWhRSWdWWXltd2VJdXRoU0hGUjlWS3RWQ0F3b0o4aVFUeEszNmsyMVdFcTZUb3VMcTdxLUZzeWxKZFY0ZXc0X050cmZHMWdoNFFycG8xUFlyVy12YmpuQmV0QlhjdGFf?oc=5",
+     "outlet": "RUSSPAIN.com",
+     "lang": "en",
+     "published": "2026-12-25T11:18:02+00:00"
     }
    ]
   },
@@ -10678,7 +10794,7 @@
    "model": "Model 3",
    "country": "United States",
    "suppression": [],
-   "n_reports": 66,
+   "n_reports": 67,
    "sources": [
     {
      "title": "테슬라 피소...“충돌 뒤 불, 문 안 열려 사망”",
@@ -11143,6 +11259,14 @@
      "outlet": "마켓인",
      "lang": "ko",
      "published": "2026-12-23T11:15:30+00:00"
+    },
+    {
+     "title": "테슬라, 2025년 일리노이 사망사고로 피소… 오토파일럿 연루 로이터 보도",
+     "title_en": "테슬라, 2025년 일리노이 사망사고로 피소… 오토파일럿 연루 로이터 보도",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNG5kTndQNi1vcXNaX0RVTVBWNXNQQnRVNWxRdDdlN3FiNWI2Q2pxU1RKTG1DbG5fczU2bXVmQ3lmd2dvbDhfbEJPRlBTajlZbWFHNGxVa1JNRzhvNWpfNU8tNlBuY01IVjhHZ1lpU2F0MWwyYlNkOFpPcG9IQkdBWHVlYmoxbl9fQ3kySFhUaWt0UHN3aDA0Zm9DN2M5RkE2dGE0SkROaVdNbHlxUkE1bg?oc=5",
+     "outlet": "CEO Economy",
+     "lang": "ko",
+     "published": "2026-12-23T15:57:35+00:00"
     },
     {
      "title": "테슬라, 운전자 보조 기술 관련 2025년 사망 사고로 피소",
