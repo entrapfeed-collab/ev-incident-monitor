@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T01:20:18+00:00",
- "count": 270,
+ "generated": "2026-12-26T07:18:42+00:00",
+ "count": 271,
  "incidents": [
   {
    "id": 400,
@@ -51,7 +51,7 @@
   {
    "id": 402,
    "first_seen": "2026-12-25T15:40:32+00:00",
-   "last_seen": "2026-12-25T17:58:00+00:00",
+   "last_seen": "2026-12-26T06:00:00+00:00",
    "headline": "Le modèle est vendu plus de 67 000 euros : Alpine demande aux propriétaires d'A390 de ne plus utiliser leur véhicule électrique à cause d'un risque d'incendie",
    "headline_orig": "Le modèle est vendu plus de 67 000 euros : Alpine demande aux propriétaires d'A390 de ne plus utiliser leur véhicule électrique à cause d'un risque d'incendie",
    "lang": "fr",
@@ -64,7 +64,7 @@
    "model": "",
    "country": "France",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "« Un risque d’incendie » : Alpine demande à ses clients d’arrêter de rouler avec leur A390, une voiture électrique vendue plus de 67 000 euros",
@@ -81,6 +81,14 @@
      "outlet": "ladepeche.fr",
      "lang": "fr",
      "published": "2026-12-25T17:58:00+00:00"
+    },
+    {
+     "title": "Alpine demande aux propriétaires de 1 783 A390 en France de ne plus conduire leur voiture électrique à cause d'un risque d'incendie",
+     "title_en": "Alpine demande aux propriétaires de 1 783 A390 en France de ne plus conduire leur voiture électrique à cause d'un risque d'incendie",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa01QMDZGNDFKdW1BaXlnSGM3MGVUMHEzQ25mSGJtSGNJT0xGT1RrNmV6OTBYWG9XRmx2YUJyX1RCUHFaUXluNFRuYUYzUXl3aURrWFV0NkZBcHBvSC1nVXRocnRqQmFXOExFaEJSczE0SWtyNURRLUsyVHV2XzBEM3FLT2NCNVNUZE9FZmFuOWhZZ3djeVlYaUxvLVRDQ25BTXd5a3ZR?oc=5",
+     "outlet": "Clubic.com",
+     "lang": "fr",
+     "published": "2026-12-26T06:00:00+00:00"
     }
    ]
   },
@@ -137,6 +145,62 @@
      "outlet": "香港01",
      "lang": "zh",
      "published": "2026-12-25T11:30:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 411,
+   "first_seen": "2026-12-25T11:17:00+00:00",
+   "last_seen": "2026-12-25T11:17:00+00:00",
+   "headline": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
+   "headline_orig": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Jaguar",
+   "model": "",
+   "country": "United Kingdom",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
+     "title_en": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWtzSF9SRmhHSjRmbFBxMnh5NnA4SU9RdmV6SXZCeXZmOXFuM2F2UC1fVkZIQ2w0RG5PVUNraC1WWmhRTXcxMkJCTE9vU1h6UHRuQ0NsVllQeF8wNU44cHRseXVwRkkzZWtmZm9VMzAtUjZ4cWYxODUtOC05a09RVzFIWUctbENySUJYSnBNdzhRQ3hNOTkwWEllbUlmM3Fsb0pUcGxR?oc=5",
+     "outlet": "The Independent",
+     "lang": "en",
+     "published": "2026-12-25T11:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 412,
+   "first_seen": "2026-12-25T11:13:59+00:00",
+   "last_seen": "2026-12-25T11:13:59+00:00",
+   "headline": "美 교통 당국, 테슬라 돌진사고에 관",
+   "headline_orig": "美 교통 당국, 테슬라 돌진사고에 관",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "美 교통 당국, 테슬라 돌진사고에 관",
+     "title_en": "美 교통 당국, 테슬라 돌진사고에 관",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVi00WVFLQTBNLUlVRXRZYVk0bnVNbzNsOXVseE5BaktpQTB5eTVlc2RmSTJBSGNIYzVRY1VpRlJfWDBXTFdPajd0a3REMEpFRmdGbnZlbWhLQkNuM0o4N3RQNHNiSXV0?oc=5",
+     "outlet": "이투데이",
+     "lang": "ko",
+     "published": "2026-12-25T11:13:59+00:00"
     }
    ]
   },
@@ -1460,7 +1524,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 4,
    "sources": [
     {
      "title": "特斯拉因涉駕駛輔助致命車禍遭起訴",
@@ -1477,6 +1541,14 @@
      "outlet": "AASTOCKS.com",
      "lang": "zh",
      "published": "2026-12-23T03:26:00+00:00"
+    },
+    {
+     "title": "討論牆 | 特斯拉因 2025 年致命車禍挨告，事故與駕駛輔助技術有關",
+     "title_en": "討論牆 | 特斯拉因 2025 年致命車禍挨告，事故與駕駛輔助技術有關",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11ZEJsT21tZ2xVVEttY3NpX1FjSUQwQ0l4Y0Y1Vmt3RUZMMUp4VW9DUzdsbkF2bmZ3UzRxbFdCNGd0ZlRIcFV6Q0VsQkdERVFfVVdLY3FhN3g3T3MzUlNacXExWng?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2026-12-23T09:54:36+00:00"
     },
     {
      "title": "特斯拉因涉駕輔技術致命車禍遭起訴",
@@ -1855,36 +1927,6 @@
      "outlet": "Wochenblatt Reporter",
      "lang": "de",
      "published": "2026-12-22T15:47:36+00:00"
-    }
-   ]
-  },
-  {
-   "id": 387,
-   "first_seen": "2026-12-22T15:30:18+00:00",
-   "last_seen": "2026-12-22T15:30:18+00:00",
-   "headline": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
-   "headline_orig": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
-   "lang": "en",
-   "category": "truck",
-   "primary_type": "fire (unspecified)",
-   "types": [
-    "fire (unspecified)"
-   ],
-   "make": "Tesla",
-   "model": "SEMI",
-   "country": "United States",
-   "suppression": [
-    "duration: 7 Hours"
-   ],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
-     "title_en": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekZSRjVVZXRpUTc5UTFleENLYV9kdUU1ZU9iV0RuNTZYN3hoUnk3T3JOUFdkWHNyQkpydFBtdk1uOFdMR0F3WWJWVmZjRzRRUkZoajBrZVZnQzJKczBkSFRWYVI0Mm1RQjZScHNUODdOWHdhS0psOFhKeGZwU2R5ay1makdfeW9aclFlVEFybw?oc=5",
-     "outlet": "shattered.io",
-     "lang": "en",
-     "published": "2026-12-22T15:30:18+00:00"
     }
    ]
   },
@@ -10002,7 +10044,7 @@
   {
    "id": 32,
    "first_seen": "2026-12-14T17:05:00+00:00",
-   "last_seen": "2026-12-23T16:51:30+00:00",
+   "last_seen": "2026-12-24T08:46:09+00:00",
    "headline": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "headline_orig": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
    "lang": "en",
@@ -10017,8 +10059,10 @@
    "make": "Tesla",
    "model": "SEMI",
    "country": "United States",
-   "suppression": [],
-   "n_reports": 16,
+   "suppression": [
+    "duration: 7 Hours"
+   ],
+   "n_reports": 18,
    "sources": [
     {
      "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
@@ -10117,6 +10161,14 @@
      "published": "2026-12-21T23:24:56+00:00"
     },
     {
+     "title": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
+     "title_en": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekZSRjVVZXRpUTc5UTFleENLYV9kdUU1ZU9iV0RuNTZYN3hoUnk3T3JOUFdkWHNyQkpydFBtdk1uOFdMR0F3WWJWVmZjRzRRUkZoajBrZVZnQzJKczBkSFRWYVI0Mm1RQjZScHNUODdOWHdhS0psOFhKeGZwU2R5ay1makdfeW9aclFlVEFybw?oc=5",
+     "outlet": "shattered.io",
+     "lang": "en",
+     "published": "2026-12-22T15:30:18+00:00"
+    },
+    {
      "title": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
      "title_en": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjdEeEZnMk9QbHhPM2xNbktJcWdjMUlNUjJGSlIwVThvanJYdzVleXI5aXR0LTI4QlNzTmpXNGxvaXA1d1BjZzVEc1VCOHZhSFZJbHMxa2NlbFptWnR3M2VJZ3JPeVI0eEdhVTBacFh6UEl3SnNLczUwa0c3WWprMFNZTWN1V2dORDVuYUFvRFJhX0l1aE5Gb2R0R21kbGQ1d0UxV2VteW82eDdOTm9BYWdIdWo?oc=5",
@@ -10147,6 +10199,14 @@
      "outlet": "Wide Open Country",
      "lang": "en",
      "published": "2026-12-23T16:51:30+00:00"
+    },
+    {
+     "title": "Lodi I-5 Crash: 3 Vehicles, 1 Dead, Tesla Under Semi",
+     "title_en": "Lodi I-5 Crash: 3 Vehicles, 1 Dead, Tesla Under Semi",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3NjMnk0ZXA2MXhWNmp6aGNhNnpWUUdBbWJKTVQzaEJFb1FIWEhMd2FqaW9UTi0yckZBdURpeTByUVdzcHg4S2Y5T3dQS1JNNFFjUG5FT014MDlkYll5X2NpVXRrUEs2aHVud01Pckw0MHExVUxfS1ZDbGk0bWxWWDI4dU5qMnVTVHJ2aUxyWFlyNEhvSkE?oc=5",
+     "outlet": "shattered.io",
+     "lang": "en",
+     "published": "2026-12-24T08:46:09+00:00"
     }
    ]
   },
