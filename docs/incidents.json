@@ -1,7 +1,148 @@
 {
- "generated": "2026-12-26T13:09:16+00:00",
- "count": 272,
+ "generated": "2026-12-26T19:02:25+00:00",
+ "count": 279,
  "incidents": [
+  {
+   "id": 416,
+   "first_seen": "2026-12-26T15:10:07+00:00",
+   "last_seen": "2026-12-26T15:10:07+00:00",
+   "headline": "Electric Car Explodes, Destroying Grandmother’s Home in Devastating Blast",
+   "headline_orig": "Electric Car Explodes, Destroying Grandmother’s Home in Devastating Blast",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Electric Car Explodes, Destroying Grandmother’s Home in Devastating Blast",
+     "title_en": "Electric Car Explodes, Destroying Grandmother’s Home in Devastating Blast",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaGJZSEM0YmZ2ZHJjSklyUVMzekM1ZmVMd1Zid3RQdjRfa05USFBlX0pmRktpT1NCTjN4aUd2a0NBem5BdjR6cUpfVkcxdGJIdDNOa3hWa192SXhCUjkzbGRWeDJrcmxsX1VhMkt5T3Q2ZnJmbUMzRjd2elZ4TTdKU2NscmtQbWJkbV9XbmFLWmJzcWN3WXdXbzk5R1FJQXlfbWc?oc=5",
+     "outlet": "Gadget Review",
+     "lang": "en",
+     "published": "2026-12-26T15:10:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 421,
+   "first_seen": "2026-12-26T13:26:00+00:00",
+   "last_seen": "2026-12-26T13:26:00+00:00",
+   "headline": "Los bomberos sofocan el incendio en un coche eléctrico en la autopista de Inca",
+   "headline_orig": "Los bomberos sofocan el incendio en un coche eléctrico en la autopista de Inca",
+   "lang": "es",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Spain",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Los bomberos sofocan el incendio en un coche eléctrico en la autopista de Inca",
+     "title_en": "Los bomberos sofocan el incendio en un coche eléctrico en la autopista de Inca",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVYtaTFvU1hXYUJlT1NvWmRrTWNxb0hrZVEwaUh3NzVXNTZ5Qk5TVGFQbUNnM3ladlFXeFZGSmRPRm9sUi05X3J5NXVCTE9La3NuWXUwNmhtUmVtM2lZTVJLNUxfQ1g1NC1tbE5sRkF0UktGNnR1eE5uQkRzNC1QZ184M25NX21jZFA1N052WV96MHhGbUFJaEZSX0R6U29JOVU3V1UtdThVSWVXTTNCMGFR0gGyAUFVX3lxTE9kZENhRGNpSWxJdkpOUUxVWEVYVDlUWHBOUDFvRXVBT1hLcTBXY3EwbjY5aS1nQlJhVV9XSF9LRGR1dTVucDlGdFVxbWdNcFNaei10aE1BLXJVT1lFMDZLN1dBdW5LN1Mwc2hwUUVnbFJySU4xNkpGVnRuUUI4NkNUc2xqMjB2bVJ1UmpjcGR2aGVBSUlpVm9HV0VST1g1LWx3UGh2MzBxT1dOYzdIU1ctY3c?oc=5",
+     "outlet": "Ultima Hora",
+     "lang": "es",
+     "published": "2026-12-26T13:26:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 418,
+   "first_seen": "2026-12-26T11:19:28+00:00",
+   "last_seen": "2026-12-26T11:19:28+00:00",
+   "headline": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
+   "headline_orig": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Renault",
+   "model": "",
+   "country": "United Kingdom",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
+     "title_en": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ZjU1hJVWotVW5RdmhFU1JmRHpaY2MzYzlPYU9pQUt4UkhybFNyQ0ZTcHFEekFhdS0tYWRpNnFrTDVGVExwWXZpY0JZcDV0d3Z6M1ZNNnMyQXJQT2xEUnJMUGkwMkRHNFZtRkFFMVVRdWJrbThLNXAteFR6dThBWncwckVPWXVKNmg2aURhNGNNNkEtYnVUeWNCeTR1MkxTSFoxUkFFYXNpZw?oc=5",
+     "outlet": "Diari ARA",
+     "lang": "en",
+     "published": "2026-12-26T11:19:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": 422,
+   "first_seen": "2026-12-26T10:36:55+00:00",
+   "last_seen": "2026-12-26T10:36:55+00:00",
+   "headline": "特斯拉FSD避连环车祸紧急转向零刮痕",
+   "headline_orig": "特斯拉FSD避连环车祸紧急转向零刮痕",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "特斯拉FSD避连环车祸紧急转向零刮痕",
+     "title_en": "特斯拉FSD避连环车祸紧急转向零刮痕",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wMkNCVERsZUhjYWhaTHFVdVEycFk2YktQTXIta3ZkRDBmYTRUaEpFTjBuSjc0LWlRdmNQcG8zZUpfZlB3OFZBSnU5a0dPTTVmUFJNRnhqREV5d3llZEg1TzBvdnlzemQ5TFBDckJKUXZMWjg?oc=5",
+     "outlet": "新浪网",
+     "lang": "zh",
+     "published": "2026-12-26T10:36:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": 420,
+   "first_seen": "2026-12-26T02:41:50+00:00",
+   "last_seen": "2026-12-26T02:41:50+00:00",
+   "headline": "Electric vehicle fire in driveway threatens Loyola home, Los Altos CA",
+   "headline_orig": "Electric vehicle fire in driveway threatens Loyola home, Los Altos CA",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage",
+    "fire while parked"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Singapore",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Electric vehicle fire in driveway threatens Loyola home, Los Altos CA",
+     "title_en": "Electric vehicle fire in driveway threatens Loyola home, Los Altos CA",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVk0xTDc0SnJaNVp5Sy1KamRDN0EwamJScFpDZzU3QzdhMlRsT2RnYmFEMDlHc2NFTTRDU1VFclo4MXZtdTlPMGtBMW1ETzVDMkxCeDVBTjFOQmdrUWFXdFV1N2FSZUdEVHl4YnJWMm9YLVVHemU1dU9aVVM2ZUxjOUthN3RRLXZMaG5tTExMUVV0bWhldFFfXzZBaXJSQXVxNmdoRmdKU2Y0VElyVHh3Tmo2UkhIZw?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-26T02:41:50+00:00"
+    }
+   ]
+  },
   {
    "id": 400,
    "first_seen": "2026-12-25T15:46:00+00:00",
@@ -166,17 +307,26 @@
    "category": "passenger EV",
    "primary_type": "fire (unspecified)",
    "types": [
-    "fire (unspecified)"
+    "fire (unspecified)",
+    "fire in structure/garage"
    ],
    "make": "Jaguar",
    "model": "",
    "country": "United Kingdom",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
      "title_en": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWtzSF9SRmhHSjRmbFBxMnh5NnA4SU9RdmV6SXZCeXZmOXFuM2F2UC1fVkZIQ2w0RG5PVUNraC1WWmhRTXcxMkJCTE9vU1h6UHRuQ0NsVllQeF8wNU44cHRseXVwRkkzZWtmZm9VMzAtUjZ4cWYxODUtOC05a09RVzFIWUctbENySUJYSnBNdzhRQ3hNOTkwWEllbUlmM3Fsb0pUcGxR?oc=5",
+     "outlet": "The Independent",
+     "lang": "en",
+     "published": "2026-12-25T11:17:00+00:00"
+    },
+    {
+     "title": "Grandmother left homeless days before Christmas after electric Jaguar ‘explodes’ outside her home",
+     "title_en": "Grandmother left homeless days before Christmas after electric Jaguar ‘explodes’ outside her home",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWtzSF9SRmhHSjRmbFBxMnh5NnA4SU9RdmV6SXZCeXZmOXFuM2F2UC1fVkZIQ2w0RG5PVUNraC1WWmhRTXcxMkJCTE9vU1h6UHRuQ0NsVllQeF8wNU44cHRseXVwRkkzZWtmZm9VMzAtUjZ4cWYxODUtOC05a09RVzFIWUctbENySUJYSnBNdzhRQ3hNOTkwWEllbUlmM3Fsb0pUcGxR?oc=5",
      "outlet": "The Independent",
      "lang": "en",
@@ -273,6 +423,35 @@
      "outlet": "Son Dakika 23",
      "lang": "tr",
      "published": "2026-12-25T06:53:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": 419,
+   "first_seen": "2026-12-25T02:28:54+00:00",
+   "last_seen": "2026-12-25T02:28:54+00:00",
+   "headline": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+   "headline_orig": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United Kingdom",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "title_en": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFdONnc3cXAydW1sdDliR0R5ejlHcFB2d2JUMmRkWlpFYkRBTlFQdlNVSnE0QVptQmgwdGY3UkozWUpJM1F2SWQxWVBDSXZrS05iNXdsRHpfc2xvMEJQcFdqU240SWUyQ2dwX1JlS21DeEszOU0yTkd4OXNHR3NIT2pQY2tBRkNsd3dWRFJmTlRGU3NlLVppSTBDNDZJSE90RGNBcGtLLW4zbWJyemI1eDNBSdIBuAFBVV95cUxQNjZfb2JULTRZX1pxa1k1dTRkdVhzTldFVDQ0Y0NZcGF6WS1jN2JwMkdadXhPZUZQbldJVHRmV1Q2R2xvOTdVRkJ4WUZvZ2w0NnNSV24xNWlDbmRYaklUaVJnMlJ2Y0FoRy1kdFN4OG05V2RiZnRvenRLNW52VVQxaDhyMHZzcW9KZFdrdzVJMzNDaFpZOXZHdHI0SXZHWmV5VFpZQ1o3VnFEQTFaYm5Va2RjMFVuMUJ5?oc=5",
+     "outlet": "NEWS10 ABC",
+     "lang": "en",
+     "published": "2026-12-25T02:28:54+00:00"
     }
    ]
   },
@@ -910,6 +1089,34 @@
      "outlet": "Noozhawk",
      "lang": "en",
      "published": "2026-12-24T02:37:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": 417,
+   "first_seen": "2026-12-24T01:14:07+00:00",
+   "last_seen": "2026-12-24T01:14:07+00:00",
+   "headline": "Highway 50 crash between Tesla and SUV, Shingle Springs CA",
+   "headline_orig": "Highway 50 crash between Tesla and SUV, Shingle Springs CA",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Highway 50 crash between Tesla and SUV, Shingle Springs CA",
+     "title_en": "Highway 50 crash between Tesla and SUV, Shingle Springs CA",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY1NLM1luMi1keGtoSHNJblZZaGZQdmNPeXR2aU1LNFpoMzhlczFzMWc0VlRmNGxySlhQX3FPVDlvR0pScEJDb1JBQWZJQmM3UjI2V1NySEJsbnl6c3JyZ1dPZnVENVoybnhPSFVYQTFocHB3SWNBWGQydERlVk14R0hNbWdIaXpmVllRazhDS2JCN0F3VnhRUHFlZXFzTWNKLXQ1R1YweGJtazRiSy1VMVMtZ0tIZw?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-24T01:14:07+00:00"
     }
    ]
   },
