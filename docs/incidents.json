@@ -1,7 +1,99 @@
 {
- "generated": "2026-12-27T07:15:53+00:00",
- "count": 287,
+ "generated": "2026-12-27T13:08:28+00:00",
+ "count": 292,
  "incidents": [
+  {
+   "id": 437,
+   "first_seen": "2026-12-27T09:57:00+00:00",
+   "last_seen": "2026-12-27T12:00:00+00:00",
+   "headline": "雷諾因起火風險 要求逾千輛電動車停駛",
+   "headline_orig": "雷諾因起火風險 要求逾千輛電動車停駛",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "雷諾因起火風險 要求逾千輛電動車停駛",
+     "title_en": "雷諾因起火風險 要求逾千輛電動車停駛",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tTDNoa1lvNnhMd0ZuN1BmajR0Zm5fT2xqNGpqVzgxNDZubWVEcnhCdHBPeVh6NkRzbjJFYk1LdW5JM1J4OWctOVhxODJud2dIRHFZTGxxbkpGeXE3UGxiNXNmbDE0Q1ZpclBta1NNOA?oc=5",
+     "outlet": "香港電台新聞網",
+     "lang": "zh",
+     "published": "2026-12-27T09:57:00+00:00"
+    },
+    {
+     "title": "法國雷諾逾千電動車涉起火風險需停駛",
+     "title_en": "法國雷諾逾千電動車涉起火風險需停駛",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNclJOSUlCQzV6b1Q1RktWN2RKbXloUnJLMWRZQ1BYbVZiLTUtcUJSMUZUUGxTZ0RfN2JmaE40N21Edncxd3VvNmhkMUZDMmF4bXdrZDB5cWRRVW1Zejg5V2ZqYThMTVJ2RzlZcmdPMjdpNm90SW9LdFIzUl9qZlBOX28zMA?oc=5",
+     "outlet": "TDM",
+     "lang": "zh",
+     "published": "2026-12-27T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 440,
+   "first_seen": "2026-12-27T07:27:42+00:00",
+   "last_seen": "2026-12-27T07:27:42+00:00",
+   "headline": "รถยนต์ไฟฟ้า Jaguar I-Pace เกิดไฟไหม้ขณะชาร์จไฟ ทำให้เจ้าของบ้านได้รับความเสียหายอย่างมาก",
+   "headline_orig": "รถยนต์ไฟฟ้า Jaguar I-Pace เกิดไฟไหม้ขณะชาร์จไฟ ทำให้เจ้าของบ้านได้รับความเสียหายอย่างมาก",
+   "lang": "th",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Jaguar",
+   "model": "I-Pace",
+   "country": "Thailand",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "รถยนต์ไฟฟ้า Jaguar I-Pace เกิดไฟไหม้ขณะชาร์จไฟ ทำให้เจ้าของบ้านได้รับความเสียหายอย่างมาก",
+     "title_en": "รถยนต์ไฟฟ้า Jaguar I-Pace เกิดไฟไหม้ขณะชาร์จไฟ ทำให้เจ้าของบ้านได้รับความเสียหายอย่างมาก",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmswYmIzd3VNZXdPMHVjQUZKMVB6X2VRRWx6TmR1VlpkcDVfUFlLZVlsQWxFcHdYZGhneWJwUVhKSG5XV1FpVjdaZGlOZHhxTWFQejFGMjg2THRMYWRaZ3NpTVFHekdRYVp0anlDdkJmVnE5bkQyZWhVOWVpZlB1YjUxOFprZTM0Ny1RS3FBOVRqZGg2REtXY0VNQQ?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "th",
+     "published": "2026-12-27T07:27:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": 434,
+   "first_seen": "2026-12-27T05:30:15+00:00",
+   "last_seen": "2026-12-27T05:30:15+00:00",
+   "headline": "Ein Jaguar I-Pace Elektroauto geriet während des Ladevorgangs in Brand und verursachte erhebliche Schäden beim Hausbesitzer.",
+   "headline_orig": "Ein Jaguar I-Pace Elektroauto geriet während des Ladevorgangs in Brand und verursachte erhebliche Schäden beim Hausbesitzer.",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Jaguar",
+   "model": "I-Pace",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Ein Jaguar I-Pace Elektroauto geriet während des Ladevorgangs in Brand und verursachte erhebliche Schäden beim Hausbesitzer.",
+     "title_en": "Ein Jaguar I-Pace Elektroauto geriet während des Ladevorgangs in Brand und verursachte erhebliche Schäden beim Hausbesitzer.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGhjVVBmRmJ6UWRibVppT2Fvdjh5VVJNcGJBQmYxNEd0Um9oWDFGeU00T2JQV1ZYV2JvYngtcE1Jd3VfMlpheC0zbGwtMks3VzFXc1M2UmpyZGljR0cycWlBaVdfbVNBc0trcVhLRklJNXkwMFFOMFlVNXRwN25ueG1vNTV1ZE9vS3BHRUE1VFdJMkNYSEZEcmRyMA?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "de",
+     "published": "2026-12-27T05:30:15+00:00"
+    }
+   ]
+  },
   {
    "id": 429,
    "first_seen": "2026-12-27T04:59:55+00:00",
@@ -95,6 +187,34 @@
    ]
   },
   {
+   "id": 441,
+   "first_seen": "2026-12-27T01:13:34+00:00",
+   "last_seen": "2026-12-27T01:13:34+00:00",
+   "headline": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า",
+   "headline_orig": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า",
+   "lang": "th",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BMW",
+   "model": "",
+   "country": "Thailand",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า",
+     "title_en": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tdWxyY0s5SFN1bEo0Q2R6TEl1NlFxRDF5d3lrWjFJUTlhRGJaTzM2V1NwbS1tNlkzbkN0bC1HMnh4bm54c3dWdGNwMXpTbjdqMFY3MGZxVQ?oc=5",
+     "outlet": "CAR250",
+     "lang": "th",
+     "published": "2026-12-27T01:13:34+00:00"
+    }
+   ]
+  },
+  {
    "id": 424,
    "first_seen": "2026-12-27T00:49:00+00:00",
    "last_seen": "2026-12-27T00:49:00+00:00",
@@ -175,6 +295,34 @@
      "outlet": "오토헤럴드",
      "lang": "ko",
      "published": "2026-12-26T23:31:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 433,
+   "first_seen": "2026-12-26T22:24:07+00:00",
+   "last_seen": "2026-12-26T22:24:07+00:00",
+   "headline": "Tesla crash with airbags deployed on I-580, Livermore CA",
+   "headline_orig": "Tesla crash with airbags deployed on I-580, Livermore CA",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Australia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla crash with airbags deployed on I-580, Livermore CA",
+     "title_en": "Tesla crash with airbags deployed on I-580, Livermore CA",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTms5ZE9EVnhIZDNzbFN2QWlYOW91UG9BeHVmek9oem1oNFc0MW1SOEJwQjRONlJyY0tFUW1EUjJORVphMTl4YTVJSTJxWW1BNkdYbE9sWXl4OWRHVDE5Y2h4bHgxNHcxek9aUTJaX1VBaDlncU5mMzhGWGphMVVhRGY2bVpocHQwWDB4Z3h1ZEI1amJHcF8tdy10bWVtaTd6OUduMEtEQi1vQnAxRVEtM3RXUQ?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-26T22:24:07+00:00"
     }
    ]
   },
@@ -3517,7 +3665,7 @@
   {
    "id": 264,
    "first_seen": "2026-12-21T19:10:31+00:00",
-   "last_seen": "2026-12-26T01:30:49+00:00",
+   "last_seen": "2026-12-27T07:52:36+00:00",
    "headline": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "headline_orig": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "lang": "en",
@@ -3530,7 +3678,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 79,
+   "n_reports": 80,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -4163,6 +4311,14 @@
      "outlet": "Radio Seoul",
      "lang": "ko",
      "published": "2026-12-26T01:30:49+00:00"
+    },
+    {
+     "title": "Keluarga Dokter Gugat Tesla atas Kecelakaan Fatal Model 3",
+     "title_en": "Keluarga Dokter Gugat Tesla atas Kecelakaan Fatal Model 3",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rdVF5aTU1eTNKVGx6QlRINlFUenhpbHF5Qkk3RXlacy1PZkZ2bUtOOGFYWm4tbi1BOGlzZXhQVHBKTFJEYzBsT1RuLXgtS2NCb203dmlORkVYcWkyenVsQTB4dEg4bWpFa3JGYmZJWFF2TFNm?oc=5",
+     "outlet": "CentralBatam",
+     "lang": "id",
+     "published": "2026-12-27T07:52:36+00:00"
     }
    ]
   },
@@ -6482,7 +6638,7 @@
   {
    "id": 159,
    "first_seen": "2026-12-19T06:00:00+00:00",
-   "last_seen": "2026-12-27T05:44:41+00:00",
+   "last_seen": "2026-12-27T07:45:18+00:00",
    "headline": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "headline_orig": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "lang": "en",
@@ -6497,7 +6653,7 @@
    "model": "I-Pace",
    "country": "United States",
    "suppression": [],
-   "n_reports": 14,
+   "n_reports": 18,
    "sources": [
     {
      "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
@@ -6610,6 +6766,38 @@
      "outlet": "Vietnam.vn",
      "lang": "en",
      "published": "2026-12-27T05:44:41+00:00"
+    },
+    {
+     "title": "Sebuah mobil listrik Jaguar I-Pace terbakar saat sedang diisi daya, menyebabkan kerusakan signifikan pada pemilik rumah.",
+     "title_en": "Sebuah mobil listrik Jaguar I-Pace terbakar saat sedang diisi daya, menyebabkan kerusakan signifikan pada pemilik rumah.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOTI0dk5tVmVPYUN0NWVwZkJwaldvNGpDb0FhTnRENE9fTm1XUFNjMVpoZDNJU1hqVmh4a2kyczE0bklxX0RvNHBFSUtfM1hFUHlpRmRJMjVlR29GX3otaE12QlJRckd0dk1JWi10emFoUXRIQUNMT1BYMVJPX0NRNmxZbmtJUVpVRFJtelg3SnplZGlRTHJJbVpjSQ?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "id",
+     "published": "2026-12-27T06:37:05+00:00"
+    },
+    {
+     "title": "Une voiture électrique Jaguar I-Pace a pris feu pendant la charge, causant d'importants dégâts à la maison du propriétaire.",
+     "title_en": "Une voiture électrique Jaguar I-Pace a pris feu pendant la charge, causant d'importants dégâts à la maison du propriétaire.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVdRa2Zsd0JDVThCaGZ2RkF0UGR4RW1HdnZRS0gzYzU2MXhyb2drY2QyYXBCcG9yVE9xaVN5ZmVTd24zN0wxMUs3c1dsQUFkU2Z0RVBXcGVtbjN3WnVyMjc3YmVhWmlmZnAtMXhScHRZdW54N1NET0ZFWlE4ZHg3QUVGNWlXUDBVa0o1Tk9xV3Zod1ZSOHZvZXprSQ?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "fr",
+     "published": "2026-12-27T06:43:55+00:00"
+    },
+    {
+     "title": "Şarj sırasında alev alan bir Jaguar I-Pace elektrikli otomobil, ev sahibine önemli hasar verdi.",
+     "title_en": "Şarj sırasında alev alan bir Jaguar I-Pace elektrikli otomobil, ev sahibine önemli hasar verdi.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlBWMVc1YTMweFdGSUtsT0pYZFl0bUJWR0IyaThtUmJmbEtqejRrUEY3WGJZNjJucng4R2lMOUpzQ3NTS1RBYnl2TVRyaGJhSFhLODU3N1FQVk1nWDZqR1JvZTl0dl90bjZ3YmdsV3IwOG1BVTdnVktzQnVMeUdXTEdwY3l6RWR4MkFjXzRpSl9WcnFIREt4bncyYw?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "tr",
+     "published": "2026-12-27T07:30:50+00:00"
+    },
+    {
+     "title": "Um carro elétrico Jaguar I-Pace pegou fogo enquanto carregava, causando danos significativos ao proprietário da casa.",
+     "title_en": "Um carro elétrico Jaguar I-Pace pegou fogo enquanto carregava, causando danos significativos ao proprietário da casa.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUhWZElPWUpYUllXSGdBT2pYbklRZmxTWkN1T2NEVnZ0bUx6ZTJDQmx5SXVlRXdCa0o0bF9fQnZJdXFJZnJ6U292V0ZOeG9JTzRfeVdXVWk1U1Z2c3BiaTdvaFl6alJOaVBJM2RXWjBGX1F0MGNaZmlCMFRHaW5Qa0dVUnAyenhra0FIWkpPS0xQNjBLdEpZS1BCMA?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "pt",
+     "published": "2026-12-27T07:45:18+00:00"
     }
    ]
   },
