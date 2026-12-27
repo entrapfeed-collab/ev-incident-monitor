@@ -1,7 +1,99 @@
 {
- "generated": "2026-12-27T01:22:10+00:00",
- "count": 283,
+ "generated": "2026-12-27T07:15:53+00:00",
+ "count": 287,
  "incidents": [
+  {
+   "id": 429,
+   "first_seen": "2026-12-27T04:59:55+00:00",
+   "last_seen": "2026-12-27T04:59:55+00:00",
+   "headline": "因起火風險 法國雷諾要求逾千輛電動汽車停駛",
+   "headline_orig": "因起火風險 法國雷諾要求逾千輛電動汽車停駛",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "因起火風險 法國雷諾要求逾千輛電動汽車停駛",
+     "title_en": "因起火風險 法國雷諾要求逾千輛電動汽車停駛",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PaGxVc3dwdHJFcUFKR0g1X2FlX3laeDRSclo0NVNTay1OTkVLNXVscWlQRWZlVXBjWUdfcWZIUmRjVzFjX3BYRVpMSC1PZ3FKRTFzLTRDejVZbG1yZVdzSVZB?oc=5",
+     "outlet": "中國評論新聞",
+     "lang": "zh",
+     "published": "2026-12-27T04:59:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": 430,
+   "first_seen": "2026-12-27T04:32:00+00:00",
+   "last_seen": "2026-12-27T05:53:19+00:00",
+   "headline": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+   "headline_orig": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+     "title_en": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1eEdVREpYQkZVQUYwM1JCYVJxdERLMm5NektyQU5VeE1sNDF5YTNWV1FqQVgxbk44aG5YQ0hpcGsydW9Fa0hSMThGQmx5Q1ZBajBFaWlhcXU?oc=5",
+     "outlet": "鏡新聞",
+     "lang": "zh",
+     "published": "2026-12-27T04:32:00+00:00"
+    },
+    {
+     "title": "三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡｜#鏡新聞",
+     "title_en": "三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡｜#鏡新聞",
+     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPdmNLNHQzWUQ4Zm1sTC1oOXp5c1c2cW1qNDc5T181alJIelZFMWxIYWJIUkI3QWp5NlhaelNkcld5bmhDaGlOQnNSRXpiUVpkQmZCTHFSRDJYcGJCWGs4N1B2R1FsZTdtdWJaZHAtWE9NNXVIajV2ZFVERnVlelV0Ul9nVTBZalJKVlFTX2kydWtkOF9MeWhoVzFOQXJYNnBKdlNNTlBXd3J4RlZMRkdZN1JWejVGbGRIZE5pRGV2c2d2R05KV0xWdjc0OEdJQnlFZzJwS1g0TTAtalkxZmd1MXFrQUZTcS1xTU9QNkNfY21JblJVUlFaaldSbFcwMGprdHFTOWxoaVlxNzlkd19YRzZMVllDSnVndVEzRy10Wml4Z2pXX0NtX19aQUJjdW1KYWhYTDVZbTdhM2VVN2gzVzVtZ0xGUl9GVlRJaGpaVjk1VXkxcDl2TXRlMk43QlRLdjIzdDRMSnJTaEdsR3hLMEFMTWl6NDQ?oc=5",
+     "outlet": "Yahoo新聞",
+     "lang": "zh",
+     "published": "2026-12-27T05:53:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": 432,
+   "first_seen": "2026-12-27T04:18:00+00:00",
+   "last_seen": "2026-12-27T04:18:00+00:00",
+   "headline": "Xe điện Jaguar I-Pace bốc cháy khi đang sạc, chủ nhà thiệt hại nặng nề",
+   "headline_orig": "Xe điện Jaguar I-Pace bốc cháy khi đang sạc, chủ nhà thiệt hại nặng nề",
+   "lang": "vi",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Jaguar",
+   "model": "I-Pace",
+   "country": "Vietnam",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Xe điện Jaguar I-Pace bốc cháy khi đang sạc, chủ nhà thiệt hại nặng nề",
+     "title_en": "Xe điện Jaguar I-Pace bốc cháy khi đang sạc, chủ nhà thiệt hại nặng nề",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUmhqQ0xDVEl4c2VCRlNuSjB3eTNNMTUzaC0xQ2ZmMUo5OGp2dG5iQTVneFBKRmlsZHd4TmtlS2JEYnVWRnpjWWlFNzYycUoyeTVLaERkYUNnaGRlVHBuVEhZQVJVWVFLWThPUUgzeC1teTc3dWdYV2Q0Z21WeGtUWjMzX1Y?oc=5",
+     "outlet": "Báo VietNamNet",
+     "lang": "vi",
+     "published": "2026-12-27T04:18:00+00:00"
+    }
+   ]
+  },
   {
    "id": 424,
    "first_seen": "2026-12-27T00:49:00+00:00",
@@ -55,6 +147,34 @@
      "outlet": "Majorca Daily Bulletin",
      "lang": "en",
      "published": "2026-12-26T23:32:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": 431,
+   "first_seen": "2026-12-26T23:31:00+00:00",
+   "last_seen": "2026-12-26T23:31:00+00:00",
+   "headline": "[칼럼] 사고의 책임 주체도 없는 테슬라 '감독형 FSD'...원칙과 책임부터 명확해야",
+   "headline_orig": "[칼럼] 사고의 책임 주체도 없는 테슬라 '감독형 FSD'...원칙과 책임부터 명확해야",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "[칼럼] 사고의 책임 주체도 없는 테슬라 '감독형 FSD'...원칙과 책임부터 명확해야",
+     "title_en": "[칼럼] 사고의 책임 주체도 없는 테슬라 '감독형 FSD'...원칙과 책임부터 명확해야",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYXU4QTZEaWNyMW14ZXpFNHlKbjNNdlJVaHMzX0dHRkZYa2FYWE5WSmZPakcyYUxSaEFIUmhNRFpTU2RkdVBfdm9WRGtxZ2pqWkR1cWNsaGhSYXVRT3N1TWlHTXktbDR1SWdrbzdR0gFyQVVfeXFMTkhhMl9ybkc5ZTVLZG54a1BiZDRUNE5Ha0I0czg3TldlZ0dPZkU3dlEwSC1qUEhFZkhmamRSOVl6RVdYbm1CVnBxTGVvVllUd1NuOEtUTDVlMDVoTHdCWXBfam1JOU13emFHZENFODg3T3ln?oc=5",
+     "outlet": "오토헤럴드",
+     "lang": "ko",
+     "published": "2026-12-26T23:31:00+00:00"
     }
    ]
   },
@@ -974,20 +1094,21 @@
   {
    "id": 403,
    "first_seen": "2026-12-24T08:00:00+00:00",
-   "last_seen": "2026-12-24T08:00:00+00:00",
+   "last_seen": "2026-12-26T20:54:24+00:00",
    "headline": "Christmas Morning Fire Destroys Tesla, Shed on El Sueno Road",
    "headline_orig": "Christmas Morning Fire Destroys Tesla, Shed on El Sueno Road",
    "lang": "en",
    "category": "passenger EV",
    "primary_type": "fire (unspecified)",
    "types": [
-    "fire (unspecified)"
+    "fire (unspecified)",
+    "crash (no fire reported)"
    ],
    "make": "Tesla",
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Christmas Morning Fire Destroys Tesla, Shed on El Sueno Road",
@@ -996,6 +1117,14 @@
      "outlet": "edhat",
      "lang": "en",
      "published": "2026-12-24T08:00:00+00:00"
+    },
+    {
+     "title": "Man unconscious after Tesla crash on Kwai Chung Road",
+     "title_en": "Man unconscious after Tesla crash on Kwai Chung Road",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU1I2VDJxLWcxOWZmSWxJTlREOHo4TWdFb3pNWUZQTVY5V2FSdnRTb0hWckdIa0Z4b1g5NFZyVkUzNWZJTThFekU2dXNMVEN4d2k3T3VhUXJuV1JoeGprUzAzdWU4QVpIeFdrczR2YlVFSldiWEMtMElJaTl6elFubDZNT0VkVnRsTkVRbTJZV0x5Z0ZIRHc?oc=5",
+     "outlet": "China Labour Bulletin",
+     "lang": "en",
+     "published": "2026-12-26T20:54:24+00:00"
     }
    ]
   },
@@ -6353,7 +6482,7 @@
   {
    "id": 159,
    "first_seen": "2026-12-19T06:00:00+00:00",
-   "last_seen": "2026-12-24T18:14:00+00:00",
+   "last_seen": "2026-12-27T05:44:41+00:00",
    "headline": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "headline_orig": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
    "lang": "en",
@@ -6368,7 +6497,7 @@
    "model": "I-Pace",
    "country": "United States",
    "suppression": [],
-   "n_reports": 13,
+   "n_reports": 14,
    "sources": [
     {
      "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
@@ -6473,6 +6602,14 @@
      "outlet": "cwibc.co.id",
      "lang": "en",
      "published": "2026-12-24T18:14:00+00:00"
+    },
+    {
+     "title": "A Jaguar I-Pace electric car caught fire while charging, causing significant damage to the homeowner.",
+     "title_en": "A Jaguar I-Pace electric car caught fire while charging, causing significant damage to the homeowner.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjM2RGxpUDg0cGU1MTZtOHh5YTk4RTZUQ0hoZzFFV1BucmhQY1hvdlFzdUFYNzVHaUZNZl9Jb0hKeVZqRGs3c2EydUZldWpIR3VIQkFWVG9QUU5FQnpHczhSRFFQNHRWMTRxNU5GNEV3T2xmZWlaLVdQYm15MDItWjJNNUdQSGExQjhOMUpLOVVLNEtrS3ZOMmtpNA?oc=5",
+     "outlet": "Vietnam.vn",
+     "lang": "en",
+     "published": "2026-12-27T05:44:41+00:00"
     }
    ]
   },
