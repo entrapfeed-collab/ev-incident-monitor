@@ -1,7 +1,63 @@
 {
- "generated": "2026-12-27T13:08:28+00:00",
- "count": 292,
+ "generated": "2026-12-27T19:02:12+00:00",
+ "count": 298,
  "incidents": [
+  {
+   "id": 446,
+   "first_seen": "2026-12-27T18:20:00+00:00",
+   "last_seen": "2026-12-27T18:20:00+00:00",
+   "headline": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
+   "headline_orig": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
+   "lang": "es",
+   "category": "truck",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Spain",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
+     "title_en": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEtoVDR1Mld1OG9BdHdsU08zN0J4Uk15eGlWZHY2QWJYc09WbjhxaTk5Z3FqM1lfa1N4SFdfYjJxaEhMeDh4c3dPV2dsUGVwRXRtaExsTTdvMTg4RHdWUHVNX3JwRVZPaDgzcUN6bVotV3N3SzZlTjJ3NkF3THhjTkNGUGU3a2JQZGcwRA?oc=5",
+     "outlet": "FM Gente",
+     "lang": "es",
+     "published": "2026-12-27T18:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 445,
+   "first_seen": "2026-12-27T15:48:38+00:00",
+   "last_seen": "2026-12-27T15:48:38+00:00",
+   "headline": "Fire breaks out in DTC electric bus in Delhi’s Alipur, passengers escape unhurt",
+   "headline_orig": "Fire breaks out in DTC electric bus in Delhi’s Alipur, passengers escape unhurt",
+   "lang": "en",
+   "category": "bus",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "India",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Fire breaks out in DTC electric bus in Delhi’s Alipur, passengers escape unhurt",
+     "title_en": "Fire breaks out in DTC electric bus in Delhi’s Alipur, passengers escape unhurt",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbV9wOVBMSDNLaTZlbjlHaHBYTi1HanZJQTFsMnJvS01PMGV5M1AyS2hWYXpqbUNFeVhrZEloalBVampQNG53OVlQZUhUWVVtZmFyZ09sRXduV1piOEVmc1ROa2NscXBhV1Z0N3R6MWp3Smt2TVVJS1Q0ZE1HZk0yVWNkdFdHNXRnem4xaWpDaDEzakU0Zk9nazFMZ2kwYlVUd05Sci1zVHZTaXZEdEZobXJ30gG3AUFVX3lxTE9WMzhwQlVmVEFTMDFWWHFYbkFtTnc1VjlDMlZLMks5TEU3bTcyQ3FJa0RnWkJ2Z0dCeFpPWW9GU3F3NEJERnFvRWtzWUwxd1JYeXI2OXdQRlduMFZDbkxSTVFFMUNPUVFST2thQWpPQ0tGcjRSWU0wYmpYWXJWNGFfTk10ZjVsM21EbVlpQnNwT09McUxiQm5XOHFLeG05X29PNXRVMnR4Y001cTRFTTFqOG5VY1h3aw?oc=5",
+     "outlet": "ThePrint",
+     "lang": "en",
+     "published": "2026-12-27T15:48:38+00:00"
+    }
+   ]
+  },
   {
    "id": 437,
    "first_seen": "2026-12-27T09:57:00+00:00",
@@ -35,6 +91,34 @@
      "outlet": "TDM",
      "lang": "zh",
      "published": "2026-12-27T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 448,
+   "first_seen": "2026-12-27T08:00:00+00:00",
+   "last_seen": "2026-12-27T08:00:00+00:00",
+   "headline": "雷诺紧急停驶逾千辆阿尔派电动汽车 ， 有起火隐患",
+   "headline_orig": "雷诺紧急停驶逾千辆阿尔派电动汽车 ， 有起火隐患",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "China",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "雷诺紧急停驶逾千辆阿尔派电动汽车 ， 有起火隐患",
+     "title_en": "雷诺紧急停驶逾千辆阿尔派电动汽车 ， 有起火隐患",
+     "url": "https://www.163.com/dy/article/LF5RHIQ50519C6T9.html",
+     "outlet": "163.com",
+     "lang": "zh",
+     "published": "2026-12-27T08:00:00+00:00"
     }
    ]
   },
@@ -125,7 +209,7 @@
   {
    "id": 430,
    "first_seen": "2026-12-27T04:32:00+00:00",
-   "last_seen": "2026-12-27T05:53:19+00:00",
+   "last_seen": "2026-12-27T15:22:52+00:00",
    "headline": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
    "headline_orig": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
    "lang": "zh",
@@ -138,7 +222,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
@@ -155,6 +239,14 @@
      "outlet": "Yahoo新聞",
      "lang": "zh",
      "published": "2026-12-27T05:53:19+00:00"
+    },
+    {
+     "title": "三重大都會公園旁車禍！男騎士逆騎遭撞噴8旬翁騎電動車逆向遭撞亡",
+     "title_en": "三重大都會公園旁車禍！男騎士逆騎遭撞噴8旬翁騎電動車逆向遭撞亡",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yVDhoMm5TYndYSkFfRklWdGVuRmNOTEFjMHV3ZDlIS1o4dXFNdWh6Mm1FUlczSXBFUVJicWJId3psanJ4SHZtM0lVODRuMXR3QjA4LVNldWFHZmxaWGFZMzVaY1BwdlE?oc=5",
+     "outlet": "Mobile01",
+     "lang": "zh",
+     "published": "2026-12-27T15:22:52+00:00"
     }
    ]
   },
@@ -245,7 +337,7 @@
   {
    "id": 423,
    "first_seen": "2026-12-26T23:32:14+00:00",
-   "last_seen": "2026-12-26T23:32:14+00:00",
+   "last_seen": "2026-12-27T13:18:00+00:00",
    "headline": "Electric car bursts into flames on Mallorca motorway, setting pine forest alight",
    "headline_orig": "Electric car bursts into flames on Mallorca motorway, setting pine forest alight",
    "lang": "en",
@@ -258,7 +350,7 @@
    "model": "",
    "country": "Singapore",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Electric car bursts into flames on Mallorca motorway, setting pine forest alight",
@@ -267,6 +359,14 @@
      "outlet": "Majorca Daily Bulletin",
      "lang": "en",
      "published": "2026-12-26T23:32:14+00:00"
+    },
+    {
+     "title": "Electric car catches fire on Mallorca motorway as flames spread to nearby pine forest",
+     "title_en": "Electric car catches fire on Mallorca motorway as flames spread to nearby pine forest",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzUtU256ZlpDUmpvaWJJTWZlZWlyajJQLS1ub3RYUm94UUJORjZHbFgwVmNZbEVuUE9zcng2eGhDd1JUYnVOdmU1bzZYZlFTcVFEem5Ud3NmajJmWEVhZllvZkdMZGJqdVdsNVZZckdpdlItaUM4T01oNzczcm5kV2pDRTZTLWJ2ZVlsUDlOQlR2aUlWcmRhTjcyZ2thLUdXRTRTWV92SGZRVW1VMXRpcV91WDBXYzlOazZIUUVhOHVLel9xY3pV?oc=5",
+     "outlet": "Euro Weekly News",
+     "lang": "en",
+     "published": "2026-12-27T13:18:00+00:00"
     }
    ]
   },
@@ -323,6 +423,34 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "lang": "en",
      "published": "2026-12-26T22:24:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 444,
+   "first_seen": "2026-12-26T22:23:05+00:00",
+   "last_seen": "2026-12-26T22:23:05+00:00",
+   "headline": "Non-injury crash involving pickup and Tesla on US 50, Sacramento CA",
+   "headline_orig": "Non-injury crash involving pickup and Tesla on US 50, Sacramento CA",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Non-injury crash involving pickup and Tesla on US 50, Sacramento CA",
+     "title_en": "Non-injury crash involving pickup and Tesla on US 50, Sacramento CA",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGlKYUNmampic1JxNjBQeDQyN0g1eHl4RndJbjFqb0JRSG9VN1F4S3BHT1J2VVR6d0VfZnFjMG80NTY5YjI5d3hlcy02UjdncXdwQXNmWWlMTURHSFY2cVd1RDdsQi0tdGhZbGphc0s4cGJxemdYUGFGM004SnpHWHh4VlljeHQ3TFdISFZCVWFTSmQ5YnFjaEpMWG5oQVFwUU1VaGNmTGVEUkNwcG90Z2pSYU1JRFo2dThDcVJJVkctUQ?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-26T22:23:05+00:00"
     }
    ]
   },
@@ -407,6 +535,34 @@
      "outlet": "다나와 자동차",
      "lang": "ko",
      "published": "2026-12-26T14:56:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 447,
+   "first_seen": "2026-12-26T13:41:15+00:00",
+   "last_seen": "2026-12-26T13:41:15+00:00",
+   "headline": "테슬라, 무디스의 신용 등급 상향 · 중국의 계속된 폭발적 수요 '관건은 마진'",
+   "headline_orig": "테슬라, 무디스의 신용 등급 상향 · 중국의 계속된 폭발적 수요 '관건은 마진'",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "테슬라, 무디스의 신용 등급 상향 · 중국의 계속된 폭발적 수요 '관건은 마진'",
+     "title_en": "테슬라, 무디스의 신용 등급 상향 · 중국의 계속된 폭발적 수요 '관건은 마진'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SOEZKYWhfVzBsLWZLYnpiZDMtNUg4RTNHcU55ek5NVWZFRVpQdW01ekpzTzhCUDZlb19RdWF0WW1FajZTZDltQVRuMjRxcjVPSzdyNkNDcERYWjRaQmc?oc=5",
+     "outlet": "다나와 자동차",
+     "lang": "ko",
+     "published": "2026-12-26T13:41:15+00:00"
     }
    ]
   },
@@ -803,6 +959,34 @@
      "outlet": "Son Dakika 23",
      "lang": "tr",
      "published": "2026-12-25T06:53:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": 443,
+   "first_seen": "2026-12-25T05:35:29+00:00",
+   "last_seen": "2026-12-25T05:35:29+00:00",
+   "headline": "Mumbai Accident News: EV Crashes Into Clothes Showroom At Grant Road, Videos Go Viral",
+   "headline_orig": "Mumbai Accident News: EV Crashes Into Clothes Showroom At Grant Road, Videos Go Viral",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "India",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mumbai Accident News: EV Crashes Into Clothes Showroom At Grant Road, Videos Go Viral",
+     "title_en": "Mumbai Accident News: EV Crashes Into Clothes Showroom At Grant Road, Videos Go Viral",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTi10aVFpNEpxWlVOQkdnN20zOXhYSnhhZksxeERraXhWakRtREpaYjFhYnZiZUp2eWxsZ0xya0s5OUFzSWhYVWIwTlh2SnRaZDhiMU5VMkZHUnVqeml2Vy1aTk1KX2RKb2IzQ213bW9IQUVJZnpHcE4tZkJLVkxvX1hQUEItVmhTMnBVc1hZNUhmZG5nUWk0a2VROFViZnJ6TmRxR2pRUlFsTHFkUkdURlN3akRudHR4eDdheEg1c9IBxAFBVV95cUxOZ2hRcEQxTUszcF92MjJ4ZmI0akJXNHExOEtnc3hrcGJOaFZnV2U2VTFyRkV2NExNTWhFeXFCMkFYajdOb292WWthOVROSDhIbkIyWEJjOVJBNVVHdXFRUnJsbU5LYTdtR0xYMnU1QV8xMXYzOEMxNXVfSHg3dUZfdWNJQWlPeWV4NmxFbzNCMkJkejdhcVJlUlFTeWNldE5KVUtvc1FZV3h4c01FM1BBU2tLWWd0bF8zODVUaW9uX2NnSk41?oc=5",
+     "outlet": "Free Press Journal",
+     "lang": "en",
+     "published": "2026-12-25T05:35:29+00:00"
     }
    ]
   },
