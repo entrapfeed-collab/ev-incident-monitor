@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T01:30:19+00:00",
- "count": 300,
+ "generated": "2026-12-28T07:52:04+00:00",
+ "count": 303,
  "incidents": [
   {
    "id": 450,
@@ -31,6 +31,34 @@
    ]
   },
   {
+   "id": 454,
+   "first_seen": "2026-12-27T20:16:00+00:00",
+   "last_seen": "2026-12-27T20:16:00+00:00",
+   "headline": "Colisão entre Fox e BYD na BR-470 deixa mulher e criança feridas em Pouso Redondo",
+   "headline_orig": "Colisão entre Fox e BYD na BR-470 deixa mulher e criança feridas em Pouso Redondo",
+   "lang": "pt",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Brazil",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Colisão entre Fox e BYD na BR-470 deixa mulher e criança feridas em Pouso Redondo",
+     "title_en": "Colisão entre Fox e BYD na BR-470 deixa mulher e criança feridas em Pouso Redondo",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkhCeXp5SGhMZFlHVVpOM3YtTFlzOE1uS1p0MFZnR1UyZks0dlN3eEtwMjVVeWt0SkxHamhRYUJXYkFmb296VS1sYlhTNENJTEVQNU9uOVN5T254enZBeFFmQjFBR0VkR2xTVUVtdU1Ydnd2TERmOE1nRmJidF9OdG8tOExsb3BMVkQ2YXpoS21QN0M3bE0zNzZJYTN5Qk1ST2JxNU1qR1pFM01IWUFueA?oc=5",
+     "outlet": "RWTV",
+     "lang": "pt",
+     "published": "2026-12-27T20:16:00+00:00"
+    }
+   ]
+  },
+  {
    "id": 446,
    "first_seen": "2026-12-27T18:20:00+00:00",
    "last_seen": "2026-12-27T18:20:00+00:00",
@@ -55,6 +83,62 @@
      "outlet": "FM Gente",
      "lang": "es",
      "published": "2026-12-27T18:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 453,
+   "first_seen": "2026-12-27T17:21:24+00:00",
+   "last_seen": "2026-12-27T17:21:24+00:00",
+   "headline": "Tesla and truck crash injures child near Safeway, Dixon CA",
+   "headline_orig": "Tesla and truck crash injures child near Safeway, Dixon CA",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Canada",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla and truck crash injures child near Safeway, Dixon CA",
+     "title_en": "Tesla and truck crash injures child near Safeway, Dixon CA",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWpKZFZqTzB2T21xSThHWGNNVmI0NTBRNWw4dE5fRnZnaVJmb3pCeTEzMHQ4WVh2YUdpM3FoNjhVd2prd0xBUGhzUWxIYjV2ZTlrdnRpMkI1TFh5dGhLa2VFNmxHUVhENXVpSkN4bjhxYlpsX0lVZjQ0QXNkM0pJNGd5MnU5ZzF3OVNEX01zVWh4S2JMV2xmSHFGbC1uWHpxNVEzeDVqcDVENEM2a1VaTGxrU1E?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-27T17:21:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 455,
+   "first_seen": "2026-12-27T15:49:37+00:00",
+   "last_seen": "2026-12-27T15:49:37+00:00",
+   "headline": "현대차 아이오닉 6 N '침묵의 폭발' 고성능 전기차의 새로운 기준",
+   "headline_orig": "현대차 아이오닉 6 N '침묵의 폭발' 고성능 전기차의 새로운 기준",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Hyundai",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "현대차 아이오닉 6 N '침묵의 폭발' 고성능 전기차의 새로운 기준",
+     "title_en": "현대차 아이오닉 6 N '침묵의 폭발' 고성능 전기차의 새로운 기준",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RX2VfRW1CeVNIWHM0T1VMMVFvRlR0VzZocG5ZaF9QZmpnMzhTQ1R0QVJuZmU2VHFKQWNDenVGenpMT2hOSHNsdzFabExBZF91QVhJUWtaSXpFUHQzaGc?oc=5",
+     "outlet": "다나와 자동차",
+     "lang": "ko",
+     "published": "2026-12-27T15:49:37+00:00"
     }
    ]
   },
@@ -250,7 +334,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 4,
    "sources": [
     {
      "title": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
@@ -267,6 +351,14 @@
      "outlet": "Yahoo新聞",
      "lang": "zh",
      "published": "2026-12-27T05:53:19+00:00"
+    },
+    {
+     "title": "討論牆 | 三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+     "title_en": "討論牆 | 三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55MDJqa0dYczdIbTJ4NWdEOUxrQ3VmeUsxSGg5aGstcjNkTlMwQjlDNDhnUzBybTRrbmh1QnItVlJ3T29UYldEM0pJeDdYNU9ocm1QQXQ5THljZ2F3aFF3M0UyOTQ?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2026-12-27T09:49:58+00:00"
     },
     {
      "title": "三重大都會公園旁車禍！男騎士逆騎遭撞噴8旬翁騎電動車逆向遭撞亡",
@@ -2312,7 +2404,7 @@
   {
    "id": 338,
    "first_seen": "2026-12-23T03:01:21+00:00",
-   "last_seen": "2026-12-24T12:44:29+00:00",
+   "last_seen": "2026-12-27T15:19:02+00:00",
    "headline": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
    "headline_orig": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
    "lang": "en",
@@ -2326,7 +2418,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 5,
+   "n_reports": 6,
    "sources": [
     {
      "title": "Tesla detected truck 11.2 seconds before fatal crash but failed to brake, US doctor's family alleges...",
@@ -2367,6 +2459,14 @@
      "outlet": "CTV News",
      "lang": "en",
      "published": "2026-12-24T12:44:29+00:00"
+    },
+    {
+     "title": "Tesla Autopilot Detected Truck 11 Seconds Before Crash but Failed to React, Lawsuit Claims",
+     "title_en": "Tesla Autopilot Detected Truck 11 Seconds Before Crash but Failed to React, Lawsuit Claims",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1JPbmhRQ3U5SHUwVnJRd19zajdhSzNEWDJaeExUanBxNHd2MUMxZnYwdXZka0gtRmd6QzhLWmpVMHFZbWsxQ1B1WWN1UHlIMWZjbXg4RWVYSjlPSFQ1eFFZalFtYjlXYk5HemxWVy1FaXp4TjFZRlVPMENNY3dqTHNIZXFVSnpuWU1ndHRhcWk2N3ljYXI0ZmUyM3pwSlFWVEZsR0Itb1ZvYmM3SzdqUWxpQjZMS1hubUE?oc=5",
+     "outlet": "Pakistan Matters",
+     "lang": "en",
+     "published": "2026-12-27T15:19:02+00:00"
     }
    ]
   },
@@ -3926,7 +4026,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 81,
+   "n_reports": 82,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -4523,6 +4623,14 @@
     {
      "title": "Widow Sues Tesla Over Fatal Illinois Truck Crash",
      "title_en": "Widow Sues Tesla Over Fatal Illinois Truck Crash",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaldEQlBxVjU5LXdLQXZQUEY3UGlxR05FN2tYQ0MxVl9tZTQyM21mU3NZdkdqazllUVF1T0Jvck5MaHp6MTJKcnBtcThIQndsWFRFNFNLalNyZndHQjJDMGYyXzdXSUF4RmhVazZkeGtkNlpKUDhKYkljVzBZSDBvTmlyNHg?oc=5",
+     "outlet": "JFeed",
+     "lang": "en",
+     "published": "2026-12-25T13:00:00+00:00"
+    },
+    {
+     "title": "Tesla Sued Over Doctor's Fatal Illinois Truck Crash",
+     "title_en": "Tesla Sued Over Doctor's Fatal Illinois Truck Crash",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaldEQlBxVjU5LXdLQXZQUEY3UGlxR05FN2tYQ0MxVl9tZTQyM21mU3NZdkdqazllUVF1T0Jvck5MaHp6MTJKcnBtcThIQndsWFRFNFNLalNyZndHQjJDMGYyXzdXSUF4RmhVazZkeGtkNlpKUDhKYkljVzBZSDBvTmlyNHg?oc=5",
      "outlet": "JFeed",
      "lang": "en",
