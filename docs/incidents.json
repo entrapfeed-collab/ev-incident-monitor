@@ -1,7 +1,143 @@
 {
- "generated": "2026-12-28T07:52:04+00:00",
- "count": 303,
+ "generated": "2026-12-28T13:25:37+00:00",
+ "count": 309,
  "incidents": [
+  {
+   "id": 458,
+   "first_seen": "2026-12-28T12:40:02+00:00",
+   "last_seen": "2026-12-28T12:40:02+00:00",
+   "headline": "Polizei-News Lüneburg, 28.12.26: Einbrüche in Lüneburg, Elektrofahrzeug brennt in Oetzen, 27-Jähriger betrunken in Uelzen",
+   "headline_orig": "Polizei-News Lüneburg, 28.12.26: Einbrüche in Lüneburg, Elektrofahrzeug brennt in Oetzen, 27-Jähriger betrunken in Uelzen",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Polizei-News Lüneburg, 28.12.26: Einbrüche in Lüneburg, Elektrofahrzeug brennt in Oetzen, 27-Jähriger betrunken in Uelzen",
+     "title_en": "Polizei-News Lüneburg, 28.12.26: Einbrüche in Lüneburg, Elektrofahrzeug brennt in Oetzen, 27-Jähriger betrunken in Uelzen",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdWIwQlJsNW1WSzZQeVhoRU12OXJJSHp5ZjdLeXlMTXAxZmpWRTgyMzViTVlLTmZpUzQ1OWpoYXNvM2NDSkZYRG5Da05UcWk1WjFsSHlzb1F0OUNuZ2FuTHJ4aWtzbnY4VVlqUUtydUZSd0ZrYy1FYW82ekRZUGZLMlVjd09BSmd4QmtVTjdONzVJbTlkLWdqMzZVOE9qb3VONDhDa1E5Qk9tTGl2RlY0a0hmOA?oc=5",
+     "outlet": "News.de",
+     "lang": "de",
+     "published": "2026-12-28T12:40:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 459,
+   "first_seen": "2026-12-28T10:48:00+00:00",
+   "last_seen": "2026-12-28T10:48:00+00:00",
+   "headline": "München: Elektrofahrzeug brennt in Garage in Großhadern",
+   "headline_orig": "München: Elektrofahrzeug brennt in Garage in Großhadern",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "München: Elektrofahrzeug brennt in Garage in Großhadern",
+     "title_en": "München: Elektrofahrzeug brennt in Garage in Großhadern",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDYyM05NSVdSM1dMcE82V0FUcXNHTDRrMVJyU2Jsa3VsWUJYcUNkbzE1NzUyUWdXYjg2bG9WM3BSOWpSamJvallSRnRSMkZjazBhaFRPOHpaejNLM2h1WWNSd2JiLUxzMjVhemF4azRmQmtLb2ZvbklsNGJIVmY1SjlhQTlHZnhFX29TeG5zdjMtdVFScjM1VzhpUGJxZw?oc=5",
+     "outlet": "Newsflash24",
+     "lang": "de",
+     "published": "2026-12-28T10:48:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 462,
+   "first_seen": "2026-12-28T08:16:34+00:00",
+   "last_seen": "2026-12-28T09:21:56+00:00",
+   "headline": "Mobil Listrik Ngegas Tak Terkontrol di Gedung Parkir: Terjun Lalu Terbakar",
+   "headline_orig": "Mobil Listrik Ngegas Tak Terkontrol di Gedung Parkir: Terjun Lalu Terbakar",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 4,
+   "sources": [
+    {
+     "title": "Mobil Listrik Ngegas Tak Terkontrol di Gedung Parkir: Terjun Lalu Terbakar",
+     "title_en": "Mobil Listrik Ngegas Tak Terkontrol di Gedung Parkir: Terjun Lalu Terbakar",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzZLUmFWbkU4RzgycDcyN1dlOWJ2LTlKM2FHUWxybXlZRk85TWcxTktKQWZIMHZkM0RRdTNPc1dsRjRBU2hLbmVaSFladWphRnkweDNyeWVRZ3lTT3NYcXo0Q2hSVHM3a3N0TlBtUkhHd2VvTnQtR2tGZzh0OVJvSlh6ZHZHa0Yyc3hsWVhucVlzZUhxMjN1dWxLdTQxYkJ4bzhTYmZTMmZnNFVfSmNlWlUydFM4T002M3lZ0gHAAUFVX3lxTFBaREQ2ZXFPejR5eG5wSFdaOFAxcVJZUzJEeXV0TWJmbnBQNlh2OU9DeUxvY0tmQXlQX2pKV01RN0RWNkh2X05YWmlUNkItZEtmVWR4TDhqelJrN01GOXpsLU9mUmE5QWJmWVJ5aUp6NkVRcUdpRzRSZjNRVTNIaUxYZloxY09RQkVLajZncFprUWxTaXdtWkxPUzRDV0tVNnVXamw5R0J4aXNTQ2dZUlR1SS1CZkthQ2pTYUNPTUFsSQ?oc=5",
+     "outlet": "detikOto",
+     "lang": "id",
+     "published": "2026-12-28T08:16:34+00:00"
+    },
+    {
+     "title": "Mobil Listrik Maxus Mifa 7 Terjun 20 Meter dan Terbakar di Hong Kong",
+     "title_en": "Mobil Listrik Maxus Mifa 7 Terjun 20 Meter dan Terbakar di Hong Kong",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXdMa0Zqa2VmQlNJU0ZHc3JoOGlFVTNiVVM0ZUU5TFJUQmR4cjR5VE9CNWVjYTZpbFN4czRES3F5UjBvelFFbWRDNlJkOXMteTh1SjY4QW5WTHpmVU4xTmUxUzNKS2ZoWVhobFZwbGtvb08zeUZtdWZjN3BYTUNPVEN6SXlMVktpbW8zXw?oc=5",
+     "outlet": "gadget.qoo10.co.id",
+     "lang": "id",
+     "published": "2026-12-28T08:36:37+00:00"
+    },
+    {
+     "title": "Mobil Listrik Maxus Mifa 7 Terjun dan Terbakar di Hong Kong",
+     "title_en": "Mobil Listrik Maxus Mifa 7 Terjun dan Terbakar di Hong Kong",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wdklfUVRWSXFMVlNYTVk0UXR1MEFFOV9SRndnUVdKdU10bjhPMzhpam5zY2t1V0Nxa3JPTW1zQXc2SG9oaEJZYzJTeUhKNGZSR2RQM2p0OVlsQ3NkSXZfWS1iNlpJT1ZkcjR2QWsxUDk?oc=5",
+     "outlet": "www.suaralandak.co.id",
+     "lang": "id",
+     "published": "2026-12-28T09:17:29+00:00"
+    },
+    {
+     "title": "Mobil Listrik Maxus Mifa 7 Terjun 20 Meter dan Terbakar",
+     "title_en": "Mobil Listrik Maxus Mifa 7 Terjun 20 Meter dan Terbakar",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yeFFIOUxWRC1mb01pbG52QnZkRUxZTEVuYUVoOVBHT2pRbnN2MVA1dXYyVW9FQ3gwUEprYncyYzh2alBQRThZaWRnWWVuRWdnUkxxQU1tdnkwOUtYX3pUR3oxSXVzMi10N0E?oc=5",
+     "outlet": "BeritaJejaring.co.id",
+     "lang": "id",
+     "published": "2026-12-28T09:21:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": 461,
+   "first_seen": "2026-12-28T04:00:00+00:00",
+   "last_seen": "2026-12-28T04:00:00+00:00",
+   "headline": "[연말기획/BYD 1년②] 사고 수리 9.8일…판금 5곳뿐",
+   "headline_orig": "[연말기획/BYD 1년②] 사고 수리 9.8일…판금 5곳뿐",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "[연말기획/BYD 1년②] 사고 수리 9.8일…판금 5곳뿐",
+     "title_en": "[연말기획/BYD 1년②] 사고 수리 9.8일…판금 5곳뿐",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82QWpmM2J1NEZ6amdZRFVFRk9oZjl0aFZHZHUzRGZGQzI5Q1dPZUZMS00wZmpmUmg2VXJneGxPeU91dXNkX3E2dWRJVUoycDViT3cwNXVzZ21NeDQ2NWtDSmx2Sk11NV9M?oc=5",
+     "outlet": "자본시장뉴스",
+     "lang": "ko",
+     "published": "2026-12-28T04:00:00+00:00"
+    }
+   ]
+  },
   {
    "id": 450,
    "first_seen": "2026-12-27T23:05:16+00:00",
@@ -167,6 +303,34 @@
      "outlet": "ThePrint",
      "lang": "en",
      "published": "2026-12-27T15:48:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": 460,
+   "first_seen": "2026-12-27T15:41:48+00:00",
+   "last_seen": "2026-12-27T15:41:48+00:00",
+   "headline": "法国雷诺逾千电动车涉起火风险需停驶",
+   "headline_orig": "法国雷诺逾千电动车涉起火风险需停驶",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Hong Kong",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "法国雷诺逾千电动车涉起火风险需停驶",
+     "title_en": "法国雷诺逾千电动车涉起火风险需停驶",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZk5ZTWlDWmU5cktXTnliRXpxNHV2SXhVdHVpTnNlMXN4aTRCUHM0NUxoamxLcXdPX1FMbF9wLWl0UE94bDZVRXoxZHhUcVNTV205RDVtaFl0YzFYNk12WWw3dl9RMlJHaFJ0LUlZRThEN1doQjRyVEhxNzRVZ09scG45bmFPLXlQZVlBa0tn?oc=5",
+     "outlet": "TDM",
+     "lang": "zh",
+     "published": "2026-12-27T15:41:48+00:00"
     }
    ]
   },
@@ -725,7 +889,7 @@
   {
    "id": 418,
    "first_seen": "2026-12-26T11:19:28+00:00",
-   "last_seen": "2026-12-26T11:19:28+00:00",
+   "last_seen": "2026-12-28T08:41:58+00:00",
    "headline": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
    "headline_orig": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
    "lang": "en",
@@ -738,7 +902,7 @@
    "model": "",
    "country": "United Kingdom",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
@@ -747,6 +911,14 @@
      "outlet": "Diari ARA",
      "lang": "en",
      "published": "2026-12-26T11:19:28+00:00"
+    },
+    {
+     "title": "Renault Grubu'nun Alpine A390 modelinde yangın riski! 2 bin 200 elektrikli otomobil geri çağrılıyor | Otomobil Haberleri",
+     "title_en": "Renault Grubu'nun Alpine A390 modelinde yangın riski! 2 bin 200 elektrikli otomobil geri çağrılıyor | Otomobil Haberleri",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOXhDLVJWSWF1TUhqSUVOS0otN2Z6MllQb2ZlMjQzNW1RM05GVVZQYjlmbkg2NXd6LVdGamhDZVdVOHMxZ2g5MUtyVGRUci1JczFCUks5ZEZubGh4TDVtdDFIX0hra015LVJvdF9kbVVFSFFYWExhYmdFam8zbGM3dUNZLWVDcnZ0RVFibVU2SXI4X1JrcFh2bDh6Qk1xWGhtQXhCcDdHOElORl9VUTJyWjdCallhSm1rUHE2Mkppc3hHNkl3R0k2VXdmSHJ2UDhl?oc=5",
+     "outlet": "GZT",
+     "lang": "tr",
+     "published": "2026-12-28T08:41:58+00:00"
     }
    ]
   },
@@ -780,7 +952,7 @@
   },
   {
    "id": 449,
-   "first_seen": "2026-12-26T08:38:39+00:00",
+   "first_seen": "2026-12-26T07:59:28+00:00",
    "last_seen": "2026-12-26T08:38:39+00:00",
    "headline": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
    "headline_orig": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
@@ -794,8 +966,16 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
+    {
+     "title": "Tesla with 7 teens crashes into house in Næstved",
+     "title_en": "Tesla with 7 teens crashes into house in Næstved",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaU1HWmRkT3pUUm94ZzNObDBWa2xxbnVseVduaGJLUGxXYXNveGxuOXVvdWdoQXc2b1l2TjhyN1dRdDRrZVdQeGVGOVlDY1RmWVp4ck16Rmg2dTVodlRxMjRSVjI4ekVON1FJU2JSbWVNRlFELXRpend4eUVGaHpfZ1N4d0xpcFlqX1E5NF9BdjRsUQ?oc=5",
+     "outlet": "The Copenhagen Post",
+     "lang": "en",
+     "published": "2026-12-26T07:59:28+00:00"
+    },
     {
      "title": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
      "title_en": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
@@ -832,6 +1012,34 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "lang": "en",
      "published": "2026-12-26T02:41:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": 457,
+   "first_seen": "2026-12-25T21:59:48+00:00",
+   "last_seen": "2026-12-25T21:59:48+00:00",
+   "headline": "Taxi driver recounts near-miss with Maxus MIFA 7, urges safety checks on mainland EVs after Robinson Road fatal crash",
+   "headline_orig": "Taxi driver recounts near-miss with Maxus MIFA 7, urges safety checks on mainland EVs after Robinson Road fatal crash",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "New Zealand",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Taxi driver recounts near-miss with Maxus MIFA 7, urges safety checks on mainland EVs after Robinson Road fatal crash",
+     "title_en": "Taxi driver recounts near-miss with Maxus MIFA 7, urges safety checks on mainland EVs after Robinson Road fatal crash",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU21jYzBVcE1zcGdTei1kT0tkQWI5b0pwQzlSYWhzU3RsWFpLQ0tPNS12cnBhRUFPX1VLSFY4WGRnRGxUVUs4RVJCSTFIRVAtZGhEOFAxcDlqY3p0eVNnWTZOTXhKbUgyYlM4ZmxJcVl3ckl2NnpaS3psRFgxamJJd0RyVjhZNjhUSnhzOTB1V2YwdHV2UVQ2Zk9OWndWRGNfR3I2TlVHcS0zZGtOelhaTWt2UVJNczJMUkZXOTJNTVNwM1hEVGN1THZ1QkZrTjdOeHlxNnVMc2kwaURC?oc=5",
+     "outlet": "Dimsum Daily",
+     "lang": "en",
+     "published": "2026-12-25T21:59:48+00:00"
     }
    ]
   },
@@ -4013,7 +4221,7 @@
   {
    "id": 264,
    "first_seen": "2026-12-21T19:10:31+00:00",
-   "last_seen": "2026-12-27T20:18:29+00:00",
+   "last_seen": "2026-12-28T10:01:13+00:00",
    "headline": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "headline_orig": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "lang": "en",
@@ -4026,7 +4234,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 82,
+   "n_reports": 84,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -4683,6 +4891,22 @@
      "outlet": "다나와 자동차",
      "lang": "ko",
      "published": "2026-12-27T20:18:29+00:00"
+    },
+    {
+     "title": "Tesla sued over fatal Autopilot semi-truck crash that killed US doctor",
+     "title_en": "Tesla sued over fatal Autopilot semi-truck crash that killed US doctor",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdXl5alcwNUloamJZcEhNNDBMcmxiU3VJX0V1Yl8xSVZPb3RiNnBGRHhhbFN0UUJEbm9QRDlsdlB3WlQtNm5ncHlXbGNjQzhvSU9Kb1NiUmNjdWQ3ZXEyT3J6czRoOGlhZklhaUxDbXBad05XOUdKOUFOcEdtcDlhRUFZbFJoeDdNRGhJcE9HbmFlRm9DZDlSeGJ6Ykh2VHp4RnZHeXJWTVBjNmdRN09LM20yQWd4WlQ0WU5wcENzTzNRdmdTRVgtdmtkdW9VR1IyOVA2Q2NB?oc=5",
+     "outlet": "Team-BHP",
+     "lang": "en",
+     "published": "2026-12-28T09:21:41+00:00"
+    },
+    {
+     "title": "Tesla sued over fatal crash tied to driver-assistance technology",
+     "title_en": "Tesla sued over fatal crash tied to driver-assistance technology",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWdDWm5nM2E4cWxKdC01UE9ZOVNWMWxZOXkxeUQ5ZlBSMXVtSzRXQlMzMXdrUl9ScjBJUUplWF9lc2JkemMzTE1CU1ZuQXBrVURETkY3WmtJa2hCSkN1ZGY1MllQUVM3UHoyR2JHQXlOX3hId1g1dmJpRkpfR21JQUZ2WE01Y3ZjNTh3X3owOWJtY19LSFNZdm1qVlZWQW5IY0lvX3J3?oc=5",
+     "outlet": "Maryland Daily Record",
+     "lang": "en",
+     "published": "2026-12-28T10:01:13+00:00"
     }
    ]
   },
