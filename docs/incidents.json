@@ -1,7 +1,35 @@
 {
- "generated": "2026-12-28T13:25:37+00:00",
- "count": 309,
+ "generated": "2026-12-28T19:10:26+00:00",
+ "count": 311,
  "incidents": [
+  {
+   "id": 465,
+   "first_seen": "2026-12-28T19:01:33+00:00",
+   "last_seen": "2026-12-28T19:01:33+00:00",
+   "headline": "Baden-Württemberg, News, Regional: Pedelec-Fahrerin bei Unfall in Bietigheim-Bissingen schwer verletzt",
+   "headline_orig": "Baden-Württemberg, News, Regional: Pedelec-Fahrerin bei Unfall in Bietigheim-Bissingen schwer verletzt",
+   "lang": "de",
+   "category": "micromobility",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Austria",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Baden-Württemberg, News, Regional: Pedelec-Fahrerin bei Unfall in Bietigheim-Bissingen schwer verletzt",
+     "title_en": "Baden-Württemberg, News, Regional: Pedelec-Fahrerin bei Unfall in Bietigheim-Bissingen schwer verletzt",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZGtUTEtmV0VBSENxazdsS3RSLWdtY19YX2g1ZjJjWlFsX3V4SDJ3cEUzOEJ6RHhlVzVMQ3BuXzJsWU8yM3R1eGlDdlptQ2hkUVBEcWxPVWFDNEpseGo3bVR6cTBrRzFYZ2RwVzJFZkRoS3ZLcVpoQ2RnMG9Gd2NDaU40SjBRRklvQVFLNlVnREgxbDQzSzMtYXNBdk9iT09DTVdB?oc=5",
+     "outlet": "tixio - Nachrichten",
+     "lang": "de",
+     "published": "2026-12-28T19:01:33+00:00"
+    }
+   ]
+  },
   {
    "id": 458,
    "first_seen": "2026-12-28T12:40:02+00:00",
@@ -55,6 +83,34 @@
      "outlet": "Newsflash24",
      "lang": "de",
      "published": "2026-12-28T10:48:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 464,
+   "first_seen": "2026-12-28T09:05:00+00:00",
+   "last_seen": "2026-12-28T09:05:00+00:00",
+   "headline": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
+   "headline_orig": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Renault",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
+     "title_en": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeWVvSkQ1YkozNnhKNWR4STllSldleDYwWjUwNXM2VmZBMllzWGpTM2syMzZkWGsxcTNPMkkyS243WUZHQktCZTdkLS1FUGppbWlSQXYxa1FJVndXcHVRa1pWclZyTTFHaVdadl84YUUzTzFIVXBIdFdCa0JuRDVLa1ZmcURaZDNrRmNmLURwZ0hqVUZJelN5aXA0eExaaUE3enRGSDRCVjQ5WGc4clFQc0xkZnYwVVl5VWtqbkV5MmhxZjBBU2c?oc=5",
+     "outlet": "FOCUS online",
+     "lang": "de",
+     "published": "2026-12-28T09:05:00+00:00"
     }
    ]
   },
@@ -4234,7 +4290,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 84,
+   "n_reports": 85,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -4883,6 +4939,14 @@
      "outlet": "CentralBatam",
      "lang": "id",
      "published": "2026-12-27T07:52:36+00:00"
+    },
+    {
+     "title": "Keluarga Gugat Tesla atas Kecelakaan Fatal Model 3 di Illinois",
+     "title_en": "Keluarga Gugat Tesla atas Kecelakaan Fatal Model 3 di Illinois",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MMEpkQ0NxOEhWcFd1enU0N0o0YlREUTQ1UGktSzVESlVoeWFhaVJhWXpTYUwwbzZaZlhlSm1FblR4QUt5XzZUV0JZZXFLOXI0aVVNSjRGdWI2QnVlWHYyLXRxblRKaS15ZVY2OS00dVVJUFJNLXpDVHVn?oc=5",
+     "outlet": "Limapagi",
+     "lang": "id",
+     "published": "2026-12-27T07:57:25+00:00"
     },
     {
      "title": "사이버트럭 사망 사고 유가족, 테슬라 상대 소송 제기",
