@@ -1,11 +1,140 @@
 {
- "generated": "2026-12-29T13:18:43+00:00",
- "count": 319,
+ "generated": "2026-12-29T19:14:13+00:00",
+ "count": 323,
  "incidents": [
+  {
+   "id": 477,
+   "first_seen": "2026-12-29T18:02:07+00:00",
+   "last_seen": "2026-12-29T18:02:07+00:00",
+   "headline": "Mercedes-Hybridfahrzeug ausgebrannt – Verdacht auf vorsätzliche Brandstiftung",
+   "headline_orig": "Mercedes-Hybridfahrzeug ausgebrannt – Verdacht auf vorsätzliche Brandstiftung",
+   "lang": "de",
+   "category": "hybrid/PHEV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Mercedes-Benz",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mercedes-Hybridfahrzeug ausgebrannt – Verdacht auf vorsätzliche Brandstiftung",
+     "title_en": "Mercedes-Hybridfahrzeug ausgebrannt – Verdacht auf vorsätzliche Brandstiftung",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1JHSm14UHprMUNNdXFmZmJIWFZ6MGc4SmVKOEhldlhyMWR3SndGWDdjZ3BIVnZoczBFZGNsWVJ6d2hUVTZ1UGJGdGFOV21ZUjVVOTk2VVBOeGloNWZUaFZadThVeXBRSFBCSWJXMm5nSktmWkZ6bktLZjdqQnBjZHZGQmQyVllCdXJpcmZubi1IZlNpX2NvdlpYLTdMSjZacXpiWnFRQ3YybnZWb1E?oc=5",
+     "outlet": "polizei.news",
+     "lang": "de",
+     "published": "2026-12-29T18:02:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 478,
+   "first_seen": "2026-12-29T15:47:45+00:00",
+   "last_seen": "2026-12-29T15:47:45+00:00",
+   "headline": "E-Auto brennt: Anwohner hören vermeintliche Explosionen",
+   "headline_orig": "E-Auto brennt: Anwohner hören vermeintliche Explosionen",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Austria",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "E-Auto brennt: Anwohner hören vermeintliche Explosionen",
+     "title_en": "E-Auto brennt: Anwohner hören vermeintliche Explosionen",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEE5UG5aYmFGbGZuR3NBSTItR1UtV0tlTk5CZDlJWXFoMm92OGtWSkVGTURNM1VfMkJ2VmFaYjIyaU43THZLT0tyeTZVLW1xelVlSUNaSGdQR1VraTFLMzVnVFY3WEoxRlpZb0ZpWEtRcmM2aUVQSExwR21IQTd2WFZrQ0tiWFFIc2dYQW5VWHozTmJFTjJPTXA3SklIN0tCSS1DWGhRWUpzakd4ZXZhS3FmbF9ickdGQnNF?oc=5",
+     "outlet": "MOPO",
+     "lang": "de",
+     "published": "2026-12-29T15:47:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": 476,
+   "first_seen": "2026-12-29T14:05:13+00:00",
+   "last_seen": "2026-12-29T14:05:13+00:00",
+   "headline": "YouTuber Buys an $80,000 Jaguar I-Pace EV for $4,500—Then Finds a Federal Fire Warning and a Buried Electrical Fault",
+   "headline_orig": "YouTuber Buys an $80,000 Jaguar I-Pace EV for $4,500—Then Finds a Federal Fire Warning and a Buried Electrical Fault",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Jaguar",
+   "model": "I-Pace",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "YouTuber Buys an $80,000 Jaguar I-Pace EV for $4,500—Then Finds a Federal Fire Warning and a Buried Electrical Fault",
+     "title_en": "YouTuber Buys an $80,000 Jaguar I-Pace EV for $4,500—Then Finds a Federal Fire Warning and a Buried Electrical Fault",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHUzYmJuSE1MVkJ3dWY1V212emNxUDdPbHhhOTBwelg3Rzd5aTQyRS1hZXRGV2lBUkRycXlhSzczZUFLMUhsbEc1M0JpbXFhZHVkNHhuYUw5Z0N1bGpwcFZ5eFJOX3ktME95elFXMDNMV0hESnNSa2NzcXJsaGotUTVVaEpUd3ZCdm9MMUx6b2xSVGM0SzRtSHNJZXRweUNfcHpNQWxZU0pVeGc4YVJHeUZRc2NQbTZJUjE3cWdHanZmRnlmTDBJRUVOOTF2VHAzUlVGZTMtMlZXZw?oc=5",
+     "outlet": "MotorBiscuit",
+     "lang": "en",
+     "published": "2026-12-29T14:05:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": 479,
+   "first_seen": "2026-12-29T13:45:00+00:00",
+   "last_seen": "2026-12-29T14:04:58+00:00",
+   "headline": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
+   "headline_orig": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "entrapment/extrication",
+   "types": [
+    "entrapment/extrication",
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 3,
+   "sources": [
+    {
+     "title": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 國際",
+     "title_en": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 國際",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lQkY5aTZpU2J5ZllWUGt4ZkRfWkoyLVhnYWRib3dTZmh3a1JMb3pzNzl4eXg3WW9UR1YySGJZQkxkNWwtUXNieVp5Q250WUJEVzd4YkJqa3dEQy0wdWZN?oc=5",
+     "outlet": "中央社 CNA",
+     "lang": "zh",
+     "published": "2026-12-29T13:45:00+00:00"
+    },
+    {
+     "title": "特斯拉車門把手設計恐使人受困　美擴大調查370萬輛車",
+     "title_en": "特斯拉車門把手設計恐使人受困　美擴大調查370萬輛車",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0pqemkzbFR4bk1PRGZJSHhEX0IzV0dZcXJsOUx0ZWNZWFNneGFORE5vbERDZDZTdDFkR1ZkQS1oSVpsbDRMMkNuUVRDZkg0WVQ2OHlwOUNaRFFnUGt2aldtRlpSbzcwdHY1aUk4X01DNHNUbERIYWdVaWdLbTdCR3NzU1hwa2ZVcW42OWFkTVbSAV9BVV95cUxOY1hOQVo0d3hMeVJxTnhRRmpWMFVFWVJ4ZmdOcnMya05SSE40OWJpRzJBLUVCM2NSaFU2b0VMUGQ0bzltUFoxOW1aQnF3bnZJcWpyR0FhWEp0MWZ6WXRhbw?oc=5",
+     "outlet": "經濟日報",
+     "lang": "zh",
+     "published": "2026-12-29T13:54:45+00:00"
+    },
+    {
+     "title": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
+     "title_en": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CMU5DMndoRHRBamF6cUpWYjNRcTJkNmR6YTB6YWp3S0ptTjA0eGVGdHA0QWZ3M0JrdXpPSkhBdTcycXZfaTZWN0FydGpkVm1WVWR5SGxidFFVTGFaT2dHcVBya1RNR25MOVpYcFRmamdIa2F5OFZOYjdTTQ?oc=5",
+     "outlet": "udn",
+     "lang": "zh",
+     "published": "2026-12-29T14:04:58+00:00"
+    }
+   ]
+  },
   {
    "id": 475,
    "first_seen": "2026-12-29T10:47:29+00:00",
-   "last_seen": "2026-12-29T10:48:43+00:00",
+   "last_seen": "2026-12-29T10:52:21+00:00",
    "headline": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
    "headline_orig": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
    "lang": "de",
@@ -18,7 +147,7 @@
    "model": "",
    "country": "Germany",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "Sechsstelliger Sachschaden: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
@@ -35,6 +164,14 @@
      "outlet": "n-tv.de",
      "lang": "de",
      "published": "2026-12-29T10:48:43+00:00"
+    },
+    {
+     "title": "E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+     "title_en": "E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZEs2ak1UZE5CZGt1TEpPdWJ1NXRtTDlQRzFvb0NRRFpjZlF6SWw2bVFQRVRqbTZ0U1MzM3hNSGp4MlZhVXhyeGdoZFUwUWRIdTRrN2cxYzV3MHFlU0JlYzBJSEtvYmhNWEY5Z3VFMXZBbXV1ZHlkWkpjeDRiM2JzM21qbW5MMGNqel9uWmMyQlZZWVJ0?oc=5",
+     "outlet": "SAT.1 Regional",
+     "lang": "de",
+     "published": "2026-12-29T10:52:21+00:00"
     }
    ]
   },
