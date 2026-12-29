@@ -1,7 +1,63 @@
 {
- "generated": "2026-12-29T02:12:49+00:00",
- "count": 315,
+ "generated": "2026-12-29T07:39:04+00:00",
+ "count": 317,
  "incidents": [
+  {
+   "id": 472,
+   "first_seen": "2026-12-29T03:10:00+00:00",
+   "last_seen": "2026-12-29T03:10:00+00:00",
+   "headline": "BYD brennt beim Schnellladen: Was steckt dahinter?",
+   "headline_orig": "BYD brennt beim Schnellladen: Was steckt dahinter?",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BYD brennt beim Schnellladen: Was steckt dahinter?",
+     "title_en": "BYD brennt beim Schnellladen: Was steckt dahinter?",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHZSVm4yNlJzNHJPc2hPQkN4OEZsSGZvREFPOFRwaXotdEhNTGpTZDQ4V3hOWnZfMHVBOGdZb05fRGh2YlNaWVBMMk1DXzY2VVFzYWR1WmRXT3pyY0s3TXpJcWh3VGoxbklHMU9hREtwb1JnNVduOU85QkZLaGxCSVJZYkNZemdyOEtfWm9HbWo4NXVPTzdrWnN4UQ?oc=5",
+     "outlet": "Autobild.de",
+     "lang": "de",
+     "published": "2026-12-29T03:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 471,
+   "first_seen": "2026-12-29T02:20:09+00:00",
+   "last_seen": "2026-12-29T02:20:09+00:00",
+   "headline": "Storm Diane Sparks Fire Destroying Hundreds of BYD Electric Vehicles at Spanish Port",
+   "headline_orig": "Storm Diane Sparks Fire Destroying Hundreds of BYD Electric Vehicles at Spanish Port",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "BYD",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Storm Diane Sparks Fire Destroying Hundreds of BYD Electric Vehicles at Spanish Port",
+     "title_en": "Storm Diane Sparks Fire Destroying Hundreds of BYD Electric Vehicles at Spanish Port",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3FQc01OY1ZQR0pHc3NUeFhVbTdhTTFyQnBCV1JmV0g3Sm9rVWlUUHVvSE1oWDFxQTNXRzZWVkcya2NUSk5VQWhYMGVyRUZ0SXBWVnRlTFBKanQyREJGQXNHZzR0UmVHWGd1STR6dTUzOG9kdjVMRW4xRFgyejFKUW0yV2Q5NENnWS1KbWducU9mLWhGYkJJYmVCZmlCdnlrMm9YLUVOVGU2ajljZVBmcFdhRE1KSU8zQm94Zg?oc=5",
+     "outlet": "citybuzz -",
+     "lang": "en",
+     "published": "2026-12-29T02:20:09+00:00"
+    }
+   ]
+  },
   {
    "id": 469,
    "first_seen": "2026-12-28T19:45:00+00:00",
