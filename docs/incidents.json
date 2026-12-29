@@ -1,7 +1,35 @@
 {
- "generated": "2026-12-28T19:10:26+00:00",
- "count": 311,
+ "generated": "2026-12-29T02:12:49+00:00",
+ "count": 315,
  "incidents": [
+  {
+   "id": 469,
+   "first_seen": "2026-12-28T19:45:00+00:00",
+   "last_seen": "2026-12-28T19:45:00+00:00",
+   "headline": "Un automobiliste achète une Tesla Model Y d'occasion directement auprès du constructeur et découvre un ancien accident grâce aux caméras embarquées",
+   "headline_orig": "Un automobiliste achète une Tesla Model Y d'occasion directement auprès du constructeur et découvre un ancien accident grâce aux caméras embarquées",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "Model Y",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Un automobiliste achète une Tesla Model Y d'occasion directement auprès du constructeur et découvre un ancien accident grâce aux caméras embarquées",
+     "title_en": "Un automobiliste achète une Tesla Model Y d'occasion directement auprès du constructeur et découvre un ancien accident grâce aux caméras embarquées",
+     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNclJEdE85QzRfNjAxdjJpbEVjNmJJX1pvX3lHRUJfWGVGYTAyU3JFZ3MxTnUwNVBudTVvY1lBeXZ6Vk5ISkt5LTg0TUNYWDJGZ25wMThkTU1aLWJYOG5LMWMzNUJFNkgzcTZfTmNpNGdmbXFMM2UtcnJuTDh0U05kQUlTbElOY3ZtUDdYLXBlT0laSEVHWEdaa0RkeUVhRDA5VXBkZmNHak5pbnRPMXJSQkFITjJZdVVwWjBXbjNMNGwtb3ZqM1U0aFJaUkFFdUM4UTlIb0JQNFBIZFUzM19CRTcybmlNQ053OXZPY3JPLVdUeXNVLW5OSlpWTTUtZHVld1VUUmxfVktzNm40Y210eUFraHJvOVpkLV9lVjM0cHZWbWxZSktxX0M4T3JnYWVpR2Jn?oc=5",
+     "outlet": "Les Numériques",
+     "lang": "fr",
+     "published": "2026-12-28T19:45:00+00:00"
+    }
+   ]
+  },
   {
    "id": 465,
    "first_seen": "2026-12-28T19:01:33+00:00",
@@ -27,6 +55,63 @@
      "outlet": "tixio - Nachrichten",
      "lang": "de",
      "published": "2026-12-28T19:01:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": 467,
+   "first_seen": "2026-12-28T18:29:08+00:00",
+   "last_seen": "2026-12-28T18:29:08+00:00",
+   "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+   "headline_orig": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+     "title_en": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2xzZUdJUXpoekZxVWpHNDJkZWJlZUNzS2dlVl83WXZlNFAweTFuOXRIX3lIQjFaQlNpLW5hSEdlajl4VmJIc3VzQlk5RXhha3NKbExkSWtmb1BPaWtsc1ZCckI2OHcyb1VydFg1VmFxc3NSQ3gtbFJYaWhwMUl4aVMwNDMwVkI5aENhQ3BzVEFEX0VlVm5Ub3owMnBZYUVid0VQZ3RkaE1aZk54ZXVB?oc=5",
+     "outlet": "Sowetan",
+     "lang": "en",
+     "published": "2026-12-28T18:29:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": 470,
+   "first_seen": "2026-12-28T14:14:03+00:00",
+   "last_seen": "2026-12-28T14:14:03+00:00",
+   "headline": "Okul Önünde Elektrikli Otomobil Yandı: Kısa Süreli Panik Yaşandı",
+   "headline_orig": "Okul Önünde Elektrikli Otomobil Yandı: Kısa Süreli Panik Yaşandı",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Okul Önünde Elektrikli Otomobil Yandı: Kısa Süreli Panik Yaşandı",
+     "title_en": "Okul Önünde Elektrikli Otomobil Yandı: Kısa Süreli Panik Yaşandı",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakItbVBLeTZpV1VWZW1MMHFfMWJlVnd1ODQxMHFualYtaTllZlJ4Y3p3STRXZENZTnFyRHY0OGNiZEUycjB4Q25QcUd0cGJjUW5SZ2xBNXFLd3h3eE41OEJDcFlrQmZ4cW5LMFlIb2ZBUW4zX1A4dWdzSVFxX2lJcFo4UkpQVlNxWVJGTEplWDI?oc=5",
+     "outlet": "Bodrum Olay Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-28T14:14:03+00:00"
     }
    ]
   },
@@ -191,6 +276,34 @@
      "outlet": "자본시장뉴스",
      "lang": "ko",
      "published": "2026-12-28T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 468,
+   "first_seen": "2026-12-28T01:09:00+00:00",
+   "last_seen": "2026-12-28T01:09:00+00:00",
+   "headline": "Man killed in e-bike crash; driver charged with murder, police say",
+   "headline_orig": "Man killed in e-bike crash; driver charged with murder, police say",
+   "lang": "en",
+   "category": "micromobility",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United Kingdom",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Man killed in e-bike crash; driver charged with murder, police say",
+     "title_en": "Man killed in e-bike crash; driver charged with murder, police say",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNURVT2d4cXp4SkYxT2Y3V3k1dFlnYVJVb3NrNnZ1SXBGSExyQXNSQld5bkV5MHN3b0s1SXVaVTl3dmxyUEt4Y2tOX1QxcVFYMjZzSkRDbWRfMk1VZnMxU0NseVpER3hQWkF3aVdhZFByX3p2Y1V1anJ6bG5HRUp2YWVOQmxXNmFsWkloYkVhY3NYUTR5dGRlRWZB?oc=5",
+     "outlet": "WBTV",
+     "lang": "en",
+     "published": "2026-12-28T01:09:00+00:00"
     }
    ]
   },
