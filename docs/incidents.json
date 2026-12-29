@@ -1,11 +1,103 @@
 {
- "generated": "2026-12-29T07:39:04+00:00",
- "count": 317,
+ "generated": "2026-12-29T13:18:43+00:00",
+ "count": 319,
  "incidents": [
+  {
+   "id": 475,
+   "first_seen": "2026-12-29T10:47:29+00:00",
+   "last_seen": "2026-12-29T10:48:43+00:00",
+   "headline": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+   "headline_orig": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "Sechsstelliger Sachschaden: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+     "title_en": "Sechsstelliger Sachschaden: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTUc0dWJaVFhmOUxSWWZlQ0NTZV9mXzVSUU5IVGdwZHBlSjE0NjFuWkU0QmRXUjNISnlkdnRETEwxMEZmcFg3MjlwZU9CeFFHZzFTTXVEeFJVRjR6SVp1Y2hRTXpOWVh0VV9kOW55VVR3SVJLQjBKTjY5bjZfbmZ2LXRrWDRva01oNXJyRW1rajZkeERpMDFlOUl4amlzS0NJVVUwY0tWTVo0c3RTT21WR0R4cDlsMUlrdkpkOVhaVER6ZHF1bWxfZjc0MnNFQklGbl9kM0lBM2t3cWRHX1hKUVBxcFZLZzJDNEVQTG03NmYtZlZnQTFGRHcyTWQ?oc=5",
+     "outlet": "STERN.de",
+     "lang": "de",
+     "published": "2026-12-29T10:47:29+00:00"
+    },
+    {
+     "title": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+     "title_en": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQkdPUk1Zb0trUFhMXzhsME41M1BlLXNITUlVSXRDeGhIc0xZT3VCemZHWWZWMXc2TEItRXRYcy1QRFM1LV9GT2Q4clpzQTNmZTQwTjEyaTdVTTIybHpGanFiMEZYMllnbkZBeUtiRjNrQTAwckk4TlRGcy1PVmJQLUpqb0drT1MwSk1Ld2paV3luVGVXYTdpWmhNUlZ2UTVCYXppZjJsTENDQ1ZzenpOWVkxcEkyek8wWS1aUUthbUlRU3h0djNxb1FmSkY?oc=5",
+     "outlet": "n-tv.de",
+     "lang": "de",
+     "published": "2026-12-29T10:48:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": 474,
+   "first_seen": "2026-12-29T09:11:08+00:00",
+   "last_seen": "2026-12-29T09:11:08+00:00",
+   "headline": "Electric car fire extinguished in Puerto Calero",
+   "headline_orig": "Electric car fire extinguished in Puerto Calero",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Electric car fire extinguished in Puerto Calero",
+     "title_en": "Electric car fire extinguished in Puerto Calero",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUllJQ1BIVFZKdXRXcEhKallsVEhWX21peTd2cC1sc1NJMDlyWXBWeEc4U2NYRmZDcmZESXRUclo1OEtEcDFyT0liSTFnRVlwWTEwYUVlRk1nbGZ2bzFSZjNTR0podVlSZ3hfcXpuNVh5cGZGRWQ3WnZrcnFpNjhtR3BlMA?oc=5",
+     "outlet": "Gazette Life",
+     "lang": "en",
+     "published": "2026-12-29T09:11:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": 473,
+   "first_seen": "2026-12-29T08:52:30+00:00",
+   "last_seen": "2026-12-29T08:52:30+00:00",
+   "headline": "ASX company grounds EV fleet after truck bursts into flames weeks after government’s $26 million funding",
+   "headline_orig": "ASX company grounds EV fleet after truck bursts into flames weeks after government’s $26 million funding",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "ASX company grounds EV fleet after truck bursts into flames weeks after government’s $26 million funding",
+     "title_en": "ASX company grounds EV fleet after truck bursts into flames weeks after government’s $26 million funding",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNWW9WeXp2M2pqTGZuY09SdzBzeXkxZjMwUVY5REdrSzB1aENmR2pYSlp2N25QM2pqeXk0ZEZDT3FRY2NEd1JmWEFQdlNCSF9JY2VReTJWMWJOVUZ1aFM1NE03LVl1ZHBZNFJJdzJqS284bjNtSmRRLWhsbXd5c09DdUZDTHZkWk84N1VpdW1HT3daeGdHSTJ1ZmxyX3FhVUhhVEZIeGNXYnRmVmJqR25GaHczQUVIYnBZbWNQYXlQaFNjYWFwaFRxQkFJaFI4NFFHMG13aXBjMWpwOHJyMERybzdENTJlUE9NWlJ4S0NJMTBhckozSTFUT2ZtM050OUhfR1lwcUtwekthTWZ6OUc5ZEgtcFJHNzhOYXM4NFA0TkxLYUJCc0l1Z2Q3dVRPcmlBVmUxSUFLcVpmeThfMktaMzB2WURPS2xLVmxF0gHQAkFVX3lxTFBqVUx2bEVpX1VTTEJHaU9xZUtBVEVXNHJvb1JTQnB1NXpRekhFY2huVVQzYl9NRzBXYzYxTHZmUTZQQzVJdDZhRGpmQnY4M0pHZ2hqSHAzSWJjb2t6eTN6S2FheVR1TzgwNm5RbV9jVDMtczVCRnViV3FpbFEyeGFyN0dBOXdiVFViVmg3S0J4ZW91VVhqem9SQzEzbWU2bVJuNGh1NmNZcnB0VVhPcTNCVWpncENoemlmSXVNYUNtUDB0VFFwMlY2Snhxb1ByYndIbmFnQm8zOTlIUDRYSFBPcnM2M2Q1QWthQU9LaHpiZzktZ2Z4UmhvQUozZjVCdENUZm1icThWcXEyel9yeWNZVzI3T1dxeUk5VWtZY1N3c1hMdm1oaUpGVXdzMG9kdXA1VEprZkM2ZFJ4R3htRVFhUnZVajI1R21OUXJqVlFZRA?oc=5",
+     "outlet": "News24",
+     "lang": "en",
+     "published": "2026-12-29T08:52:30+00:00"
+    }
+   ]
+  },
   {
    "id": 472,
    "first_seen": "2026-12-29T03:10:00+00:00",
-   "last_seen": "2026-12-29T03:10:00+00:00",
+   "last_seen": "2026-12-29T06:45:00+00:00",
    "headline": "BYD brennt beim Schnellladen: Was steckt dahinter?",
    "headline_orig": "BYD brennt beim Schnellladen: Was steckt dahinter?",
    "lang": "de",
@@ -18,7 +110,7 @@
    "model": "",
    "country": "Germany",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "BYD brennt beim Schnellladen: Was steckt dahinter?",
@@ -27,6 +119,14 @@
      "outlet": "Autobild.de",
      "lang": "de",
      "published": "2026-12-29T03:10:00+00:00"
+    },
+    {
+     "title": "BYD brennt beim Schnellladen : Was steckt dahinter ?",
+     "title_en": "BYD brennt beim Schnellladen : Was steckt dahinter ?",
+     "url": "https://www.autobild.de/artikel/byd-brennt-beim-schnellladen-was-steckt-dahinter--28949767.html",
+     "outlet": "autobild.de",
+     "lang": "de",
+     "published": "2026-12-29T06:45:00+00:00"
     }
    ]
   },
@@ -111,35 +211,6 @@
      "outlet": "tixio - Nachrichten",
      "lang": "de",
      "published": "2026-12-28T19:01:33+00:00"
-    }
-   ]
-  },
-  {
-   "id": 467,
-   "first_seen": "2026-12-28T18:29:08+00:00",
-   "last_seen": "2026-12-28T18:29:08+00:00",
-   "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
-   "headline_orig": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
-   "lang": "en",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)",
-    "follow-up: lawsuit/legal"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "United States",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
-     "title_en": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2xzZUdJUXpoekZxVWpHNDJkZWJlZUNzS2dlVl83WXZlNFAweTFuOXRIX3lIQjFaQlNpLW5hSEdlajl4VmJIc3VzQlk5RXhha3NKbExkSWtmb1BPaWtsc1ZCckI2OHcyb1VydFg1VmFxc3NSQ3gtbFJYaWhwMUl4aVMwNDMwVkI5aENhQ3BzVEFEX0VlVm5Ub3owMnBZYUVid0VQZ3RkaE1aZk54ZXVB?oc=5",
-     "outlet": "Sowetan",
-     "lang": "en",
-     "published": "2026-12-28T18:29:08+00:00"
     }
    ]
   },
@@ -1462,7 +1533,7 @@
   {
    "id": 412,
    "first_seen": "2026-12-25T11:13:59+00:00",
-   "last_seen": "2026-12-25T11:13:59+00:00",
+   "last_seen": "2026-12-29T10:40:00+00:00",
    "headline": "美 교통 당국, 테슬라 돌진사고에 관",
    "headline_orig": "美 교통 당국, 테슬라 돌진사고에 관",
    "lang": "ko",
@@ -1475,7 +1546,7 @@
    "model": "",
    "country": "South Korea",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "美 교통 당국, 테슬라 돌진사고에 관",
@@ -1484,6 +1555,14 @@
      "outlet": "이투데이",
      "lang": "ko",
      "published": "2026-12-25T11:13:59+00:00"
+    },
+    {
+     "title": "트럭 오는데 그대로 ‘쾅’…테슬라, 또 사망 사고",
+     "title_en": "트럭 오는데 그대로 ‘쾅’…테슬라, 또 사망 사고",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vMUhSdHpzRzllQnVqWGlGVVdlYjhCZC1VNEt1QWFXU1FUeWVzY0xPT3FGc01STEp4T1E5YllGcEQtcHJiNXZja3BfXzd2dFU5eDU3UWtxOUpwZlQ3X3fSAWNBVV95cUxNU0J3ajBIWVVrdDlteGttSDZwci05M3dDNlVnOWVpT0E5TUktVW16X1dROE5UazcwQnFZYnZ5aDFPRmhCcWlKaGZhUVRvNjNMUEFIZHdDSUVYNzFkdzVDdlgtYTg?oc=5",
+     "outlet": "채널A",
+     "lang": "ko",
+     "published": "2026-12-29T10:40:00+00:00"
     }
    ]
   },
@@ -4446,7 +4525,7 @@
   {
    "id": 264,
    "first_seen": "2026-12-21T19:10:31+00:00",
-   "last_seen": "2026-12-28T10:01:13+00:00",
+   "last_seen": "2026-12-29T01:35:33+00:00",
    "headline": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "headline_orig": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "lang": "en",
@@ -4459,7 +4538,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 85,
+   "n_reports": 88,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -5134,12 +5213,36 @@
      "published": "2026-12-28T09:21:41+00:00"
     },
     {
+     "title": "Tesla sued over fatal crash tied to driver-assistance tec...",
+     "title_en": "Tesla sued over fatal crash tied to driver-assistance tec...",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTZ4MHgyR0FlN1NZNFJXM0VyUWptTGNzNEpTQjhLbFN0emk5YTR1Ykhob013OUhtWmZRM2sxZzhxbktCUFhXODZMS0tPakZMbTNYaHExc3hFckhrOTYtSWozUF9NcGJKNzdua1BmX1J1eW1mOThkZE9tcV9hQlZIdk5UdEswNUVNNTFwQzZvMmpLcFE?oc=5",
+     "outlet": "London School of Business and Research (LSBR)",
+     "lang": "en",
+     "published": "2026-12-28T10:01:00+00:00"
+    },
+    {
      "title": "Tesla sued over fatal crash tied to driver-assistance technology",
      "title_en": "Tesla sued over fatal crash tied to driver-assistance technology",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWdDWm5nM2E4cWxKdC01UE9ZOVNWMWxZOXkxeUQ5ZlBSMXVtSzRXQlMzMXdrUl9ScjBJUUplWF9lc2JkemMzTE1CU1ZuQXBrVURETkY3WmtJa2hCSkN1ZGY1MllQUVM3UHoyR2JHQXlOX3hId1g1dmJpRkpfR21JQUZ2WE01Y3ZjNTh3X3owOWJtY19LSFNZdm1qVlZWQW5IY0lvX3J3?oc=5",
      "outlet": "Maryland Daily Record",
      "lang": "en",
      "published": "2026-12-28T10:01:13+00:00"
+    },
+    {
+     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+     "title_en": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2xzZUdJUXpoekZxVWpHNDJkZWJlZUNzS2dlVl83WXZlNFAweTFuOXRIX3lIQjFaQlNpLW5hSEdlajl4VmJIc3VzQlk5RXhha3NKbExkSWtmb1BPaWtsc1ZCckI2OHcyb1VydFg1VmFxc3NSQ3gtbFJYaWhwMUl4aVMwNDMwVkI5aENhQ3BzVEFEX0VlVm5Ub3owMnBZYUVid0VQZ3RkaE1aZk54ZXVB?oc=5",
+     "outlet": "Sowetan",
+     "lang": "en",
+     "published": "2026-12-28T18:29:08+00:00"
+    },
+    {
+     "title": "Tesla Sued Over Fatal Illinois Crash Allegedly Tied to Autopilot Detection Failure",
+     "title_en": "Tesla Sued Over Fatal Illinois Crash Allegedly Tied to Autopilot Detection Failure",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGNXUl9BMVpua3dzejh1Ykxob2c3U2M3WkFtcmc4bXlRblV1dzFIUnlIRFFnQkxoTl9OVzhmcHpyMFgyazYzOE9tZmQxd1VncmhIS0k2OEhSTVFGY2haTEFCdXY0WjZEc1I2dUs5ZEF1VGF5UGVPUlIzcl83WU1Fa2g2c1RkU2pPUnRpbEF6azRTM1M2dndsN1h4RndmZzZLWUVCNWRlb3FPY0pURnlWNUhyMFZPYXZ0aVFZb0cweHNhOFFMYXc?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-29T01:35:33+00:00"
     }
    ]
   },
