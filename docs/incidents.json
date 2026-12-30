@@ -1,7 +1,91 @@
 {
- "generated": "2026-12-30T01:21:06+00:00",
- "count": 332,
+ "generated": "2026-12-30T07:29:42+00:00",
+ "count": 337,
  "incidents": [
+  {
+   "id": 492,
+   "first_seen": "2026-12-30T05:25:52+00:00",
+   "last_seen": "2026-12-30T05:25:52+00:00",
+   "headline": "Hessen, News, Regional: 29-Jähriger bei E-Scooter-Unfall in Wiesbaden schwer verletzt",
+   "headline_orig": "Hessen, News, Regional: 29-Jähriger bei E-Scooter-Unfall in Wiesbaden schwer verletzt",
+   "lang": "de",
+   "category": "micromobility",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Hessen, News, Regional: 29-Jähriger bei E-Scooter-Unfall in Wiesbaden schwer verletzt",
+     "title_en": "Hessen, News, Regional: 29-Jähriger bei E-Scooter-Unfall in Wiesbaden schwer verletzt",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzA5aGkxQ2Q2VUx3UlFtcFc0Q0VwTDh2ZTJ5V3hkUUFHd1NqcExuNmltR1J6Y3JQcEdHLVdFVURwN0ttN3p0a29HTUZFMDgwYldOZFAtUlRiOGtFaVpfdjR2ZndmMmhwX21tY2QybW5QWC1RSHFPT2tBZElmVmVqZ2RuMmtEUlR1RFZ2aXVQenUtRlJSQVJ4NDBGR1g?oc=5",
+     "outlet": "tixio - Nachrichten",
+     "lang": "de",
+     "published": "2026-12-30T05:25:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": 493,
+   "first_seen": "2026-12-30T02:43:34+00:00",
+   "last_seen": "2026-12-30T02:43:34+00:00",
+   "headline": "Mobil Listrik Terbakar di Tanjung Morawa, Pengemudi Selamat",
+   "headline_orig": "Mobil Listrik Terbakar di Tanjung Morawa, Pengemudi Selamat",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mobil Listrik Terbakar di Tanjung Morawa, Pengemudi Selamat",
+     "title_en": "Mobil Listrik Terbakar di Tanjung Morawa, Pengemudi Selamat",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHNXanFxcVRWcEh4SUpzbWZMaE54bFN1bDlZRnZ5NWdVUW92aDZ0YU1pMTgzQ2lRM3RxbVA3bEV6YXU5Ul9WcG9zLTFhZlZhM3hNQWwtOThRSWttTEhDOHhWY1ZIVm5lak15cldnaWtlSWlWRTFVLWdpVjZhTWt5cU95a3JWRUNH?oc=5",
+     "outlet": "Deser News",
+     "lang": "id",
+     "published": "2026-12-30T02:43:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": 489,
+   "first_seen": "2026-12-30T02:28:45+00:00",
+   "last_seen": "2026-12-30T02:28:45+00:00",
+   "headline": "EV company urges customers to ground trucks after charging station fire",
+   "headline_orig": "EV company urges customers to ground trucks after charging station fire",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "EV company urges customers to ground trucks after charging station fire",
+     "title_en": "EV company urges customers to ground trucks after charging station fire",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWZJUUctaGc4ZVlYSnp0Qm9EVm1fNnA3VF85bGpQY2MyTm02c3gwUW5Pc2lTVDJEM1kxekN5eFJRR2xFQXoxTDR4TmhqeUZzLWtuR19aRkVSM0hody03RFpwX0I1S04zaWN6dTNQLVMxT0t0SmxGZHZfRGZpOUlLMkdmVy0weVJLQm02UTRsWFdQazlZM2FtdnphUVpXZUl6NG8ydFc5QWFlQQ?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "lang": "en",
+     "published": "2026-12-30T02:28:45+00:00"
+    }
+   ]
+  },
   {
    "id": 486,
    "first_seen": "2026-12-30T00:36:23+00:00",
@@ -118,20 +202,21 @@
   {
    "id": 480,
    "first_seen": "2026-12-29T22:07:30+00:00",
-   "last_seen": "2026-12-30T00:00:44+00:00",
+   "last_seen": "2026-12-30T00:04:12+00:00",
    "headline": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
    "headline_orig": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
    "lang": "en",
    "category": "passenger EV",
    "primary_type": "fire in structure/garage",
    "types": [
-    "fire in structure/garage"
+    "fire in structure/garage",
+    "fire (unspecified)"
    ],
    "make": "Tesla",
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 4,
    "sources": [
     {
      "title": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
@@ -156,6 +241,14 @@
      "outlet": "Hoodline",
      "lang": "en",
      "published": "2026-12-30T00:00:44+00:00"
+    },
+    {
+     "title": "Clovis Mansion Fire Snarls Shepherd Avenue as Tesla Rolls Over Firefighters' Hose",
+     "title_en": "Clovis Mansion Fire Snarls Shepherd Avenue as Tesla Rolls Over Firefighters' Hose",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS19IQWtvZXlTNlRDMFFQaVZ2UnVTQTJCeTdFWUlERU91Ny1ZQTFTYnQxX2RYUW1OTEtFSEZycmJtU0NzVUpfclg1NlBmSmZKMUhEUjZ6SWVJUHY5VUp2dXZpVk5ZTUZDbWhZQ2VvekROR3VMd05KMUI2YzhqdGZSN3d4cktOdDN2WHlfV0xGSUNsZVg1SGdFYk5lZDZlRllfRnRwT2tQMGVvRlQ0UTlF?oc=5",
+     "outlet": "Hoodline",
+     "lang": "en",
+     "published": "2026-12-30T00:04:12+00:00"
     }
    ]
   },
@@ -274,6 +367,34 @@
    ]
   },
   {
+   "id": 491,
+   "first_seen": "2026-12-29T19:24:14+00:00",
+   "last_seen": "2026-12-29T19:24:14+00:00",
+   "headline": "Vier Teenager sterben bei einem Tesla-Unfall in Tavira, der in einen Fluss stürzte.",
+   "headline_orig": "Vier Teenager sterben bei einem Tesla-Unfall in Tavira, der in einen Fluss stürzte.",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Vier Teenager sterben bei einem Tesla-Unfall in Tavira, der in einen Fluss stürzte.",
+     "title_en": "Vier Teenager sterben bei einem Tesla-Unfall in Tavira, der in einen Fluss stürzte.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZWVhcUlTbUlSX3YxYVdPMGk3TUJEQ0NYWGtjN25kdmRUX2NaQ2I3S3dWVDhOZVVfRVUweVp5RzY1bnZRcmZmYWZqeFlCYjV3dWVJTkQyUnhYc0VCN1dqTTJLSXVkZ3B0LXFlaTd6Qlp3ZDNaUktuSFJhUzAtSXZWWnYzd3FNc0MtOUJodUlhRVBDMVVTZFNTSXZOWQ?oc=5",
+     "outlet": "Portugal Resident",
+     "lang": "de",
+     "published": "2026-12-29T19:24:14+00:00"
+    }
+   ]
+  },
+  {
    "id": 477,
    "first_seen": "2026-12-29T18:02:07+00:00",
    "last_seen": "2026-12-29T18:02:07+00:00",
@@ -360,7 +481,7 @@
   {
    "id": 479,
    "first_seen": "2026-12-29T13:45:00+00:00",
-   "last_seen": "2026-12-29T16:30:00+00:00",
+   "last_seen": "2026-12-30T01:31:46+00:00",
    "headline": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
    "headline_orig": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
    "lang": "zh",
@@ -374,7 +495,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 5,
+   "n_reports": 9,
    "sources": [
     {
      "title": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 國際",
@@ -409,12 +530,44 @@
      "published": "2026-12-29T15:45:00+00:00"
     },
     {
+     "title": "討論牆 | 特斯拉車門把手設計恐使人受困車內 美國擴大調查370萬輛車",
+     "title_en": "討論牆 | 特斯拉車門把手設計恐使人受困車內 美國擴大調查370萬輛車",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JcTlQRTM0M0JGTUdrTFVSTGltWFZVTkRCS0dZRXJkWVJCdGc3LWdXZUM2V2dxcjlUZjFISWNsNjFyMTVWR0pLanBJTGxuOFhlQzlzMTVjZE1YNk5zc3NZTkMtaks?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2026-12-29T16:01:13+00:00"
+    },
+    {
      "title": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車",
      "title_en": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車",
      "url": "https://newtalk.tw/news/view/2026-12-29/1079384",
      "outlet": "newtalk.tw",
      "lang": "zh",
      "published": "2026-12-29T16:30:00+00:00"
+    },
+    {
+     "title": "特斯拉370萬輛門把調查擴大 29起受困升級工程分析",
+     "title_en": "特斯拉370萬輛門把調查擴大 29起受困升級工程分析",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81OHdVbExyVER1OHFQMW9kYzFyTHRnRTFKRVZFd1o5aDE0TjRFZVY0TkJWa0FTb29tN25YZkhRTTZhMkdsbm41NGFvdWpJUnhVLWFweVpSblkybk8wZjB4a3dqQ2xnYVE?oc=5",
+     "outlet": "CARLINK鏈車網",
+     "lang": "zh",
+     "published": "2026-12-30T01:14:00+00:00"
+    },
+    {
+     "title": "特斯拉車門把手設計恐使人受困 ， 美擴大調查 370 萬輛車",
+     "title_en": "特斯拉車門把手設計恐使人受困 ， 美擴大調查 370 萬輛車",
+     "url": "https://technews.tw/2026/12/30/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/",
+     "outlet": "technews.tw",
+     "lang": "zh",
+     "published": "2026-12-30T01:15:00+00:00"
+    },
+    {
+     "title": "特斯拉車門把手恐致受困 美擴大調查370萬輛",
+     "title_en": "特斯拉車門把手恐致受困 美擴大調查370萬輛",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxUWNxNDNjSGFlVnRiM291RGplcGtzS1BBeEZYNjVIYldfZlhPY3kwWTVVNUlyOHEwM3E2MXMwMDRSSHRZalVKMk95RWg2TV9IUE50Nl9tZGpqeTZxSFBCTtIBZkFVX3lxTE1QTHlNcDBZcEd6OHVRT2ljaUdCQ1VKbnlvZ0FzYVRtVWQ4WUxzbVpRci12Zl9FWklyOFJIa0tfeDkwcHRuenJLVWI4d0RqS0FDOGx4Mlp5aFRDeDNYbjZzQjgtTkx6Zw?oc=5",
+     "outlet": "新唐人電視台",
+     "lang": "zh",
+     "published": "2026-12-30T01:31:46+00:00"
     }
    ]
   },
@@ -515,6 +668,34 @@
      "outlet": "News24",
      "lang": "en",
      "published": "2026-12-29T08:52:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": 490,
+   "first_seen": "2026-12-29T03:26:47+00:00",
+   "last_seen": "2026-12-29T03:26:47+00:00",
+   "headline": "EV truck catches fire after firm scores $26.1m taxpayer grant",
+   "headline_orig": "EV truck catches fire after firm scores $26.1m taxpayer grant",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "EV truck catches fire after firm scores $26.1m taxpayer grant",
+     "title_en": "EV truck catches fire after firm scores $26.1m taxpayer grant",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPRzJRaFNWLUFHSlNOWi1wUW5oMHRpSjRzd1Z4QVNsb29RV1NsdjA5U2wtMl9hcGpIWnh3cC1Vd3VMMGIwUFJIdDQtbVBXMEpocDdmei1yV19mNWR1QXVaeDgtb252Q0MxbWZQRTBPaER3WTBzT0lnQlhJTmVlSEx3MGY5TzRhRnp5WVU1UUY5bjVMb3FqeXpoTTNBbmxhRk1feUFad3pqS1pETmdMUmVVdXdnbFJ5TnJaTS1Tb2hqWTRFd1p3dlpQNUxxYnZpanNwaXpTSm01OWJGSUVyN2l5TDRPQTI0MFNqYmMwVGpyVkw5T2dxb29RSmdOSk94R3pFMlpEbWtwVHhyY0cwRkV4R19EckxpSkxTWl9J?oc=5",
+     "outlet": "Adelaide Now",
+     "lang": "en",
+     "published": "2026-12-29T03:26:47+00:00"
     }
    ]
   },
