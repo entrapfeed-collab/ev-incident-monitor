@@ -1,7 +1,278 @@
 {
- "generated": "2026-12-29T19:14:13+00:00",
- "count": 323,
+ "generated": "2026-12-30T01:21:06+00:00",
+ "count": 332,
  "incidents": [
+  {
+   "id": 486,
+   "first_seen": "2026-12-30T00:36:23+00:00",
+   "last_seen": "2026-12-30T00:36:23+00:00",
+   "headline": "\"사고 나면 문 못열어\"…美, 테슬라 전 차종으로 결함 조사 확대",
+   "headline_orig": "\"사고 나면 문 못열어\"…美, 테슬라 전 차종으로 결함 조사 확대",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "\"사고 나면 문 못열어\"…美, 테슬라 전 차종으로 결함 조사 확대",
+     "title_en": "\"사고 나면 문 못열어\"…美, 테슬라 전 차종으로 결함 조사 확대",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DSEVKeDZxczdZVjZSS1BZLUpkOUlydXc2dGJnM1FyWWhnbTZwaFB5UHppQUxxMjUwSHNIRmdyQW5fYktVX2o2YnRXR095MmN6MXhuNXAtRkU?oc=5",
+     "outlet": "뉴스1",
+     "lang": "ko",
+     "published": "2026-12-30T00:36:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": 487,
+   "first_seen": "2026-12-30T00:18:00+00:00",
+   "last_seen": "2026-12-30T00:18:00+00:00",
+   "headline": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
+   "headline_orig": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
+     "title_en": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTd5N290eUpZYlE3N3MycXVEcEJMdjFWVkctdEZTSVBmQ3R6aEVjYXZSb0pFRUJuakNCa3FvUnI1ZHNSVUE5OGEzdkNoSWhDN3VIZUpwWFRUVzVIRjBXV1NKeEZ4T29rUm1sem5jRktwUm1ub205eFRwNXBlM2FiTXJFMGRGNG9IOUJmc3V2Qktma2xjWXZOYTREeGc1WC1KbGE2ZkRHSUZ0MUtVaUZvbS02V1o?oc=5",
+     "outlet": "Kompas.com",
+     "lang": "id",
+     "published": "2026-12-30T00:18:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 481,
+   "first_seen": "2026-12-30T00:02:00+00:00",
+   "last_seen": "2026-12-30T00:02:00+00:00",
+   "headline": "Tesla entrapment fears push US door probe to about 3.7 million cars",
+   "headline_orig": "Tesla entrapment fears push US door probe to about 3.7 million cars",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "entrapment/extrication",
+   "types": [
+    "entrapment/extrication",
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla entrapment fears push US door probe to about 3.7 million cars",
+     "title_en": "Tesla entrapment fears push US door probe to about 3.7 million cars",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTgta3Vra1RKOUh3VnpVdWpvVUFrY0VkQzRjRllLRXM3WkhkZ2g3NXVTYmtKNkR3cFduSHdyUWpQVTVVdUxWV25uN05PcnhRRFFLbXpra2l3N3pxNWlfNDQwQUF3eTZmU3o1NUVtNGFuLWgzUVMyUUJOUmVsU2wtbWp4U3RJMnpVUEVMai13enc3NklseVVmeWliVUVTN2I4TlE?oc=5",
+     "outlet": "The Tech Buzz",
+     "lang": "en",
+     "published": "2026-12-30T00:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 482,
+   "first_seen": "2026-12-29T23:50:04+00:00",
+   "last_seen": "2026-12-29T23:50:04+00:00",
+   "headline": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators",
+   "headline_orig": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators",
+     "title_en": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY2Z1OUtCbnlMZ3pRSUd2SVozNmtLX1U1ZkhGRjlGNTBHdjFpYml3ZHFUOXJpY0RzNWNlbFp2UDYxZ3BRdkZ1YURsTE5ZazNYc1d0X3Bna3FwUjJyVzhLcXJ2QVJpUC1MbllTdUxVSXJEMjAzMG1vU1cyRHQ5NVdSQk41VThtdUdEUWc?oc=5",
+     "outlet": "Austin American-Statesman",
+     "lang": "en",
+     "published": "2026-12-29T23:50:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": 480,
+   "first_seen": "2026-12-29T22:07:30+00:00",
+   "last_seen": "2026-12-30T00:00:44+00:00",
+   "headline": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
+   "headline_orig": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 3,
+   "sources": [
+    {
+     "title": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
+     "title_en": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFQzRERLXzl1NTZjM1BtdGJlZy1oZkVrc3JwV1pBNEpJU1lBVkJUWDJFcWRCMFlMVXc2a0wwV1AwcUNwNlZOR2hiY2ZxREFGMVhHRzJRSE1GbEdYOTN1TkR4NXFNOGZFaFdpU0F6Vmt6NW5WTkh6QnNPcGlXY3NBMWpMTVZybDVxZWdEeVJVMjJrdmlkTk9Va2xCNHJJT3B6QUhUZTJHa212ejJTTm51TmxxclB6Zw?oc=5",
+     "outlet": "KMPH Fox 26",
+     "lang": "en",
+     "published": "2026-12-29T22:07:30+00:00"
+    },
+    {
+     "title": "Tesla gets stuck on fire hose while crews battle 2-alarm house fire in Clovis",
+     "title_en": "Tesla gets stuck on fire hose while crews battle 2-alarm house fire in Clovis",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzdfNHBZb1o1MmVBZHhsSmFPVVVvY1RaN3VBMndUcWZJeV9qVjZrQ0I0YkdPSGZWU21qci1JMldJd2RtVTRpU2paZUV6ZGZTUk1VUFdVOTNzaGRpR1pMcTM0bWNyZ3RhRndva3kyTFFFSmM1S1Q1QWk5aER4M2ZZRUdkdG4wbGtwNWJfWjczeUowbVN0dDRMb2Y3OHRCRjVtR3F6RE1MTEVlR2NxSzQ2ZS02NGNqV1A3Wk1hcWxuLVNLeW9rSUlqTVc2SQ?oc=5",
+     "outlet": "kmph.com",
+     "lang": "en",
+     "published": "2026-12-29T22:13:47+00:00"
+    },
+    {
+     "title": "Clovis House Fire: Tesla Runs Over Hose on Shepherd Avenue",
+     "title_en": "Clovis House Fire: Tesla Runs Over Hose on Shepherd Avenue",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS19IQWtvZXlTNlRDMFFQaVZ2UnVTQTJCeTdFWUlERU91Ny1ZQTFTYnQxX2RYUW1OTEtFSEZycmJtU0NzVUpfclg1NlBmSmZKMUhEUjZ6SWVJUHY5VUp2dXZpVk5ZTUZDbWhZQ2VvekROR3VMd05KMUI2YzhqdGZSN3d4cktOdDN2WHlfV0xGSUNsZVg1SGdFYk5lZDZlRllfRnRwT2tQMGVvRlQ0UTlF?oc=5",
+     "outlet": "Hoodline",
+     "lang": "en",
+     "published": "2026-12-30T00:00:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": 488,
+   "first_seen": "2026-12-29T21:30:00+00:00",
+   "last_seen": "2026-12-29T21:30:00+00:00",
+   "headline": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+   "headline_orig": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "entrapment/extrication",
+   "types": [
+    "entrapment/extrication",
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "China",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+     "title_en": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+     "url": "https://www.wenxuecity.com/news/2026/12/29/126880866.html",
+     "outlet": "wenxuecity.com",
+     "lang": "zh",
+     "published": "2026-12-29T21:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 484,
+   "first_seen": "2026-12-29T20:55:00+00:00",
+   "last_seen": "2026-12-29T20:55:00+00:00",
+   "headline": "特斯拉電動車門遭美國當局技術調查，涉及370萬輛、接獲34件受困投訴",
+   "headline_orig": "特斯拉電動車門遭美國當局技術調查，涉及370萬輛、接獲34件受困投訴",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "entrapment/extrication",
+   "types": [
+    "entrapment/extrication",
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "特斯拉電動車門遭美國當局技術調查，涉及370萬輛、接獲34件受困投訴",
+     "title_en": "特斯拉電動車門遭美國當局技術調查，涉及370萬輛、接獲34件受困投訴",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91WVZqME5yS2lMaW12YzRmRnV3SnQ4ME5wSzZMRFRPSUZkNXBXa2IyTDFtNjdmVmdoMVRqTlJxSll0Zy16cGRaX0RmaEt0QkVnejJ1Nk91RG9mSFpCeExNWlhpZE9velZHanpwTU96LUpXOTVYaFY5NVpn?oc=5",
+     "outlet": "BigGo 財經",
+     "lang": "zh",
+     "published": "2026-12-29T20:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 483,
+   "first_seen": "2026-12-29T20:33:36+00:00",
+   "last_seen": "2026-12-29T20:33:36+00:00",
+   "headline": "Charging e-scooter pegged as likely cause of Clinton Avenue fire",
+   "headline_orig": "Charging e-scooter pegged as likely cause of Clinton Avenue fire",
+   "lang": "en",
+   "category": "micromobility",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Charging e-scooter pegged as likely cause of Clinton Avenue fire",
+     "title_en": "Charging e-scooter pegged as likely cause of Clinton Avenue fire",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0l1OGU4bzM3MU5uLVZuSWNINXFJcDNHa2ZSYzNxRUlscnBHUXBKSG5CMzhOOXZwakJMSEQ0SzdKYUUtWGZVUnZBeUVBeXloT0ppNmxfTmxGVlhBQkRFMWc3Q19uQXo3MEtXbWVXNFM2RW5wVXRLdnAwcmdldVBUQmZrWEd4X3RGUXVz?oc=5",
+     "outlet": "Yahoo",
+     "lang": "en",
+     "published": "2026-12-29T20:33:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": 485,
+   "first_seen": "2026-12-29T19:33:19+00:00",
+   "last_seen": "2026-12-29T19:33:19+00:00",
+   "headline": "BMW iX3 하부충돌 시험 결과와 배터리 안전 등급",
+   "headline_orig": "BMW iX3 하부충돌 시험 결과와 배터리 안전 등급",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "BMW",
+   "model": "IX3",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BMW iX3 하부충돌 시험 결과와 배터리 안전 등급",
+     "title_en": "BMW iX3 하부충돌 시험 결과와 배터리 안전 등급",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ib2tLMDl2UHBPZVB0djJ4cUpSNk9hT1hDcGxTbEJsaW92My1XNmlLV1dqZkpGUnBJVHhWRzZNZnhRTVFpYjJOMHRiMmE?oc=5",
+     "outlet": "브런치",
+     "lang": "ko",
+     "published": "2026-12-29T19:33:19+00:00"
+    }
+   ]
+  },
   {
    "id": 477,
    "first_seen": "2026-12-29T18:02:07+00:00",
@@ -89,7 +360,7 @@
   {
    "id": 479,
    "first_seen": "2026-12-29T13:45:00+00:00",
-   "last_seen": "2026-12-29T14:04:58+00:00",
+   "last_seen": "2026-12-29T16:30:00+00:00",
    "headline": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
    "headline_orig": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
    "lang": "zh",
@@ -103,7 +374,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 5,
    "sources": [
     {
      "title": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 國際",
@@ -128,6 +399,22 @@
      "outlet": "udn",
      "lang": "zh",
      "published": "2026-12-29T14:04:58+00:00"
+    },
+    {
+     "title": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車 | 國際",
+     "title_en": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車 | 國際",
+     "url": "https://www.cna.com.tw/news/aopl/202612290326.aspx",
+     "outlet": "cna.com.tw",
+     "lang": "zh",
+     "published": "2026-12-29T15:45:00+00:00"
+    },
+    {
+     "title": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車",
+     "title_en": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車",
+     "url": "https://newtalk.tw/news/view/2026-12-29/1079384",
+     "outlet": "newtalk.tw",
+     "lang": "zh",
+     "published": "2026-12-29T16:30:00+00:00"
     }
    ]
   },
@@ -1386,7 +1673,7 @@
   {
    "id": 449,
    "first_seen": "2026-12-26T07:59:28+00:00",
-   "last_seen": "2026-12-26T08:38:39+00:00",
+   "last_seen": "2026-12-29T23:31:02+00:00",
    "headline": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
    "headline_orig": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
    "lang": "en",
@@ -1399,7 +1686,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 4,
    "sources": [
     {
      "title": "Tesla with 7 teens crashes into house in Næstved",
@@ -1416,6 +1703,22 @@
      "outlet": "shattered.io",
      "lang": "en",
      "published": "2026-12-26T08:38:39+00:00"
+    },
+    {
+     "title": "Runaway Tesla Crashes Into Home In Wayne",
+     "title_en": "Runaway Tesla Crashes Into Home In Wayne",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmthalJsd1FtRExwUzlTTERhQmc3U1ZUeW9xMTBFY0dYVEx6dndCSXpHNkNqY1IxS1l3eGNyTVlRdGt5TGJhcVhtdHAxWlNJUWF0X2JJQVlLZW9Ydks5YzhnbG83ZTZMSzFvTDFldUgyZ1FaUmlGTmZDcEhtRkVlQUxPa0ZRa2w3TUpETGV5VURtdXJjM3Z6VmpaSk82WEtqaGRJVVlrVGxaRmEzLWQ3WGlhT2tBY0ZE?oc=5",
+     "outlet": "TAPinto",
+     "lang": "en",
+     "published": "2026-12-29T22:10:05+00:00"
+    },
+    {
+     "title": "Driver and Baby Taken to Hospital After Tesla Crashes Into Wayne Home",
+     "title_en": "Driver and Baby Taken to Hospital After Tesla Crashes Into Wayne Home",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2Zrcy04VWMwT2R5dFgxbVdOUmZvUHJXa3pCam9NcjNOS2RmNlEtLS1URjdpR0JwOHlzVHN1aHp4eF9XdEVMUXVJYl9TN3pQczVQcWZLWnJzaXczYmFkZTRyTHBRay1CNWcwRFNmQWo4WlZrRWV6TzRtZ3FoaVBfeDc3UGRhdVhFTlhKODBDUUFhelZkQWh0cms2WGFxRnhZRnVPQloyYldQeF81aER5TlNnX2c?oc=5",
+     "outlet": "TAPinto",
+     "lang": "en",
+     "published": "2026-12-29T23:31:02+00:00"
     }
    ]
   },
