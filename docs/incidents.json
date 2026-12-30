@@ -1,7 +1,191 @@
 {
- "generated": "2026-12-30T07:29:42+00:00",
- "count": 337,
+ "generated": "2026-12-30T13:15:55+00:00",
+ "count": 344,
  "incidents": [
+  {
+   "id": 498,
+   "first_seen": "2026-12-30T12:15:14+00:00",
+   "last_seen": "2026-12-30T12:15:14+00:00",
+   "headline": "Nach einem Unfall auf der A2 bei Bellinzona am 10. Mai 2018 konnte ein Ersthelfer die Türen des brennenden Tesla Model S nicht öffnen. Der 48-jährige Fahrer kam ums Leben. (Archivbild)",
+   "headline_orig": "Nach einem Unfall auf der A2 bei Bellinzona am 10. Mai 2018 konnte ein Ersthelfer die Türen des brennenden Tesla Model S nicht öffnen. Der 48-jährige Fahrer kam ums Leben. (Archivbild)",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "post-crash fire",
+   "types": [
+    "post-crash fire"
+   ],
+   "make": "Tesla",
+   "model": "Model S",
+   "country": "Austria",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Nach einem Unfall auf der A2 bei Bellinzona am 10. Mai 2018 konnte ein Ersthelfer die Türen des brennenden Tesla Model S nicht öffnen. Der 48-jährige Fahrer kam ums Leben. (Archivbild)",
+     "title_en": "Nach einem Unfall auf der A2 bei Bellinzona am 10. Mai 2018 konnte ein Ersthelfer die Türen des brennenden Tesla Model S nicht öffnen. Der 48-jährige Fahrer kam ums Leben. (Archivbild)",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVJMbm5Eekk4bTBkYUtmUUpwTmk4YVlySlA2eHc4NTA0NzhsVzhrTFNrS1FfQnVuc2xsUXZXOHExWmpuRXQ4YUgwX1pVaG01RG5ZTHpCSWdZZFNsSUYxbkFBdVJLQmltU2I4cnFha3ZqOFlmei1WOUNEem5mNWJGT1ZKSXVabTJEMTdsNEc1MDlmenF5Q1hTVkxwenAwYW04enRfbE5R?oc=5",
+     "outlet": "Heute",
+     "lang": "de",
+     "published": "2026-12-30T12:15:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": 495,
+   "first_seen": "2026-12-30T11:53:48+00:00",
+   "last_seen": "2026-12-30T11:53:48+00:00",
+   "headline": "Viral Video Shows EV Scooter Burst Into Flames in Lucknow, Rider Escapes",
+   "headline_orig": "Viral Video Shows EV Scooter Burst Into Flames in Lucknow, Rider Escapes",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Viral Video Shows EV Scooter Burst Into Flames in Lucknow, Rider Escapes",
+     "title_en": "Viral Video Shows EV Scooter Burst Into Flames in Lucknow, Rider Escapes",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcGN0ajBLckhDclo4SmRTTkxMVnk0Tm1MdHBIUVl5ZV9ycjF1OUtTdG5VTGpLWUNjSzRPQUNtRE9hQUowdldIczRsd0ExLW5tNXViTU4yYnBzck5XVzFtRmdhOVBFQWY5ZEtpS0VfeHo1TFJxc2Nwd3lkSjdIVTZZTmtlZVV3eG04aEQwLXpqMWM2dmlSSk5XaEhURUEtY1RJV1FzZ0ZucDFydExjS0R3VUVFRjNCdlFHOUFya0tYYUFlU3RONllQeGZEYkdHaUFSRXUxZFZmTXQyTm5nNWtGNDhB0gHnAUFVX3lxTE8ya19PYWxnLVlqZERBXzlmbEVHZVF1SjNCc2ZMRUFKSUJmMmZ2a0d0dXpRS3dZVkRyQ055OVVubXlfVUJ0WFNqamhTUWwtcjlYMmN5V3RHcTBtTXdJM2I4OHp4RVBWRW9qZ1BzQ1NsMXdCQi05a05SWmdvTEtqNFBmcVNEOU85cGF2WXNsQ0M3MzlBQ3Y4cjBBVDJJWkppc01mV3l4c084YVhZN0NFNUdIQlVFdTZYT0ROYW5XYXp3NUFfNngzZmE5emg0ZkV6Vm1zNGppRlY2SXB1anZUaS03cGNKamYzRQ?oc=5",
+     "outlet": "Asianet Newsable",
+     "lang": "en",
+     "published": "2026-12-30T11:53:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": 500,
+   "first_seen": "2026-12-30T09:57:24+00:00",
+   "last_seen": "2026-12-30T09:57:24+00:00",
+   "headline": "Tesla é processada por acidente fatal envolvendo o sistema Autopilot nos EUA",
+   "headline_orig": "Tesla é processada por acidente fatal envolvendo o sistema Autopilot nos EUA",
+   "lang": "pt",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Brazil",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla é processada por acidente fatal envolvendo o sistema Autopilot nos EUA",
+     "title_en": "Tesla é processada por acidente fatal envolvendo o sistema Autopilot nos EUA",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcWtTdktSZURNRmN1RURMYk1Cd2p1WlZwWVVhZDlmQUhrZWc1UUZHLTVmWmJlTWZESGVVSTllbmpCUmJZbnFJcHdnT3NER3ZjdWEzSmxpcE1JVUx2SGo5TmN1d2U1UVdiZzhtb0c0SnAtd2dlQlBRb3l3QVJMRmdYUFUxcmN1SjZoR2YyT2ZYZGdJRGZmeHZoenNpcmlrMjZMSWRJbDZ4TjdLMVp3UDRjN3BIS19qbEg3alF6dWlCWXJhdFozTGx1M3lvdXpkZWx1NjVYUg?oc=5",
+     "outlet": "Estadão",
+     "lang": "pt",
+     "published": "2026-12-30T09:57:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 496,
+   "first_seen": "2026-12-30T09:27:32+00:00",
+   "last_seen": "2026-12-30T09:27:32+00:00",
+   "headline": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
+   "headline_orig": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "post-crash fire",
+   "types": [
+    "post-crash fire"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
+     "title_en": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcVJpMGFpTFpxZHFiNWdmZG9oMm9BNW55eHdmdjVIRk8yZ2hEaWZvX2hUa01qLThmVTVYTzZRUGlfRlFfMG1xRTgybnczYzdyb0JoOUtfRmhEYU9UQ1ZPYzc5eTRPVllaLS14OW91V0tqVDNETUd6aG8wMlVxTkJRcmp0eXo0VDl5cmU1XzNGUThDRUdXcG42NjFNelgyelk4RTd2TktVWWd1clh6UXVaWHRaN0lYMnFfV1FzTDdzZzdwYnFyM1BMSEdSVUdCbVYyZnRpWFF0MEVtTy14MWFV?oc=5",
+     "outlet": "Facebook",
+     "lang": "en",
+     "published": "2026-12-30T09:27:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": 494,
+   "first_seen": "2026-12-30T09:19:06+00:00",
+   "last_seen": "2026-12-30T09:19:06+00:00",
+   "headline": "Mercedes Wants Its EVs To Shoot Flames. No Gas Needed",
+   "headline_orig": "Mercedes Wants Its EVs To Shoot Flames. No Gas Needed",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Mercedes-Benz",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mercedes Wants Its EVs To Shoot Flames. No Gas Needed",
+     "title_en": "Mercedes Wants Its EVs To Shoot Flames. No Gas Needed",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSjhZNDhFTjMyNEtHNGktNUlfbWtCWjFpQmpUdDdyMTNfS2JIRDRzZ1B2T08tLXZIRV9lR1pTY0U4RXIwbjNHZUdDNmUzbzc1eEhwTXJLYno0RzdXZlc4S05RaDNGTzN1QkE0OTFGYkVCV29CRkE?oc=5",
+     "outlet": "Motor1.com",
+     "lang": "en",
+     "published": "2026-12-30T09:19:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 499,
+   "first_seen": "2026-12-30T07:39:00+00:00",
+   "last_seen": "2026-12-30T10:02:00+00:00",
+   "headline": "Un véhicule électrique prend feu et percute un arbre sur la N7 à Silly",
+   "headline_orig": "Un véhicule électrique prend feu et percute un arbre sur la N7 à Silly",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 3,
+   "sources": [
+    {
+     "title": "Un véhicule électrique prend feu et percute un arbre sur la N7 à Silly",
+     "title_en": "Un véhicule électrique prend feu et percute un arbre sur la N7 à Silly",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVU1xak9oZlBfMFpGcjhiUGVoUG5vZU9KNU1YRzJpZWR5SEVWbUU0a3BMNWVDanlxZHBfN3pvMGlBaHNqaWpUcGNwLWNuNmI1XzZBbF9zdHVwTW5GdHRVT05RMmhDOXJhS1ROOS1GMVNZZGoxRF9ESzdsMlV2ZkhVZWZob3dRZUZkUUVyajJTYkRCRzRQVVVWUkoxNmRjdGh2TTBwME9jMXdoTTNWOTNKZ29LbV9DUQ?oc=5",
+     "outlet": "Notélé",
+     "lang": "fr",
+     "published": "2026-12-30T07:39:00+00:00"
+    },
+    {
+     "title": "Un véhicule électrique a pris feu et a percuté un arbre à Silly",
+     "title_en": "Un véhicule électrique a pris feu et a percuté un arbre à Silly",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0FvWUJxYUZ6T0ZvYzVTdUFuQkFHeWhhQWZWR2k1TUFHbzlfLWdwYkR5WTZBREtFMEUyaWkwcXFWZ1ZCSlotaUNzUEVOUjFnUWNvSXBkR2NNaU5iSkk2UGpVUml6Zm9rMTBib1ctWU5nSUFsaV9BX1RGMWhrbGFKeE9vZ1o3MmpqZFhTUXBhVVNxcVBGMGJuLTdwaERuY2Zzamp0clI2V3M1WWM2THc?oc=5",
+     "outlet": "Sudinfo",
+     "lang": "fr",
+     "published": "2026-12-30T09:32:05+00:00"
+    },
+    {
+     "title": "Un véhicule électrique est en feu sur la N7 à Silly : La chaussée est bloquée à la circulation",
+     "title_en": "Un véhicule électrique est en feu sur la N7 à Silly : La chaussée est bloquée à la circulation",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdS1CdnM3SHFFcmcyQlB4NGx3WF9wRnFpUUxoLWhULWxLS0h5VXNjY2E3bTRXcXBHSVg4cFNNR2xSTUk3bkZRRHRJU2JqVFUxdU5OS2lrcFBqNmhuVmJWMjV2NVowblFkTHdIYVQ0WUtBNEM5NVE1T0I4WkhOVW1qTC0zeEFQSGZ3aDdPTnhLTVZ6a3BPY1gtdzNnRXgzYUVKYWIwNEFVaUl4Z09adjJQakZuWUhiaEVGX1h3aDdFOVNBMEFvb3lzWXA0cmpLenFnbzN4dkZ2b1I1YVp2NGtiTWp0TXI2eU9YWWVEU00xV3o5bkJxMDFQSDhUM21uTFJfTzRrVkZ4X0ZXZlVfUnpHZ0lwbDJCek9EMjZJ?oc=5",
+     "outlet": "DHnet",
+     "lang": "fr",
+     "published": "2026-12-30T10:02:00+00:00"
+    }
+   ]
+  },
   {
    "id": 492,
    "first_seen": "2026-12-30T05:25:52+00:00",
@@ -31,9 +215,38 @@
    ]
   },
   {
+   "id": 501,
+   "first_seen": "2026-12-30T04:24:40+00:00",
+   "last_seen": "2026-12-30T04:24:40+00:00",
+   "headline": "討論牆 | 國道恐怖車禍！特斯拉遭撞墜邊坡 駕駛一度受困送醫",
+   "headline_orig": "討論牆 | 國道恐怖車禍！特斯拉遭撞墜邊坡 駕駛一度受困送醫",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "entrapment/extrication",
+   "types": [
+    "entrapment/extrication",
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Hong Kong",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "討論牆 | 國道恐怖車禍！特斯拉遭撞墜邊坡 駕駛一度受困送醫",
+     "title_en": "討論牆 | 國道恐怖車禍！特斯拉遭撞墜邊坡 駕駛一度受困送醫",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DdDZCUnpGSkxyTmpkaHUyOGxuUGZfR3BfN0Jydko3YU5keG91U0s3ZW5UWW5DUnpaZlF1d3k0TmhLMWhBTFFuakJxM3VGZ2FRakh0RWlTcU9FN3A4Z1pkVDluSGw?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2026-12-30T04:24:40+00:00"
+    }
+   ]
+  },
+  {
    "id": 493,
    "first_seen": "2026-12-30T02:43:34+00:00",
-   "last_seen": "2026-12-30T02:43:34+00:00",
+   "last_seen": "2026-12-30T04:24:28+00:00",
    "headline": "Mobil Listrik Terbakar di Tanjung Morawa, Pengemudi Selamat",
    "headline_orig": "Mobil Listrik Terbakar di Tanjung Morawa, Pengemudi Selamat",
    "lang": "id",
@@ -46,7 +259,7 @@
    "model": "",
    "country": "Indonesia",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Mobil Listrik Terbakar di Tanjung Morawa, Pengemudi Selamat",
@@ -55,6 +268,14 @@
      "outlet": "Deser News",
      "lang": "id",
      "published": "2026-12-30T02:43:34+00:00"
+    },
+    {
+     "title": "Mobil Listrik Terbakar di Tanjung Morawa, Pengemudi Selamat - Realitas Online",
+     "title_en": "Mobil Listrik Terbakar di Tanjung Morawa, Pengemudi Selamat - Realitas Online",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHNvYWxQN0Fzbzk0VzZoVmlabjZyZVVSMDBZYjFKWU1teWpYd3FCZW5aYk1nbjNlc2pHc3dLckZjdGcyTlJhbjNBYndnaDl4R2VTdkhhaHVINW8zdFlZeWg2UmxZWDFkT0l0UVF5akNBSC11ekRRTjZUTWVQVGJDeWU0endoU0Q4ODdPY0tpZ3lBekJYSjN6T3kwUTBYMThpUktEaFVIMDZaMHfSAbABQVVfeXFMUHhaQnREdkM1c3Voc3NjVXpySW15MWx5ZTItQWNyVmxvSjN1eWhiWUJBdWR6eERjVXVrSHBjWmZ1UERlWkRyaWc1cDJtVFlLd1E1bWdwSkVTZG5NTVRGc0JNVU5kMFB4TVc5QlV6TWxxdHNVX1cwZEhMX0ZDenpVcWY5bEl6R2tsTFA2LXREazE2Wkc2UWFmMTM1TWZ4dWpleTU4Z2dEYjFHNVJwYlJQSkE?oc=5",
+     "outlet": "Realitas Online",
+     "lang": "id",
+     "published": "2026-12-30T04:24:28+00:00"
     }
    ]
   },
@@ -3537,21 +3758,20 @@
   {
    "id": 338,
    "first_seen": "2026-12-23T03:01:21+00:00",
-   "last_seen": "2026-12-27T15:19:02+00:00",
-   "headline": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
-   "headline_orig": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
+   "last_seen": "2026-12-30T09:41:40+00:00",
+   "headline": "Tesla detected truck 11.2 seconds before fatal crash but failed to brake, US doctor's family alleges...",
+   "headline_orig": "Tesla detected truck 11.2 seconds before fatal crash but failed to brake, US doctor's family alleges...",
    "lang": "en",
    "category": "passenger EV",
    "primary_type": "crash (no fire reported)",
    "types": [
-    "crash (no fire reported)",
     "follow-up: lawsuit/legal"
    ],
    "make": "Tesla",
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 6,
+   "n_reports": 7,
    "sources": [
     {
      "title": "Tesla detected truck 11.2 seconds before fatal crash but failed to brake, US doctor's family alleges...",
@@ -3600,6 +3820,14 @@
      "outlet": "Pakistan Matters",
      "lang": "en",
      "published": "2026-12-27T15:19:02+00:00"
+    },
+    {
+     "title": "American Fork police seek Tesla footage after collision kills pedestrian",
+     "title_en": "American Fork police seek Tesla footage after collision kills pedestrian",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb0hOemhYVlRoN2ljcURPNzhjNWVnMTB2VGRJSlQ4R3pBUkNidDNUTzFvejE3LTFYUXRuX0VySWo0VG95YmczbDF6SUthRTdYX2lTcFpoS1pudFBBUnJmWWxMX2MtZzUtV0xWSEtnZU1MU1VtSnNwWEw5QS1icDBNeDhlTnBBeVhhR1NPNnlrajg5T2FoVW15UDMwSWswSnpZTlBfQlMxcEs?oc=5",
+     "outlet": "Gephardt Daily",
+     "lang": "en",
+     "published": "2026-12-30T09:41:40+00:00"
     }
    ]
   },
