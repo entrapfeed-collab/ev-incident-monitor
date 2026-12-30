@@ -1,7 +1,232 @@
 {
- "generated": "2026-12-30T13:15:55+00:00",
- "count": 344,
+ "generated": "2026-12-30T19:11:14+00:00",
+ "count": 354,
  "incidents": [
+  {
+   "id": 509,
+   "first_seen": "2026-12-30T17:00:00+00:00",
+   "last_seen": "2026-12-30T17:00:00+00:00",
+   "headline": "TS·소비자원·서울소방, 전기차 휴대용 충전기 멀티탭 화재 위험",
+   "headline_orig": "TS·소비자원·서울소방, 전기차 휴대용 충전기 멀티탭 화재 위험",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "TS·소비자원·서울소방, 전기차 휴대용 충전기 멀티탭 화재 위험",
+     "title_en": "TS·소비자원·서울소방, 전기차 휴대용 충전기 멀티탭 화재 위험",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCenJrQ0tFd204aVVyZ2ZhNjN4YXYzb1Z0VjNKU1MtQzZKcTZoTE10ZXRqYVA0UVpqd1A4SDEyM2tyWmpmak9TcGl5TlQ2VVR4VnNCcDI3WDFiSzJKcnJNSDJsWnpicmxfV2E4WQ?oc=5",
+     "outlet": "교통뉴스",
+     "lang": "ko",
+     "published": "2026-12-30T17:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 508,
+   "first_seen": "2026-12-30T16:01:00+00:00",
+   "last_seen": "2026-12-30T16:01:00+00:00",
+   "headline": "特斯拉開到分隔島上！自強隧道前驚傳自撞事故 疑閃躲急煞前車釀禍",
+   "headline_orig": "特斯拉開到分隔島上！自強隧道前驚傳自撞事故 疑閃躲急煞前車釀禍",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "特斯拉開到分隔島上！自強隧道前驚傳自撞事故 疑閃躲急煞前車釀禍",
+     "title_en": "特斯拉開到分隔島上！自強隧道前驚傳自撞事故 疑閃躲急煞前車釀禍",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TMnhRZnBCQnVHQUEwd29EWENEMjlFQnVtcmlmRk5WWl96aDJjWjZnRlNaX2x6ZlRXTnZjUk15RnNpZ1NHei1NRGZfODJvWEhsai1iOHZ3U0Q3c09zRVhLXzdpdVkzNHZsYWgybkVicmppMHFzLW5KMm5YRFhIaHM?oc=5",
+     "outlet": "壹蘋新聞網",
+     "lang": "zh",
+     "published": "2026-12-30T16:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 507,
+   "first_seen": "2026-12-30T15:00:00+00:00",
+   "last_seen": "2026-12-30T15:00:00+00:00",
+   "headline": "特斯拉門把手或令乘客受困 當局擴大調查",
+   "headline_orig": "特斯拉門把手或令乘客受困 當局擴大調查",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "entrapment/extrication",
+   "types": [
+    "entrapment/extrication",
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "特斯拉門把手或令乘客受困 當局擴大調查",
+     "title_en": "特斯拉門把手或令乘客受困 當局擴大調查",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNkR6YUJwOUg2UVhKVXkyZGp5SEUyM2JIdTNIYWROVTI1MV9kcFJXYUhRMWZ3MTlEelk4YThoclk0a0VaUVBxT3VlaGx6Z1BIa215bnZLUFItYnNKZkdxaHd6aWpHMHE0ajk4TV9BUW1Sdjd3Q2otTDBGclJWZy1qYlVyajlCdw?oc=5",
+     "outlet": "Singtaousa",
+     "lang": "zh",
+     "published": "2026-12-30T15:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 506,
+   "first_seen": "2026-12-30T14:52:00+00:00",
+   "last_seen": "2026-12-30T14:52:00+00:00",
+   "headline": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+   "headline_orig": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+     "title_en": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYWRrN0tzV3hmcVFEMFVMeVhyYXRDNUtqTXY1WnFZNEVndTl5aVdXRGRiTm1yUWwwOEYxUzEyZXdQSWRsVmI4THYtY2tFN1ZLNy1udWlUT1lIMjBxbGQtQjVnU2RRa21wOXRWUTRXdmxoMlJnaGE1T201bmpiZEFSZS1PNk1La3Bpd3huTGVtdUF1TjJVMVRpZGxiTTQtcnBVVU02bnJmMlBwTWZENVppUnllWTRTeUtPY2dCUFQtQTBZXzVWRmw1R0JuOXFDZHZiRzU1NlVTSk9QcTloeXZ4di1OeERkaFRZRmc?oc=5",
+     "outlet": "Spiegel",
+     "lang": "de",
+     "published": "2026-12-30T14:52:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 504,
+   "first_seen": "2026-12-30T14:43:49+00:00",
+   "last_seen": "2026-12-30T14:43:49+00:00",
+   "headline": "A Tesla Hit and Killed a CHP Officer Checking on a Stalled Kia in Pittsburg, Calif. — Now Both Drivers Face Manslaughter Charges",
+   "headline_orig": "A Tesla Hit and Killed a CHP Officer Checking on a Stalled Kia in Pittsburg, Calif. — Now Both Drivers Face Manslaughter Charges",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "A Tesla Hit and Killed a CHP Officer Checking on a Stalled Kia in Pittsburg, Calif. — Now Both Drivers Face Manslaughter Charges",
+     "title_en": "A Tesla Hit and Killed a CHP Officer Checking on a Stalled Kia in Pittsburg, Calif. — Now Both Drivers Face Manslaughter Charges",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUkxwc2sxdGQ0RGZpTU41Ukw5TFVZSU5TeUttZ0o4VnF1SWhEMGZBVHRqTkpXV1BPeThTYzQ5Zmhqc2pyZE80WXVxdmFsV19KUkZFTTU5WVBncmQ4SlJjTWJUUldCdks2aWtBMy1mSnAzMmczYl9LRTVhQW9IU0owcC1fb3dBMkRKZ29LOVZYTW5FQ0JRY1RrNTNJU21lZll6dVF2Y01LNA?oc=5",
+     "outlet": "The Auto Wire",
+     "lang": "en",
+     "published": "2026-12-30T14:43:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": 511,
+   "first_seen": "2026-12-30T13:21:07+00:00",
+   "last_seen": "2026-12-30T13:21:07+00:00",
+   "headline": "Kapalı otoparkta elektrikli araç yandı",
+   "headline_orig": "Kapalı otoparkta elektrikli araç yandı",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Kapalı otoparkta elektrikli araç yandı",
+     "title_en": "Kapalı otoparkta elektrikli araç yandı",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWd1SDk2UVlLeWVWbGFQNlN4b1F5U0luN2FxbnR2NWJ5T2dNeXZYUzVBVHBUYkRmd0JidGRBa3NvdE5wdXVHOUxQTXVXSmkxOEN2UjY4TWRoUVlkMDNhbDcyeWp4MHhqejBDUjVuSUJ3cmRSSkNaNU9fZmlfSFF4Yi1HUXRNUkZjdExPaG40ZnY?oc=5",
+     "outlet": "Gebze Yenigün Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-30T13:21:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 503,
+   "first_seen": "2026-12-30T13:13:11+00:00",
+   "last_seen": "2026-12-30T13:13:11+00:00",
+   "headline": "Written-Off Tesla Model 3: Teen Rebuilds $15,000 Car, Finds Crash Footage",
+   "headline_orig": "Written-Off Tesla Model 3: Teen Rebuilds $15,000 Car, Finds Crash Footage",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "Model 3",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Written-Off Tesla Model 3: Teen Rebuilds $15,000 Car, Finds Crash Footage",
+     "title_en": "Written-Off Tesla Model 3: Teen Rebuilds $15,000 Car, Finds Crash Footage",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVk0aWN5QzkyUGZ0NlN6aXRYXzF0X1FBM2RhdHlQdjREQXdET2dDSWxINmRXX3B6M1Fuc3RPWC1UMWpvemcyWlFmMnFhWHl5dUlSV1M1NU52cV9hbTgtcm85THY3UWM1Z3F4VEMxd0dHMlhOaDNwY1N5anh4QUFXaEZUbVZtVGVPblFjZF9WTkF2ZUY5UU1KaU54WQ?oc=5",
+     "outlet": "www.mcgoo.com.au",
+     "lang": "en",
+     "published": "2026-12-30T13:13:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": 502,
+   "first_seen": "2026-12-30T12:42:10+00:00",
+   "last_seen": "2026-12-30T12:42:10+00:00",
+   "headline": "WATCH VIRAL VIDEO: Electric Scooter Suddenly Catches Fire In Middle Of Lucknow Road, Thick Smoke Sparks Panic Before Firefighters Arrive",
+   "headline_orig": "WATCH VIRAL VIDEO: Electric Scooter Suddenly Catches Fire In Middle Of Lucknow Road, Thick Smoke Sparks Panic Before Firefighters Arrive",
+   "lang": "en",
+   "category": "micromobility",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "WATCH VIRAL VIDEO: Electric Scooter Suddenly Catches Fire In Middle Of Lucknow Road, Thick Smoke Sparks Panic Before Firefighters Arrive",
+     "title_en": "WATCH VIRAL VIDEO: Electric Scooter Suddenly Catches Fire In Middle Of Lucknow Road, Thick Smoke Sparks Panic Before Firefighters Arrive",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOGxicDVMX0U0SnVGME9mQkF2dm9PS3pOUlEwN29DbFNobDR5MW9rNm9NZlZhRkZIVi0zb1lNNTE0U1pLRjBjMXQ5S0Y1MlJaX2w5VmNnM3V5b2t4eXlibHpEbGExcXhfUUFOeGNzeFZXY05iN3NIVllRb3R2U1BOQ1Q3WExTMWF1LWxTbE4zS2lKejhud09STnRQaU1EdTE1a0dmc1ZuZ3hSOEZ4SFV5SHR1aHhpVTBXS3AtUzAtSmhOcXlrSEVUT0I1R0xua2NtSUdUWTBMWlZOWmZ3aVQ4amd6bEdUT2ozNlpuTXVDUXM5Ym5WY3pLX3c3WmN3M1R6ajVvVGdZejlpYU96c0ZZ?oc=5",
+     "outlet": "The Sunday Guardian",
+     "lang": "en",
+     "published": "2026-12-30T12:42:10+00:00"
+    }
+   ]
+  },
   {
    "id": 498,
    "first_seen": "2026-12-30T12:15:14+00:00",
@@ -55,6 +280,34 @@
      "outlet": "Asianet Newsable",
      "lang": "en",
      "published": "2026-12-30T11:53:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": 510,
+   "first_seen": "2026-12-30T10:27:27+00:00",
+   "last_seen": "2026-12-30T10:27:27+00:00",
+   "headline": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+   "headline_orig": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+     "title_en": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UXZ0d3VqSWY4OUpqanlhWXZPTHlScUM1VmdkQ3pMeTFkeFRpUmhqcGtVd01wVWxKSlIyZk96alowREpWM2RROTZJOVMxT01uRUlPWERreDBSVUgxbXc?oc=5",
+     "outlet": "다나와 자동차",
+     "lang": "ko",
+     "published": "2026-12-30T10:27:27+00:00"
     }
    ]
   },
@@ -793,6 +1046,34 @@
    ]
   },
   {
+   "id": 505,
+   "first_seen": "2026-12-29T12:08:00+00:00",
+   "last_seen": "2026-12-29T12:08:00+00:00",
+   "headline": "Tirt, Hoeling und Moormann neues Tesla-Trainerteam – „Waren sofort Feuer und Flamme“",
+   "headline_orig": "Tirt, Hoeling und Moormann neues Tesla-Trainerteam – „Waren sofort Feuer und Flamme“",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tirt, Hoeling und Moormann neues Tesla-Trainerteam – „Waren sofort Feuer und Flamme“",
+     "title_en": "Tirt, Hoeling und Moormann neues Tesla-Trainerteam – „Waren sofort Feuer und Flamme“",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONnZGMzA5SE5sTVN2QWFoQlJGdHVPUlNUT09wZlVTNnZCdjVBMUV6SS1BNjk3bXFxRFhjYWprZUcwdUlTbkZDYVdxU3JnZGlwbVEtNC1pVEhXdktoTl9EM2VKaGJnZ3A4Tl9vakpmZjN0NklTVjBUeWVmbWlMNGxDNG1UcnhlSXl4S1phd3RiQzJFSmR0c19sVUlNX19RNFpQZzI2a2FWMEptbDh6YUpNeUNoTm0zeHVYcENnb1BTYzljeWcycDZHV2pJYw?oc=5",
+     "outlet": "Transfermarkt",
+     "lang": "de",
+     "published": "2026-12-29T12:08:00+00:00"
+    }
+   ]
+  },
+  {
    "id": 475,
    "first_seen": "2026-12-29T10:47:29+00:00",
    "last_seen": "2026-12-29T10:52:21+00:00",
@@ -1127,7 +1408,7 @@
   {
    "id": 464,
    "first_seen": "2026-12-28T09:05:00+00:00",
-   "last_seen": "2026-12-28T09:05:00+00:00",
+   "last_seen": "2026-12-29T15:41:00+00:00",
    "headline": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
    "headline_orig": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
    "lang": "de",
@@ -1140,7 +1421,7 @@
    "model": "",
    "country": "Germany",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
@@ -1149,6 +1430,14 @@
      "outlet": "FOCUS online",
      "lang": "de",
      "published": "2026-12-28T09:05:00+00:00"
+    },
+    {
+     "title": "Renault-Konzern: E-Auto ist wegen Brandgefahr nicht mehr fahrbar",
+     "title_en": "Renault-Konzern: E-Auto ist wegen Brandgefahr nicht mehr fahrbar",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYVdETGNyRjlHY3Y0MzdUbkF5b1FuX2xRb3BncFp1Q2t5MUlsRGpWa0xLeElQQ1BzWDdoUkloa1YtUG1OWjdrT2M0cFZVUkFhWlE2djM1T21fM2FhTVRkV3ZwQkhBMHBKWEI1b1RkMV8xUVBDVXdpdHMzUVpDQ1dkamxJRlRRZTNnUm9jNkVGcHBOQlhFaHRxNHF1UUd0S3IyNDItejNIZk1sLXA4RFlvUGFxNHVIQ0pXNVZDYlVXeFFTNDExeTNCTXREUQ?oc=5",
+     "outlet": "FOCUS online",
+     "lang": "de",
+     "published": "2026-12-29T15:41:00+00:00"
     }
    ]
   },
