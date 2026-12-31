@@ -1,7 +1,35 @@
 {
- "generated": "2026-12-31T13:15:22+00:00",
- "count": 366,
+ "generated": "2026-12-31T19:06:26+00:00",
+ "count": 370,
  "incidents": [
+  {
+   "id": 527,
+   "first_seen": "2026-12-31T14:38:00+00:00",
+   "last_seen": "2026-12-31T14:38:00+00:00",
+   "headline": "Xiaomi sends influencer who staged SU7 collision to prison",
+   "headline_orig": "Xiaomi sends influencer who staged SU7 collision to prison",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Xiaomi",
+   "model": "SU7",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Xiaomi sends influencer who staged SU7 collision to prison",
+     "title_en": "Xiaomi sends influencer who staged SU7 collision to prison",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFg3SG45d2dhbzUwZ3gyQ0sxVWFLYk9XdlhSRFlJdjlnUU1Cal9jWHJIZzlmYVUySThRc0xEUzBJQ3ZlckZsakx3NnlybUVHcmNkb3YzaXFienVPNGFmQndsRFBjSS03OV9RMlRIUEpnWHhEUXNKZ0FBc1Y3R2ROdUJobkJwcUJqeExBaHA4THM0cGVUc2tXM1dnYTFFaklHSHp0Nmh3?oc=5",
+     "outlet": "Notebookcheck",
+     "lang": "en",
+     "published": "2026-12-31T14:38:00+00:00"
+    }
+   ]
+  },
   {
    "id": 520,
    "first_seen": "2026-12-31T12:05:00+00:00",
@@ -143,46 +171,58 @@
    ]
   },
   {
-   "id": 514,
-   "first_seen": "2026-12-31T06:56:15+00:00",
-   "last_seen": "2026-12-31T10:45:00+00:00",
-   "headline": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
-   "headline_orig": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
+   "id": 525,
+   "first_seen": "2026-12-31T09:43:36+00:00",
+   "last_seen": "2026-12-31T09:43:36+00:00",
+   "headline": "Four Indians die in Canada after Tesla car battery catches fire",
+   "headline_orig": "Four Indians die in Canada after Tesla car battery catches fire",
    "lang": "en",
    "category": "passenger EV",
-   "primary_type": "fire in structure/garage",
+   "primary_type": "fire (unspecified)",
    "types": [
-    "fire in structure/garage"
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Canada",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Four Indians die in Canada after Tesla car battery catches fire",
+     "title_en": "Four Indians die in Canada after Tesla car battery catches fire",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0lWdk1KWGpubEI3MUM0b2thVG01cDl5YmhpTmdqc1liR2hrN1hmRWpUUnZxcklxaUdRNFpEdkxYd2J0VHZGSjhKcjVPWWJHcHgybUMtWU1saF9JMkNaaDBUNFFqYVRwZUg2Sk11U19tbGx5MzRIOEg2OXhRSzhXNGwwQUlEdDRFTzNIRTdHTW01UWhJZUUxQg?oc=5",
+     "outlet": "TechPana",
+     "lang": "en",
+     "published": "2026-12-31T09:43:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": 528,
+   "first_seen": "2026-12-31T08:56:13+00:00",
+   "last_seen": "2026-12-31T08:56:13+00:00",
+   "headline": "Multi-vehicle crash involving two semis and a Tesla, Santa Clarita CA",
+   "headline_orig": "Multi-vehicle crash involving two semis and a Tesla, Santa Clarita CA",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
    ],
    "make": "Tesla",
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 3,
+   "n_reports": 1,
    "sources": [
     {
-     "title": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
-     "title_en": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
-     "outlet": "ABC7 Los Angeles",
+     "title": "Multi-vehicle crash involving two semis and a Tesla, Santa Clarita CA",
+     "title_en": "Multi-vehicle crash involving two semis and a Tesla, Santa Clarita CA",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc0VNampGbmNfeDZUdkp0elgzSW9OUmpnUUhLTzNRdHNyV0pKNGlVVE1oSTYtSkhIeUZ0N1AzVW05WW56MzB5YlBhdUxCLV9Fcmxsek55SEJISW5ERlJGeE9FTFFybUJYSGxqTFp6Nlh2a2ZoUGxYcjdYT1h6SmgzbTNtcnpLVGZwamh1d2sxR0xweGk0WERqN3R0c0VXcWlGRkE2UEI5aG42UXlJWGxwbzlsVHc1N2o4RU15ZjR1YS1RQQ?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
      "lang": "en",
-     "published": "2026-12-31T06:56:15+00:00"
-    },
-    {
-     "title": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
-     "title_en": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
-     "outlet": "ABC7 Los Angeles",
-     "lang": "en",
-     "published": "2026-12-31T06:57:47+00:00"
-    },
-    {
-     "title": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
-     "title_en": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
-     "url": "https://abc7.com/story/tesla-vehicles-involved-newport-beach-house-fire-hospitalized-cat-killed/20210471/",
-     "outlet": "abc7.com",
-     "lang": "en",
-     "published": "2026-12-31T10:45:00+00:00"
+     "published": "2026-12-31T08:56:13+00:00"
     }
    ]
   },
@@ -247,6 +287,62 @@
      "outlet": "LINE TODAY",
      "lang": "zh",
      "published": "2026-12-31T05:19:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": 529,
+   "first_seen": "2026-12-31T04:11:30+00:00",
+   "last_seen": "2026-12-31T04:11:30+00:00",
+   "headline": "화재 극복 못한 벤츠, BMW와 격차 1만대로 벌어져... 테슬라 맹 추격",
+   "headline_orig": "화재 극복 못한 벤츠, BMW와 격차 1만대로 벌어져... 테슬라 맹 추격",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "화재 극복 못한 벤츠, BMW와 격차 1만대로 벌어져... 테슬라 맹 추격",
+     "title_en": "화재 극복 못한 벤츠, BMW와 격차 1만대로 벌어져... 테슬라 맹 추격",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUFrNnZqOHJ4VWVmMXhyYlJwNkx1YnRmTUJZOWR6aGhxQ2s1WlVEWmE4cTZZZ0hhZG5kRU96NGFjc1dYeGpFellpSW56ODNfSF9xSGFxejFzbmRueEkteHdubmVaYThsaHJHZ2F3Q1F3M05Bdlc3OFp0TERvdk96VWY5cUFjYS1HaWV2Ty1OaTBiZk50SUljXzhxeEpRd3ZCeWFqVw?oc=5",
+     "outlet": "다나와 자동차",
+     "lang": "ko",
+     "published": "2026-12-31T04:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": 526,
+   "first_seen": "2026-12-31T02:55:24+00:00",
+   "last_seen": "2026-12-31T02:55:24+00:00",
+   "headline": "Grass fire reported behind Tesla Helit in Arlington, Arlington TX",
+   "headline_orig": "Grass fire reported behind Tesla Helit in Arlington, Arlington TX",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Grass fire reported behind Tesla Helit in Arlington, Arlington TX",
+     "title_en": "Grass fire reported behind Tesla Helit in Arlington, Arlington TX",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWEh0WmdZWFZqalpLN0s0c2xYd25Ba0c1M1cwN3BlS1h6Q0Z5TzduZHE2Tkpwci1MUU5mVFpJc0VTXy1yTU05Qmc0emQxMEdYMTI3ZVpFd3JwekF6LUxDc2F1N2ZMaFV5NnZNZ0paM1hEZjh0YkthdmRYRUxJRi1mTVdQYlNLMVFHSGY5c2tyWnFhUC00V3JZNE9jUFFTWm15VkVhNllkM0gzZUctMFhrRjdmQ2NhNllwWnh1Y0taNnhic0Vx?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-31T02:55:24+00:00"
     }
    ]
   },
@@ -450,7 +546,7 @@
   {
    "id": 511,
    "first_seen": "2026-12-30T13:21:07+00:00",
-   "last_seen": "2026-12-30T13:21:07+00:00",
+   "last_seen": "2026-12-31T10:58:00+00:00",
    "headline": "Kapalı otoparkta elektrikli araç yandı",
    "headline_orig": "Kapalı otoparkta elektrikli araç yandı",
    "lang": "tr",
@@ -463,7 +559,7 @@
    "model": "",
    "country": "Turkey",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Kapalı otoparkta elektrikli araç yandı",
@@ -472,6 +568,14 @@
      "outlet": "Gebze Yenigün Gazetesi",
      "lang": "tr",
      "published": "2026-12-30T13:21:07+00:00"
+    },
+    {
+     "title": "Çayırova'da kapalı otoparkta elektrikli otomobil yandı",
+     "title_en": "Çayırova'da kapalı otoparkta elektrikli otomobil yandı",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcHBrM1ZFZ3lsRjJ3R1NVUU5RM19ndFRfcHNzb2xvNzFlZ3V2M3BoSFV1LV94UVRjRUZSb09sSWZ4dHBYX0xwOVRDMnlpTFY1U1dSYkd4OVpwZGlhZVNVQkdMdlBtbnc4MGs5ZlNkaXpndldnaENmUlpmb2ZTampMaklBV05WQ1Q2NjFTNjg5MzhzVG9BQXktVnRQa1FLZ9IBowFBVV95cUxQemwyNnpCUXoyVnNiQks4S2hlUDNfUlF0eWZsNFhkX3FQWlN6WjkxOThPRHMwQ1hISDQtUFZuZU1CeDJscnJMbHZOUjVnQ3hwempCOWVrMGVYNDVDQ2xjWXlsV0VpNWhTbVFnOWdWc2EybVhvSm5hQUtOU0FOOXV5RnVpZjBKSUVUcU16RDhGa0NQdUZyQTNKMmNPX1M4a1RzQ3lV?oc=5",
+     "outlet": "Kocaeli Denge",
+     "lang": "tr",
+     "published": "2026-12-31T10:58:00+00:00"
     }
    ]
   },
@@ -644,22 +748,23 @@
    ]
   },
   {
-   "id": 496,
+   "id": 514,
    "first_seen": "2026-12-30T09:27:32+00:00",
-   "last_seen": "2026-12-31T06:37:41+00:00",
+   "last_seen": "2026-12-31T18:35:52+00:00",
    "headline": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
    "headline_orig": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
    "lang": "en",
    "category": "passenger EV",
    "primary_type": "post-crash fire",
    "types": [
-    "post-crash fire"
+    "post-crash fire",
+    "fire in structure/garage"
    ],
    "make": "Tesla",
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 6,
    "sources": [
     {
      "title": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
@@ -676,6 +781,38 @@
      "outlet": "Facebook",
      "lang": "en",
      "published": "2026-12-31T06:37:41+00:00"
+    },
+    {
+     "title": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
+     "title_en": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
+     "outlet": "ABC7 Los Angeles",
+     "lang": "en",
+     "published": "2026-12-31T06:56:15+00:00"
+    },
+    {
+     "title": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
+     "title_en": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
+     "outlet": "ABC7 Los Angeles",
+     "lang": "en",
+     "published": "2026-12-31T06:57:47+00:00"
+    },
+    {
+     "title": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
+     "title_en": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
+     "url": "https://abc7.com/story/tesla-vehicles-involved-newport-beach-house-fire-hospitalized-cat-killed/20210471/",
+     "outlet": "abc7.com",
+     "lang": "en",
+     "published": "2026-12-31T10:45:00+00:00"
+    },
+    {
+     "title": "Tesla Vehicles Involved in Devastating California House Fire That Killed Cat and Sent One Person to Hospital",
+     "title_en": "Tesla Vehicles Involved in Devastating California House Fire That Killed Cat and Sent One Person to Hospital",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTExRV3ZfZFYwTlRYMnBBUjJKY0hxRFJaMUFYTDJNZXM5My1fTEFuaEJqYi14UzJBNVRsXzVoRG1XOF82bGFOaDRSaTBVTlpNUzFYaEltTVRNaEx4VnN0QVJiTkJjWWtWbzhkTFMxV3dKdTI4V2o1Rnlib05oS3p5a3FVOGZUbzhRM3dQdzFLU2ZvRjFQQTNRSHF3MXlXUQ?oc=5",
+     "outlet": "Yahoo",
+     "lang": "en",
+     "published": "2026-12-31T18:35:52+00:00"
     }
    ]
   },
