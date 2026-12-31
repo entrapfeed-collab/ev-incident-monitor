@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T19:11:14+00:00",
- "count": 354,
+ "generated": "2026-12-31T01:17:03+00:00",
+ "count": 356,
  "incidents": [
   {
    "id": 509,
@@ -493,6 +493,34 @@
      "outlet": "LINE TODAY",
      "lang": "zh",
      "published": "2026-12-30T04:24:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": 512,
+   "first_seen": "2026-12-30T03:53:30+00:00",
+   "last_seen": "2026-12-30T03:53:30+00:00",
+   "headline": "Tesla crashes into ditch on northbound Hwy 101 near Cochrane, Morgan Hill CA",
+   "headline_orig": "Tesla crashes into ditch on northbound Hwy 101 near Cochrane, Morgan Hill CA",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla crashes into ditch on northbound Hwy 101 near Cochrane, Morgan Hill CA",
+     "title_en": "Tesla crashes into ditch on northbound Hwy 101 near Cochrane, Morgan Hill CA",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzdrSzdod1VldFlsMC1qTU1ZaHJZZ3NzQmdnZ20xckdWOG9pQVliX0RiUDhtYkNBaHNCM0U3dGRKM1htVThEX0M3UGE5SW9hQmJRbm9ra3lHMFFNb3ByQWdJU25kUkRaZ2JsVjc2OVpJeUhXcE0teUxOcFBVUGY5WFZXdkpmUGZ6OElDSThMNFI3TGoxWGZhcm56b1AzODVsdlJQbXpscE0zbkhZUFJJX25ZVW9yOGlsMXJzWVdNVTR2eERR?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2026-12-30T03:53:30+00:00"
     }
    ]
   },
@@ -1114,6 +1142,35 @@
      "outlet": "SAT.1 Regional",
      "lang": "de",
      "published": "2026-12-29T10:52:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 513,
+   "first_seen": "2026-12-29T10:00:00+00:00",
+   "last_seen": "2026-12-29T10:00:00+00:00",
+   "headline": "Tesla faces jury over its autopilot feature, as trial over fatal crash opens",
+   "headline_orig": "Tesla faces jury over its autopilot feature, as trial over fatal crash opens",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)",
+    "follow-up: lawsuit/legal"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "India",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla faces jury over its autopilot feature, as trial over fatal crash opens",
+     "title_en": "Tesla faces jury over its autopilot feature, as trial over fatal crash opens",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ0EtbnBxS3RZY3JfR2R6XzlSeTFYR0hwLXN0Z2RheXJ4eU9wY0RRSlZKVzRObXF6RnliOGVYU0h4NVB2eDc4M3hEbnFZZnRrejQ4eThiZWdvT0hqVFRLNnVyaGY1OHRKYkhXZlJCbDJGeWFwYVlkbkF3?oc=5",
+     "outlet": "Mashable",
+     "lang": "en",
+     "published": "2026-12-29T10:00:00+00:00"
     }
    ]
   },
@@ -1748,7 +1805,7 @@
   {
    "id": 437,
    "first_seen": "2026-12-27T09:57:00+00:00",
-   "last_seen": "2026-12-27T12:00:00+00:00",
+   "last_seen": "2026-12-30T17:33:03+00:00",
    "headline": "雷諾因起火風險 要求逾千輛電動車停駛",
    "headline_orig": "雷諾因起火風險 要求逾千輛電動車停駛",
    "lang": "zh",
@@ -1761,7 +1818,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "雷諾因起火風險 要求逾千輛電動車停駛",
@@ -1778,6 +1835,14 @@
      "outlet": "TDM",
      "lang": "zh",
      "published": "2026-12-27T12:00:00+00:00"
+    },
+    {
+     "title": "澳廣視新聞｜法國雷諾逾千電動車涉起火風險需停駛｜",
+     "title_en": "澳廣視新聞｜法國雷諾逾千電動車涉起火風險需停駛｜",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yUVRmaWNqdTZja2JxNFpjMWJZdHJxd2hUUElibGdwSG44VVBpV0pzSTJvSW5GTE5rVzNzQi1kQjIzQjBZWkE5NHBWV1FUQWR5YzAybF9XWHc?oc=5",
+     "outlet": "TDM",
+     "lang": "zh",
+     "published": "2026-12-30T17:33:03+00:00"
     }
    ]
   },
