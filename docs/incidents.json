@@ -1,11 +1,151 @@
 {
- "generated": "2026-12-31T07:33:41+00:00",
- "count": 359,
+ "generated": "2026-12-31T13:15:22+00:00",
+ "count": 366,
  "incidents": [
+  {
+   "id": 520,
+   "first_seen": "2026-12-31T12:05:00+00:00",
+   "last_seen": "2026-12-31T12:05:00+00:00",
+   "headline": "Sa voiture prend feu pendant qu'elle roule, à Fontaine-l'Evêque",
+   "headline_orig": "Sa voiture prend feu pendant qu'elle roule, à Fontaine-l'Evêque",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Sa voiture prend feu pendant qu'elle roule, à Fontaine-l'Evêque",
+     "title_en": "Sa voiture prend feu pendant qu'elle roule, à Fontaine-l'Evêque",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRWtWalExMmJNRzRXS0V2Ul9jZmt6dkhOT0lJRVVnb3A3VXRVSEtFQ0dRNUpaa3JFY05DMy1RU09URmxSQzY3eEVoZi1FVWljM0doendCckZBRnM3aFZMM0xNUEF2aTF5TGhKU19LcmY3QmNOWkJUblhFUDdDMExxdkt0Q0lUSGk5bDlWNThBWXpOZmx0WlpoejJkU0h1cE9WN2dqY0ZOQzlDTUZoOXdwQVR5ZENhNVhJNWd0Nk1tTmtPZXNCNGlmbUlqYjBUQ2U3Qklzbw?oc=5",
+     "outlet": "DHnet",
+     "lang": "fr",
+     "published": "2026-12-31T12:05:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 518,
+   "first_seen": "2026-12-31T11:41:21+00:00",
+   "last_seen": "2026-12-31T11:41:21+00:00",
+   "headline": "Unfall in Fürstenwalde: Tesla verunglückt in der Nähe des Bahnhofs",
+   "headline_orig": "Unfall in Fürstenwalde: Tesla verunglückt in der Nähe des Bahnhofs",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Unfall in Fürstenwalde: Tesla verunglückt in der Nähe des Bahnhofs",
+     "title_en": "Unfall in Fürstenwalde: Tesla verunglückt in der Nähe des Bahnhofs",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnM0TnlGeFFWTGdPRjNzVXhUTjVjaXlQQktZR0dDOVRqYTFmcTVoUzhmY3RkVmpOSjdNSW5MVnh2Q29xcHhCTFNyT0REdHRzZl9wN1ZOSmViWmRwcEtYa0QzanF2aGY0X3lsUEx2NnRrRF9QTTNwck9nU1Z0V2xCNmVodm5kOU9nV1dWVmVyQXVzRTFZOHBBaXphS0VpaURwZ3c4NG5ocGtjYjk1WHpoa0JGeEdLY3YwemU2VTVIN0U?oc=5",
+     "outlet": "MOZ.de",
+     "lang": "de",
+     "published": "2026-12-31T11:41:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 521,
+   "first_seen": "2026-12-31T11:00:00+00:00",
+   "last_seen": "2026-12-31T11:00:00+00:00",
+   "headline": "México promete dieta, adiós al vapeo y un Tesla a plazos, mientras el planeta arde",
+   "headline_orig": "México promete dieta, adiós al vapeo y un Tesla a plazos, mientras el planeta arde",
+   "lang": "es",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Mexico",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "México promete dieta, adiós al vapeo y un Tesla a plazos, mientras el planeta arde",
+     "title_en": "México promete dieta, adiós al vapeo y un Tesla a plazos, mientras el planeta arde",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb053Q3hvWkg4b1RhNHlhOTlkc1hkWDMtdkpjbUFZQzFadVdzSHI3d0lBdWI3SEV5dlNkSHJrNEtFRnZQOXNsV19BMjVCeGFmazJYTjlZdWVwbUZzWWpVTXcxWlZ6OWNOa2ctTS1Tbm0zWm1RRDktTk90UlJvU3MtUFBjeXJqVUp6VFp4a1RXbFBfNkxaeFhJOUtoRWJ3Slpka2R2eS1vSlBXWEFxd2l0d1hNLVdEYU1tNDI3R2pzOHdmek0?oc=5",
+     "outlet": "vanguardia.com.mx",
+     "lang": "es",
+     "published": "2026-12-31T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 519,
+   "first_seen": "2026-12-31T10:53:00+00:00",
+   "last_seen": "2026-12-31T10:53:00+00:00",
+   "headline": "Feuerwehreinsatz in Auggen: Bei abgeschlepptem E-Auto raucht es aus der Motorhaube",
+   "headline_orig": "Feuerwehreinsatz in Auggen: Bei abgeschlepptem E-Auto raucht es aus der Motorhaube",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Feuerwehreinsatz in Auggen: Bei abgeschlepptem E-Auto raucht es aus der Motorhaube",
+     "title_en": "Feuerwehreinsatz in Auggen: Bei abgeschlepptem E-Auto raucht es aus der Motorhaube",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc0NjMW84ZEQtVWxmNTNYem1WV19zN1hhVGE5RTg1ekttazZza0pLaVdoQk8yWHIyLTNyYVNCZWFQVmRZUmJzWUFiZGE5VTBKSkNJWi1HdU81dWtOM2ppbGhkcVJjSVV1Nkc3d0RHX2lEUUZrMjhxSVBvZjV1M1pueW5UOGJIVGxZMVZOTG5LYThiR3dyWndaSmo4bTNacVV1VjgyZ1Y2Q3lRaUdMaFRzS3YtaEFNME5FZzRrQ2RobXNubXNsRmItU3FrT0NwYnVGRzQ5akx3NURGaDlGVXJwS1d2NDVOc3Q4eldnTUQtT2RzQQ?oc=5",
+     "outlet": "Schwarzwälder Bote",
+     "lang": "de",
+     "published": "2026-12-31T10:53:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 523,
+   "first_seen": "2026-12-31T10:28:13+00:00",
+   "last_seen": "2026-12-31T10:28:13+00:00",
+   "headline": "Mobil Listrik Wuling Binguo Terbakar di Sumut",
+   "headline_orig": "Mobil Listrik Wuling Binguo Terbakar di Sumut",
+   "lang": "id",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Indonesia",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Mobil Listrik Wuling Binguo Terbakar di Sumut",
+     "title_en": "Mobil Listrik Wuling Binguo Terbakar di Sumut",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR21qd2xvM1VheEtFWXJSX1MzanZxcldoU0xFX1dqekdUWjg4a2JSYWFSclVJQU1WV0I2RkFBTC1vRmFZSzZ4Ym9zVkNnd0tyQWVWbExHQVBXdnM4ekFyT1dXTEYtLUUzaHlvUkdsdlowTXdjc3ZlcXd4UWwwZmpRZjFaQjdnY3BEUk1URGZsYTVGQTFpd0tXbEVSd015M3ZLcGpXbGh0WmktZXFFdFFz?oc=5",
+     "outlet": "CNN Indonesia",
+     "lang": "id",
+     "published": "2026-12-31T10:28:13+00:00"
+    }
+   ]
+  },
   {
    "id": 514,
    "first_seen": "2026-12-31T06:56:15+00:00",
-   "last_seen": "2026-12-31T06:56:15+00:00",
+   "last_seen": "2026-12-31T10:45:00+00:00",
    "headline": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
    "headline_orig": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
    "lang": "en",
@@ -18,7 +158,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 3,
    "sources": [
     {
      "title": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
@@ -27,13 +167,57 @@
      "outlet": "ABC7 Los Angeles",
      "lang": "en",
      "published": "2026-12-31T06:56:15+00:00"
+    },
+    {
+     "title": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
+     "title_en": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
+     "outlet": "ABC7 Los Angeles",
+     "lang": "en",
+     "published": "2026-12-31T06:57:47+00:00"
+    },
+    {
+     "title": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
+     "title_en": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
+     "url": "https://abc7.com/story/tesla-vehicles-involved-newport-beach-house-fire-hospitalized-cat-killed/20210471/",
+     "outlet": "abc7.com",
+     "lang": "en",
+     "published": "2026-12-31T10:45:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 522,
+   "first_seen": "2026-12-31T05:02:36+00:00",
+   "last_seen": "2026-12-31T05:02:36+00:00",
+   "headline": "테슬라 자율주행 책임 논쟁 확대 '사이버트럭 FSD 모드로 충돌'",
+   "headline_orig": "테슬라 자율주행 책임 논쟁 확대 '사이버트럭 FSD 모드로 충돌'",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "테슬라 자율주행 책임 논쟁 확대 '사이버트럭 FSD 모드로 충돌'",
+     "title_en": "테슬라 자율주행 책임 논쟁 확대 '사이버트럭 FSD 모드로 충돌'",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpNVZYUGd1VHd0cHZzYkVTd2wwMVBpT3dXOG9Qc21HSHZRMmJIVEUzLU1yaEFKeUlkUHFtOWFjZzdTdHBtSXk5Zk5wRTY?oc=5",
+     "outlet": "다나와 자동차",
+     "lang": "ko",
+     "published": "2026-12-31T05:02:36+00:00"
     }
    ]
   },
   {
    "id": 516,
    "first_seen": "2026-12-31T05:00:00+00:00",
-   "last_seen": "2026-12-31T05:00:00+00:00",
+   "last_seen": "2026-12-31T05:19:01+00:00",
    "headline": "影音／命大！特斯拉啟動「行人撞擊防護」 高雄式左轉機車僅輕傷",
    "headline_orig": "影音／命大！特斯拉啟動「行人撞擊防護」 高雄式左轉機車僅輕傷",
    "lang": "zh",
@@ -46,7 +230,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "影音／命大！特斯拉啟動「行人撞擊防護」 高雄式左轉機車僅輕傷",
@@ -55,6 +239,42 @@
      "outlet": "TVBS新聞",
      "lang": "zh",
      "published": "2026-12-31T05:00:00+00:00"
+    },
+    {
+     "title": "命大！特斯拉啟動「行人撞擊防護」 高雄式左轉機車僅輕傷 | TVBS",
+     "title_en": "命大！特斯拉啟動「行人撞擊防護」 高雄式左轉機車僅輕傷 | TVBS",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ha1hyRHZZMmhJS2NueVJHZ1BURE5XR1E4aUZQRnRSYUpwVExKNXBxSklKTm9JRlQ3a0hhT0JqSmhKRkJkZDhQZ3lWUXlOanFzNTdtekNR?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2026-12-31T05:19:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": 524,
+   "first_seen": "2026-12-31T00:45:00+00:00",
+   "last_seen": "2026-12-31T00:45:00+00:00",
+   "headline": "Elektrikli araç yangınına itfaiyeden özel müdahale",
+   "headline_orig": "Elektrikli araç yangınına itfaiyeden özel müdahale",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Elektrikli araç yangınına itfaiyeden özel müdahale",
+     "title_en": "Elektrikli araç yangınına itfaiyeden özel müdahale",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckJFT0VQNWozc2ZDcTNXcXBXWXh2eUdoUENGRkZlY3g4RkNWNlpyNzgyakp2dHJHQnFRNHREdlctMkxpX1c2RmtfdjNoNUN0bEVqd2kzYUd5MHBjS19CVkFpdFBrbTAzUmpyeXFPYS1HSUdPLUNsWXNQa0FZWlE2RTBZRi1MN18xQzNrTVNsVlpvNkJoQWEwcS1fTQ?oc=5",
+     "outlet": "Alparslan Diyarı",
+     "lang": "tr",
+     "published": "2026-12-31T00:45:00+00:00"
     }
    ]
   },
