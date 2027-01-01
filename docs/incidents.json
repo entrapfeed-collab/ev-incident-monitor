@@ -1,7 +1,176 @@
 {
- "generated": "2026-12-31T19:06:26+00:00",
- "count": 370,
+ "generated": "2027-01-01T07:04:34+00:00",
+ "count": 378,
  "incidents": [
+  {
+   "id": 535,
+   "first_seen": "2027-01-01T06:46:36+00:00",
+   "last_seen": "2027-01-01T06:46:36+00:00",
+   "headline": "民宅起火，現場兩輛特斯拉",
+   "headline_orig": "民宅起火，現場兩輛特斯拉",
+   "lang": "zh",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "民宅起火，現場兩輛特斯拉",
+     "title_en": "民宅起火，現場兩輛特斯拉",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VVWFCNVFmVGNsS3JENHRvUHVtUEk2YjNfNEZfLVRTeEltaS1VbF9HVGRwZWdfUHRXajNFbkZ1bUhIRFJwTXlTMUVXcF9oMWVaZUtJeG1qNkRFVDVPMUJlWktFYUdmM3VweG9SWg?oc=5",
+     "outlet": "Mobile01",
+     "lang": "zh",
+     "published": "2027-01-01T06:46:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": 534,
+   "first_seen": "2027-01-01T06:22:51+00:00",
+   "last_seen": "2027-01-01T06:22:51+00:00",
+   "headline": "沒充電，停著沒開電動車它就自燃",
+   "headline_orig": "沒充電，停著沒開電動車它就自燃",
+   "lang": "zh",
+   "category": "micromobility",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging",
+    "spontaneous ignition"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Taiwan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "沒充電，停著沒開電動車它就自燃",
+     "title_en": "沒充電，停著沒開電動車它就自燃",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OMy1UQUwtb0phbDg0MmxQNkNvSVRSOHpKUzktX2JoZVdMcVcyNmJROVZMRjhidlJrQUs4eVdqQVZLUlgtV2o3SFBNN0M4U2NBWnVFN2ZuR05LLXU4cUNQX1ZPdGE3T3M?oc=5",
+     "outlet": "Mobile01",
+     "lang": "zh",
+     "published": "2027-01-01T06:22:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 532,
+   "first_seen": "2027-01-01T05:15:07+00:00",
+   "last_seen": "2027-01-01T05:15:07+00:00",
+   "headline": "Marius Borg Høiby : malgré la suspension de son permis de conduire, sa Tesla détruite dans un accident \"mystérieux\"",
+   "headline_orig": "Marius Borg Høiby : malgré la suspension de son permis de conduire, sa Tesla détruite dans un accident \"mystérieux\"",
+   "lang": "fr",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "France",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Marius Borg Høiby : malgré la suspension de son permis de conduire, sa Tesla détruite dans un accident \"mystérieux\"",
+     "title_en": "Marius Borg Høiby : malgré la suspension de son permis de conduire, sa Tesla détruite dans un accident \"mystérieux\"",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXVPMDM3SlJ6V3ZjaGJTdUpGd2tpdkV5WEJTeGJfeHYtY280a3JvSHZXd1ZESHdkS3JMUjFTNlJFX09xa29wN1dyQjdTVEUyUDlYcW9ZUDBxcnRrQkRlZ1plM1dnS1VZcXhLT1RndTc5TVZyQUt1SWh3djJqNldfUThEbFVaTUlqNUl4UWt0a3pFT3V2MWVQeXJqeG56MEtYUXhsV0ZNcG1SbGdTeFpqMldhUmJIcVlGWkNILUdEUElLSzNuWUgtb2gtcGNuNmlNSWRwRTkxUGlJM3g0cWk4S1FEQVVaS3M?oc=5",
+     "outlet": "Closer",
+     "lang": "fr",
+     "published": "2027-01-01T05:15:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 533,
+   "first_seen": "2027-01-01T01:53:24+00:00",
+   "last_seen": "2027-01-01T01:53:24+00:00",
+   "headline": "Un Audi Q7 híbrido enchufable arde en un garaje de Tampere y daña 80 coches",
+   "headline_orig": "Un Audi Q7 híbrido enchufable arde en un garaje de Tampere y daña 80 coches",
+   "lang": "es",
+   "category": "hybrid/PHEV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Audi",
+   "model": "",
+   "country": "Spain",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Un Audi Q7 híbrido enchufable arde en un garaje de Tampere y daña 80 coches",
+     "title_en": "Un Audi Q7 híbrido enchufable arde en un garaje de Tampere y daña 80 coches",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFdsUi1PUm12dWIwUHBsN0VZT1Brc2NUZmo2X3hUZFdvQzNZVk9Ua2MxT2pQTXNLeE5tc0h3dXBvOGVvc3QxYkduWERIU29wQ09ZdEZKS2s4X1JsRG9BNDh3VTdjZFh3eVlUck01ODNNV0wycEJSZ2lhdl9YMlRxM0tFTUlpNXNCWHVwRFg0WlFLM0dzbTJRNV9ZbFNITF9rZ29lZzBXLV93YkhwcHg0?oc=5",
+     "outlet": "Foro3D",
+     "lang": "es",
+     "published": "2027-01-01T01:53:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 531,
+   "first_seen": "2026-12-31T22:05:05+00:00",
+   "last_seen": "2026-12-31T22:05:05+00:00",
+   "headline": "Brände der Silvesternach: Elektroauto brennt in Kernen",
+   "headline_orig": "Brände der Silvesternach: Elektroauto brennt in Kernen",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Brände der Silvesternach: Elektroauto brennt in Kernen",
+     "title_en": "Brände der Silvesternach: Elektroauto brennt in Kernen",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZWJObVkyWGJsUnhyTWxoSWRHZnh5d1g4SzZNbHg4c2R2eGdPNHF3RTZaRXVQQnp2VUt1aFVhRWF3UmVCdFdJbE1OdHVXVFNPRlFCTXFQcmI5X3BmTk5GTldqSVF5a2NFLUVtaW94SW5XQWJwMjd3ZXMtUW5HVDFXLVhRdlVZNUJ1RzByR1NHSGtkMkY5djhsNw?oc=5",
+     "outlet": "7aktuell.de",
+     "lang": "de",
+     "published": "2026-12-31T22:05:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": 530,
+   "first_seen": "2026-12-31T17:05:31+00:00",
+   "last_seen": "2026-12-31T17:05:31+00:00",
+   "headline": "Firefighter Warns of Risks After Newport Beach Home with Two Teslas Goes Up in Flames",
+   "headline_orig": "Firefighter Warns of Risks After Newport Beach Home with Two Teslas Goes Up in Flames",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "fire in structure/garage",
+   "types": [
+    "fire in structure/garage"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Firefighter Warns of Risks After Newport Beach Home with Two Teslas Goes Up in Flames",
+     "title_en": "Firefighter Warns of Risks After Newport Beach Home with Two Teslas Goes Up in Flames",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnN4dGNCZXBuUTVuQmZPb21DOXlCcFRxRjU5a2pRTlRYQkhfUjVlNzhLbjZjMXo5Xy0tR3YtcjRqR29LQURMQ0pKUHFpa0t1d1BnV2lKdzh4RmZWUVFDSXpVMWtVbVFKNmd6bTF5b1V5VExLdnNYbmVlOVFsc2JwNjFnLWpzQU1tMTFxS1phOUp6OU1sT2tPWDQ3S2MwZUVfci1VX0RPZVlraXdr?oc=5",
+     "outlet": "Yahoo Autos",
+     "lang": "en",
+     "published": "2026-12-31T17:05:31+00:00"
+    }
+   ]
+  },
   {
    "id": 527,
    "first_seen": "2026-12-31T14:38:00+00:00",
@@ -89,7 +258,7 @@
   {
    "id": 521,
    "first_seen": "2026-12-31T11:00:00+00:00",
-   "last_seen": "2026-12-31T11:00:00+00:00",
+   "last_seen": "2026-12-31T18:14:18+00:00",
    "headline": "México promete dieta, adiós al vapeo y un Tesla a plazos, mientras el planeta arde",
    "headline_orig": "México promete dieta, adiós al vapeo y un Tesla a plazos, mientras el planeta arde",
    "lang": "es",
@@ -102,7 +271,7 @@
    "model": "",
    "country": "Mexico",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "México promete dieta, adiós al vapeo y un Tesla a plazos, mientras el planeta arde",
@@ -111,6 +280,14 @@
      "outlet": "vanguardia.com.mx",
      "lang": "es",
      "published": "2026-12-31T11:00:00+00:00"
+    },
+    {
+     "title": "México promete dieta, adiós al vapeo y un tesla a plazos, mientras el planeta arde",
+     "title_en": "México promete dieta, adiós al vapeo y un tesla a plazos, mientras el planeta arde",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWm5XZFFOeVdzRHlqdGhsTTd2d0p6SW5EN1hXaDdJeng4UzhJLWRtTWF1UWxXanZMSEE5b0o5aVV4MUVxcFBoelhHVVF3TGN5QmFHRWdDb3NVUXNTOUxYRk03OE5va2k5UnQ3OWhnMzN0LTBEczY0SktvcGtkLWVsTVVyNTJYUWZmNXRRWXZYbkM2RWdqbVJJ?oc=5",
+     "outlet": "Detona, Real News",
+     "lang": "es",
+     "published": "2026-12-31T18:14:18+00:00"
     }
    ]
   },
@@ -343,6 +520,34 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "lang": "en",
      "published": "2026-12-31T02:55:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 536,
+   "first_seen": "2026-12-31T01:20:00+00:00",
+   "last_seen": "2026-12-31T01:20:00+00:00",
+   "headline": "안산시, 열폭주 차단형 충전소 구축…전기차 화재 안전 강화",
+   "headline_orig": "안산시, 열폭주 차단형 충전소 구축…전기차 화재 안전 강화",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "fire while charging",
+   "types": [
+    "fire while charging"
+   ],
+   "make": "",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "안산시, 열폭주 차단형 충전소 구축…전기차 화재 안전 강화",
+     "title_en": "안산시, 열폭주 차단형 충전소 구축…전기차 화재 안전 강화",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNWHBxT3hVNjNIRWhhMllYWGwtS3pWNGo5d0UxWFo5TzVyZGNJRjBoQmpTVzhHaDhaaHRNNG9QbjNleVA0RU53RkQ1MUE2bHkxdExFOVJmX0ZpZEZIZmVQZXY4Wk5qaFpGb1gtOHd0QXVINnR6cDV5WjQ1bHFTX2N2bTluYWxMYmJtRDdwMm04M3p5MjVMT0JfSE9EM1NfczRTMVEwRmVCSjNIenBrZmRpLVhkaUM2UkMwRGhybGdnRVl3bFMyNkVRMHpFSFJid3VmRkk4ektLcjVsdkRpeXZqLTJBMUpIQ0xYNFhKOUxpRklwVTYwZ0xLa0hhd1ZPcFV2OGl3QndkVE9lODFEUzNyVzNiUFRqb2NRRzltcGZ4TVNjNDg?oc=5",
+     "outlet": "데일리안",
+     "lang": "ko",
+     "published": "2026-12-31T01:20:00+00:00"
     }
    ]
   },
@@ -841,6 +1046,42 @@
      "outlet": "Motor1.com",
      "lang": "en",
      "published": "2026-12-30T09:19:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 537,
+   "first_seen": "2026-12-30T08:00:00+00:00",
+   "last_seen": "2026-12-31T21:46:00+00:00",
+   "headline": "LA서 테슬라·메트로 전철 충돌…승객 300명 대피",
+   "headline_orig": "LA서 테슬라·메트로 전철 충돌…승객 300명 대피",
+   "lang": "ko",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "South Korea",
+   "suppression": [],
+   "n_reports": 2,
+   "sources": [
+    {
+     "title": "LA 팜스 지역서 메트로 열차와 테슬라 충돌…여성 1명 병원 이송, 승객 300명 대피",
+     "title_en": "LA 팜스 지역서 메트로 열차와 테슬라 충돌…여성 1명 병원 이송, 승객 300명 대피",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoMWtuUXlFelFvLVhCdEU4amNJVDZ6dm1MTUJjc3ZCcUdrOW4wSTU4UjJVR1FDdV8xSnZ0MkEyaF9KZEctNEIwSzEwaEV2TVdGblZNUkRmYThtUQ?oc=5",
+     "outlet": "Radio Seoul",
+     "lang": "ko",
+     "published": "2026-12-30T08:00:00+00:00"
+    },
+    {
+     "title": "LA서 테슬라·메트로 전철 충돌…승객 300명 대피",
+     "title_en": "LA서 테슬라·메트로 전철 충돌…승객 300명 대피",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNSlJXZDRjendieENHT2dJWDk2THN2Yi1yd1hHMEl6ZF9ZcTQ3Wlo2VXJkcS1qaVRyNTZjUDRtR01Qd1lyUGQ5YTByOXdNQWwteVVYM3YwVWsyRmwxQ0pzRmpn?oc=5",
+     "outlet": "미주중앙일보",
+     "lang": "ko",
+     "published": "2026-12-31T21:46:00+00:00"
     }
    ]
   },
