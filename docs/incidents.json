@@ -1,7 +1,35 @@
 {
- "generated": "2027-01-01T07:04:34+00:00",
- "count": 378,
+ "generated": "2027-01-01T20:00:29+00:00",
+ "count": 380,
  "incidents": [
+  {
+   "id": 539,
+   "first_seen": "2027-01-01T13:24:00+00:00",
+   "last_seen": "2027-01-01T13:24:00+00:00",
+   "headline": "Fahrverbot: Mysteriöser Unfall mit Marius Borg Høibys Tesla",
+   "headline_orig": "Fahrverbot: Mysteriöser Unfall mit Marius Borg Høibys Tesla",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "Germany",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Fahrverbot: Mysteriöser Unfall mit Marius Borg Høibys Tesla",
+     "title_en": "Fahrverbot: Mysteriöser Unfall mit Marius Borg Høibys Tesla",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUhYRkxoSldnWFoycUhYVWFZeER4cXM1RXJTeG9Bbkx1eVMwMW9PUjM5bk1KUEtwTUszS01wdGdZcHNzSjR1U3FfcWJhMExzZ1VYVG9rbF9aeXIydWc1WVM0SU51OWZjdUtWRmhFTFFFLWFBSF9jUEwzZ3ZvM21vUGdRSGs3eXNuMWZCVEdjclFJUjdtRHdLejJBb1VDSWRfUUdCNmxDXzQ?oc=5",
+     "outlet": "Promiflash",
+     "lang": "de",
+     "published": "2027-01-01T13:24:00+00:00"
+    }
+   ]
+  },
   {
    "id": 535,
    "first_seen": "2027-01-01T06:46:36+00:00",
@@ -62,7 +90,7 @@
   {
    "id": 532,
    "first_seen": "2027-01-01T05:15:07+00:00",
-   "last_seen": "2027-01-01T05:15:07+00:00",
+   "last_seen": "2027-01-01T12:47:00+00:00",
    "headline": "Marius Borg Høiby : malgré la suspension de son permis de conduire, sa Tesla détruite dans un accident \"mystérieux\"",
    "headline_orig": "Marius Borg Høiby : malgré la suspension de son permis de conduire, sa Tesla détruite dans un accident \"mystérieux\"",
    "lang": "fr",
@@ -75,7 +103,7 @@
    "model": "",
    "country": "France",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Marius Borg Høiby : malgré la suspension de son permis de conduire, sa Tesla détruite dans un accident \"mystérieux\"",
@@ -84,6 +112,42 @@
      "outlet": "Closer",
      "lang": "fr",
      "published": "2027-01-01T05:15:07+00:00"
+    },
+    {
+     "title": "Marius Borg Høiby : sa Tesla retrouvée détruite après un mystérieux accident… malgré son interdiction de conduire",
+     "title_en": "Marius Borg Høiby : sa Tesla retrouvée détruite après un mystérieux accident… malgré son interdiction de conduire",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQnlpaC1RSnNncHhsdDNnaDNyaUlQTUstVkZNcmVCYmZURlBzay1WYXVtSkU4Ny1TUWdBM05wRklEVnVXVmtXWVg3cHRLcDJWYW9rbXc5ajZzVUtmc25CbkNYU251TzNtYWp5eTllSVFJZWgxZFhNU3NhZS1kV25PVGhmRVNJb3pYejFVRDNPcGNaR0RPUGpudEQwUnI5TVFSR3kzWlBhSEpNc0hvLWo1NEpaOEx6MTJZUzBpNFBmemNYZlRQNW4ydXZzS3E3bE9tckNpWm5VbVJEbGxoa0tn?oc=5",
+     "outlet": "Voici",
+     "lang": "fr",
+     "published": "2027-01-01T12:47:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 540,
+   "first_seen": "2027-01-01T02:26:32+00:00",
+   "last_seen": "2027-01-01T02:26:32+00:00",
+   "headline": "車両火災用ノズル「アクアサイクロン(TM)」が「消防防災科学技術賞 優秀賞」を受賞 ～モリタが提案する「EV消火ソリューション」～",
+   "headline_orig": "車両火災用ノズル「アクアサイクロン(TM)」が「消防防災科学技術賞 優秀賞」を受賞 ～モリタが提案する「EV消火ソリューション」～",
+   "lang": "ja",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "",
+   "model": "",
+   "country": "Japan",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "車両火災用ノズル「アクアサイクロン(TM)」が「消防防災科学技術賞 優秀賞」を受賞 ～モリタが提案する「EV消火ソリューション」～",
+     "title_en": "車両火災用ノズル「アクアサイクロン(TM)」が「消防防災科学技術賞 優秀賞」を受賞 ～モリタが提案する「EV消火ソリューション」～",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PZVNBQ1lzajNWaXhJMmtZYmFFMENTc09tRjV1ajR0a1d2RUtaQjRFaEZmX1JWVjFtVkR0b0g3VjVmQ1NKZHpNTUZVMDJCY2Z6Z1VoZWJ3VmRURGs?oc=5",
+     "outlet": "朝日新聞",
+     "lang": "ja",
+     "published": "2027-01-01T02:26:32+00:00"
     }
    ]
   },
@@ -372,6 +436,34 @@
      "outlet": "TechPana",
      "lang": "en",
      "published": "2026-12-31T09:43:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": 541,
+   "first_seen": "2026-12-31T08:58:00+00:00",
+   "last_seen": "2026-12-31T08:58:00+00:00",
+   "headline": "Şarjda olmadığı halde yanan Hyundai Ioniq 5'in sahibi konuştu! Yangından bir gün önce bataryası kontrol edilmiş",
+   "headline_orig": "Şarjda olmadığı halde yanan Hyundai Ioniq 5'in sahibi konuştu! Yangından bir gün önce bataryası kontrol edilmiş",
+   "lang": "tr",
+   "category": "passenger EV",
+   "primary_type": "fire (unspecified)",
+   "types": [
+    "fire (unspecified)"
+   ],
+   "make": "Hyundai",
+   "model": "Ioniq 5",
+   "country": "Turkey",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Şarjda olmadığı halde yanan Hyundai Ioniq 5'in sahibi konuştu! Yangından bir gün önce bataryası kontrol edilmiş",
+     "title_en": "Şarjda olmadığı halde yanan Hyundai Ioniq 5'in sahibi konuştu! Yangından bir gün önce bataryası kontrol edilmiş",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON2FKbC14SUxBOG1VWG5YeXpMSkZKTndGcE1BcGZ2elJrc3BRenBzN3E4REY4SmsxU1hkM1VQTmtoOGRsN19fV1AzNGt5dE1fZF9rRU9WRlJOWGwwSEZDeXFmNVB1b3VNWGFNTnVKT1pPM1ZSY1FhYndHcVR2b0hJaTF3UUE5eDA1SURZYVBNOGpQT1dDMU4xV2c1MVg5bTFBX0NXZ0w1RVdKYzRkUldGWDctdzU2RWJaeHVzX0x4UjlUS0Y3eWJJb3JRMXdRYkF6?oc=5",
+     "outlet": "Türkinform",
+     "lang": "tr",
+     "published": "2026-12-31T08:58:00+00:00"
     }
    ]
   },
@@ -897,34 +989,6 @@
    ]
   },
   {
-   "id": 510,
-   "first_seen": "2026-12-30T10:27:27+00:00",
-   "last_seen": "2026-12-30T10:27:27+00:00",
-   "headline": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
-   "headline_orig": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
-   "lang": "ko",
-   "category": "passenger EV",
-   "primary_type": "crash (no fire reported)",
-   "types": [
-    "crash (no fire reported)"
-   ],
-   "make": "Tesla",
-   "model": "",
-   "country": "South Korea",
-   "suppression": [],
-   "n_reports": 1,
-   "sources": [
-    {
-     "title": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
-     "title_en": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UXZ0d3VqSWY4OUpqanlhWXZPTHlScUM1VmdkQ3pMeTFkeFRpUmhqcGtVd01wVWxKSlIyZk96alowREpWM2RROTZJOVMxT01uRUlPWERreDBSVUgxbXc?oc=5",
-     "outlet": "다나와 자동차",
-     "lang": "ko",
-     "published": "2026-12-30T10:27:27+00:00"
-    }
-   ]
-  },
-  {
    "id": 500,
    "first_seen": "2026-12-30T09:57:24+00:00",
    "last_seen": "2026-12-30T09:57:24+00:00",
@@ -955,7 +1019,7 @@
   {
    "id": 514,
    "first_seen": "2026-12-30T09:27:32+00:00",
-   "last_seen": "2026-12-31T18:35:52+00:00",
+   "last_seen": "2027-01-01T13:29:20+00:00",
    "headline": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
    "headline_orig": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
    "lang": "en",
@@ -969,7 +1033,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 6,
+   "n_reports": 7,
    "sources": [
     {
      "title": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nSan Diego County, CA – One person died, and two others were hospitalized after a head-on collision that happened Tuesday night on Highway 94 between Jamul and Dulzura, the California Highway Patrol reported.\n\nThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road.\n\nA red pickup truck and a Tesla collided head-on under unclear circumstances.\n\nA female occupant of one of the vehicles was crying after the crash, requesting an ambulance. A little girl was out of her car on the right-hand shoulder. A person reporting the accident said occupants in both vehicles were injured.\n\nAccording to CHP (https://chpmadeformore.com/), one person died in the crash. No other details were given about the fatality.\n\nSycuan Fire Department Medi",
@@ -1018,6 +1082,14 @@
      "outlet": "Yahoo",
      "lang": "en",
      "published": "2026-12-31T18:35:52+00:00"
+    },
+    {
+     "title": "Two Teslas Complicate Firefighting Efforts During California House Fire",
+     "title_en": "Two Teslas Complicate Firefighting Efforts During California House Fire",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN0ZWMzdnXzNPWUE1cHFMT0VWLUh1MWdZVWNsSUVuNFJnV05OQUVhWGUzMWhrVl81YTVmcUpQNVJkOUx0RDFOSk5lLWNmNzVMbDFnMTNNbUdVVEpReEU3ZW92cmQzUi1MQU1MaTFDVTJoQkVPY2J4VUM4NE1vZmhzUmdJQjZRdVhfMVlGekZFNTY1by0zOHRCWGJTZFZtOW5hZXZoMGtBamRsbTBkSWN3aXlEZVVtR1dHZ19meF9hYmpUeWNSVUFoUkZpQ2VkVTk4bjFYQm1QbVk?oc=5",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "lang": "en",
+     "published": "2027-01-01T13:29:20+00:00"
     }
    ]
   },
@@ -1052,7 +1124,7 @@
   {
    "id": 537,
    "first_seen": "2026-12-30T08:00:00+00:00",
-   "last_seen": "2026-12-31T21:46:00+00:00",
+   "last_seen": "2027-01-01T00:20:04+00:00",
    "headline": "LA서 테슬라·메트로 전철 충돌…승객 300명 대피",
    "headline_orig": "LA서 테슬라·메트로 전철 충돌…승객 300명 대피",
    "lang": "ko",
@@ -1065,7 +1137,7 @@
    "model": "",
    "country": "South Korea",
    "suppression": [],
-   "n_reports": 2,
+   "n_reports": 3,
    "sources": [
     {
      "title": "LA 팜스 지역서 메트로 열차와 테슬라 충돌…여성 1명 병원 이송, 승객 300명 대피",
@@ -1082,6 +1154,14 @@
      "outlet": "미주중앙일보",
      "lang": "ko",
      "published": "2026-12-31T21:46:00+00:00"
+    },
+    {
+     "title": "LA 메트로 전철, 선로 위 테슬라와 충돌…승객 300명 긴급 대피",
+     "title_en": "LA 메트로 전철, 선로 위 테슬라와 충돌…승객 300명 긴급 대피",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1dmxtVnJEX1JjNGd0UmNoUG1nYlRVWURiMDVCcHVZLUp0U181T3VwTE5DUC1iZDg5cFBoYmFXeGR3UERhWEhYWmRnS0dXNkFYdWhBSA?oc=5",
+     "outlet": "K-News LA",
+     "lang": "ko",
+     "published": "2027-01-01T00:20:04+00:00"
     }
    ]
   },
@@ -1309,7 +1389,7 @@
   {
    "id": 487,
    "first_seen": "2026-12-30T00:18:00+00:00",
-   "last_seen": "2026-12-30T00:18:00+00:00",
+   "last_seen": "2026-12-30T01:24:21+00:00",
    "headline": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
    "headline_orig": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
    "lang": "id",
@@ -1322,7 +1402,7 @@
    "model": "",
    "country": "Indonesia",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
@@ -1331,13 +1411,21 @@
      "outlet": "Kompas.com",
      "lang": "id",
      "published": "2026-12-30T00:18:00+00:00"
+    },
+    {
+     "title": "Berita Terkini Harian Mobil Listrik Terbakar Akibat Korsleting Terbaru Hari Ini",
+     "title_en": "Berita Terkini Harian Mobil Listrik Terbakar Akibat Korsleting Terbaru Hari Ini",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SRjBuQnFOY3VyN1hFNEZ1M1d4N3VfVWtNTFp4RV9rcTI4RFdMTkpEa3lxVkY1ZGIxZmNHWUU0S3loaDZYbnloa0I3XzRqOWpDRTZaZ3FiVzY3SkEtMk0yM1p3Ni1WTUJYTDctUUgxNzc1ZkxSVmc?oc=5",
+     "outlet": "Kompas.com",
+     "lang": "id",
+     "published": "2026-12-30T01:24:21+00:00"
     }
    ]
   },
   {
    "id": 481,
    "first_seen": "2026-12-30T00:02:00+00:00",
-   "last_seen": "2026-12-30T00:02:00+00:00",
+   "last_seen": "2026-12-30T04:36:37+00:00",
    "headline": "Tesla entrapment fears push US door probe to about 3.7 million cars",
    "headline_orig": "Tesla entrapment fears push US door probe to about 3.7 million cars",
    "lang": "en",
@@ -1351,7 +1439,7 @@
    "model": "",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Tesla entrapment fears push US door probe to about 3.7 million cars",
@@ -1360,6 +1448,14 @@
      "outlet": "The Tech Buzz",
      "lang": "en",
      "published": "2026-12-30T00:02:00+00:00"
+    },
+    {
+     "title": "US expands Tesla door handle probe to cover 3.7 million cars over fears occupants could get trapped",
+     "title_en": "US expands Tesla door handle probe to cover 3.7 million cars over fears occupants could get trapped",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOemtQZEVFcW9KU0ZaZGxLWDBvczBfdUhIOE92NEJHMG9QZ1lSNjVKSm1VeHlYYTFwWEFiTWVPNUdhZzNkUGsxbnlkeXFuTkQxS25PaU83bWpkaG1MWEVZaHlydEQ3aEdmemkwUGIzN2xiMzhOS3VHbk5VekJjVjlDNEwzQ1hYX3RBMEo4Wk50TjFoTkVuU1Q5d2F0TWl4Q3dESGlQbGFWUXdIcnFFbmhURHJtNmp4Y2poU1M5SHZ4U0RtejQ4VU5CS1p5bEVZRVc1QlQ5VEtGUDFJYVhQaUdKY19rdHZJUUJ2cXfSAe8BQVVfeXFMT0JDMVpQdl9ic2dRRlVlRnB6SVR5Znd6NzdSaDg4UmxOY0tqN3hhOEJFazRCbjVJcE1uZWVndHE1LUlwZGJxdFZXMXhwWXR0TGM2VERodU9wTUd5ckdOMDlUZm80NDUyRkVzcnRMeHdiMlZNdmEyZEhycGd0SHF2QjR0LWFkY2lZakZSMmZWOVoxU0Npb0puWGtIWTF5SFd5cU5mTUN1VFZTcWU3VTA4bTV1Xy1UWkNPUVQzeDZNNG5wcEpXZV9lV1hVRVlEN0VVWEY0aGJRWTZJU1pIaU45Y1R4Q1V0UHZzcEZYWXlSME0?oc=5",
+     "outlet": "Livemint",
+     "lang": "en",
+     "published": "2026-12-30T04:36:37+00:00"
     }
    ]
   },
@@ -1695,7 +1791,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 9,
+   "n_reports": 10,
    "sources": [
     {
      "title": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 國際",
@@ -1744,6 +1840,14 @@
      "outlet": "newtalk.tw",
      "lang": "zh",
      "published": "2026-12-29T16:30:00+00:00"
+    },
+    {
+     "title": "特斯拉車門把手設計恐使人受困，美擴大調查 370 萬輛車",
+     "title_en": "特斯拉車門把手設計恐使人受困，美擴大調查 370 萬輛車",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFAzcktickFsOXpfTmhmWmZfVzVPbWVscERGbWc2S3FQN00xcVNfVmc1YVJlVkxlZDhtdkh5dGxmTl9oRldOQl9YN1NvaUMzeUNwSTFWM3VWVGtOcUtSWFdFSHpDS1ljZEhNTTNYS3Y2ZWY2WVh4cDFCUWxqc2oxY3BsUkRhN1NsYnRtQnNMaDVQZzNFT1FGQldxckJDTTdKTXc?oc=5",
+     "outlet": "TechNews 科技新報",
+     "lang": "zh",
+     "published": "2026-12-30T00:46:56+00:00"
     },
     {
      "title": "特斯拉370萬輛門把調查擴大 29起受困升級工程分析",
@@ -6426,7 +6530,7 @@
   {
    "id": 264,
    "first_seen": "2026-12-21T19:10:31+00:00",
-   "last_seen": "2026-12-29T01:35:33+00:00",
+   "last_seen": "2027-01-01T04:31:04+00:00",
    "headline": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "headline_orig": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
    "lang": "en",
@@ -6439,7 +6543,7 @@
    "model": "SEMI",
    "country": "United States",
    "suppression": [],
-   "n_reports": 88,
+   "n_reports": 90,
    "sources": [
     {
      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
@@ -7144,6 +7248,22 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "lang": "en",
      "published": "2026-12-29T01:35:33+00:00"
+    },
+    {
+     "title": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+     "title_en": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UXZ0d3VqSWY4OUpqanlhWXZPTHlScUM1VmdkQ3pMeTFkeFRpUmhqcGtVd01wVWxKSlIyZk96alowREpWM2RROTZJOVMxT01uRUlPWERreDBSVUgxbXc?oc=5",
+     "outlet": "다나와 자동차",
+     "lang": "ko",
+     "published": "2026-12-30T10:27:27+00:00"
+    },
+    {
+     "title": "미국 아이다호 비극적 사고로 테슬라 피소... 오토파일럿 기능 결함 및 안전 왜곡 주장",
+     "title_en": "미국 아이다호 비극적 사고로 테슬라 피소... 오토파일럿 기능 결함 및 안전 왜곡 주장",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTUtCV3hielFCT1VmMm1iYlNBMTBlQm1FUDA5OFViYTVLVDJsSWhkM0RtSFZsVmNPakV5N2gzS01Zbk1DQ2hHZURBSVBXXzdWaDMwQVdaYnItSUVhd2NPdHJFLVBwU0ttdk5DSm9wTFIydTlDVGJSOWk5cmNiNmxjdUhzcnVjbGJNc2RhT0g0WXNuem1DMEZvWFc2azlmcWlKbjVLejliQi00aHJqTmlzenRrRGFhWE9LQWJLRWNLd3A3c3hpSlRzei10VnFMZUVaSzZSMkxscHM1WldZLUlaMVE1TFEta0h1N3pIMDlxU2g5S3Z4cWZyZWJTOWViVG5mWGJRRzVKaDJob1l2VE5sM2p6aw?oc=5",
+     "outlet": "다나와 자동차",
+     "lang": "ko",
+     "published": "2027-01-01T04:31:04+00:00"
     }
    ]
   },
