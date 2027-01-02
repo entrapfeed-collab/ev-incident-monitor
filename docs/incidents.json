@@ -1,11 +1,67 @@
 {
- "generated": "2027-01-02T06:26:00+00:00",
- "count": 383,
+ "generated": "2027-01-02T14:00:39+00:00",
+ "count": 385,
  "incidents": [
+  {
+   "id": 545,
+   "first_seen": "2027-01-02T11:58:38+00:00",
+   "last_seen": "2027-01-02T11:58:38+00:00",
+   "headline": "Tesla Cybercab Wrecked in Head-On Crash During Nevada Snowstorm",
+   "headline_orig": "Tesla Cybercab Wrecked in Head-On Crash During Nevada Snowstorm",
+   "lang": "en",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Tesla Cybercab Wrecked in Head-On Crash During Nevada Snowstorm",
+     "title_en": "Tesla Cybercab Wrecked in Head-On Crash During Nevada Snowstorm",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZU1PcGQxQWtMQm5mT3hrSWJaY1VXREtzb3hPM0E0SDdjSExlQVZpT0tuaFF2VG9SQU1tdERVNnpLeFdiMGpJdklSbldoSnpxUUZGTXF0Vkk2RndRZXFtLWthV2xWeU1nRTNaazhkRVRsN0pVcjBBTERiRzl4UzJoOUVNZU1XcEVuOEZ6MXlGTHhkTHpDVkxEYl9RNU0?oc=5",
+     "outlet": "upday News",
+     "lang": "en",
+     "published": "2027-01-02T11:58:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": 546,
+   "first_seen": "2027-01-02T11:58:28+00:00",
+   "last_seen": "2027-01-02T11:58:28+00:00",
+   "headline": "Schwerer Unfall im Schneesturm: Teslas Cybercab in Nevada zerstört",
+   "headline_orig": "Schwerer Unfall im Schneesturm: Teslas Cybercab in Nevada zerstört",
+   "lang": "de",
+   "category": "passenger EV",
+   "primary_type": "crash (no fire reported)",
+   "types": [
+    "crash (no fire reported)"
+   ],
+   "make": "Tesla",
+   "model": "",
+   "country": "United States",
+   "suppression": [],
+   "n_reports": 1,
+   "sources": [
+    {
+     "title": "Schwerer Unfall im Schneesturm: Teslas Cybercab in Nevada zerstört",
+     "title_en": "Schwerer Unfall im Schneesturm: Teslas Cybercab in Nevada zerstört",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXhhNEJYeG5xVTlXTkN5TXZGdDZqYU8yUGRLMVE4eUZXU0FENWhPS0FhdUZ2TF9xSWVwLWtCUldfNGZNb01DZ3c5NTEzbzZyd1czUkdJTDNHeEJPZXJMbW1JbGFtWDVYZnNabmVYR1NtWkp6QkY1ZGxrbmFGSDRoa2J2X000MUtDR3NNWU9mWXZVLXNKeHRaSWlaRGtwT28?oc=5",
+     "outlet": "upday News",
+     "lang": "de",
+     "published": "2027-01-02T11:58:28+00:00"
+    }
+   ]
+  },
   {
    "id": 544,
    "first_seen": "2027-01-02T04:27:18+00:00",
-   "last_seen": "2027-01-02T04:27:18+00:00",
+   "last_seen": "2027-01-02T10:37:33+00:00",
    "headline": "西班牙港口大火燒毀逾250輛車 中國電動車安全面臨嚴審",
    "headline_orig": "西班牙港口大火燒毀逾250輛車 中國電動車安全面臨嚴審",
    "lang": "zh",
@@ -18,7 +74,7 @@
    "model": "",
    "country": "Taiwan",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "西班牙港口大火燒毀逾250輛車 中國電動車安全面臨嚴審",
@@ -27,6 +83,14 @@
      "outlet": "商傳媒 - SUN MEDIA",
      "lang": "zh",
      "published": "2027-01-02T04:27:18+00:00"
+    },
+    {
+     "title": "討論牆 | 西班牙港口大火燒毀逾250輛車 中國電動車安全面臨嚴審",
+     "title_en": "討論牆 | 西班牙港口大火燒毀逾250輛車 中國電動車安全面臨嚴審",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01TTQzTnlSQ0tBX3dWaHE3QktLTUJ6ZENvTGhOZzVhVWw3d05NUFR1Wjdxb2NGSkhDQzhGUXI1RmU4Vl9vUko0UlExSzlwV0V1QkFJQ0F4bkZoQ2RxYjBuMGRqOXI?oc=5",
+     "outlet": "LINE TODAY",
+     "lang": "zh",
+     "published": "2027-01-02T10:37:33+00:00"
     }
    ]
   },
@@ -46,11 +110,19 @@
    "model": "Cybertruck",
    "country": "United States",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Cybertruck crashes into Green Lake, driver not found",
      "title_en": "Cybertruck crashes into Green Lake, driver not found",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdXRVbUlkdE9tMzJmb1FZaTMxY0FvN2F2YkdmMHlKSVluQ1c2aFpWYmY4dXZPNXJvTVdEck45d0hDWlZVNVJ6RlBqNUJwZVMwei1KOVRNOTdGd0QwZVE2ZXZicng1amhMNDFvVHZoTEdya2ZWcmVobFhtcmpXMlR6NXlLdWpjUkdxWkZ0b3Y5eDdYcmYzVlNIc0tiSTNqZ1RGTG9xclhoeHJZdHJGZkhTQUc5LUJIRDk1c2xYQldkNnA3bGJ1T2ptNi1iNURYUGpFQUNKQXcxLVlfaUo0U1Y0UFVKMUpkQQ?oc=5",
+     "outlet": "KING5.com",
+     "lang": "en",
+     "published": "2027-01-02T04:17:00+00:00"
+    },
+    {
+     "title": "Cybertruck crashes into Green Lake",
+     "title_en": "Cybertruck crashes into Green Lake",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdXRVbUlkdE9tMzJmb1FZaTMxY0FvN2F2YkdmMHlKSVluQ1c2aFpWYmY4dXZPNXJvTVdEck45d0hDWlZVNVJ6RlBqNUJwZVMwei1KOVRNOTdGd0QwZVE2ZXZicng1amhMNDFvVHZoTEdya2ZWcmVobFhtcmpXMlR6NXlLdWpjUkdxWkZ0b3Y5eDdYcmYzVlNIc0tiSTNqZ1RGTG9xclhoeHJZdHJGZkhTQUc5LUJIRDk1c2xYQldkNnA3bGJ1T2ptNi1iNURYUGpFQUNKQXcxLVlfaUo0U1Y0UFVKMUpkQQ?oc=5",
      "outlet": "KING5.com",
      "lang": "en",
@@ -388,7 +460,7 @@
   {
    "id": 518,
    "first_seen": "2026-12-31T11:41:21+00:00",
-   "last_seen": "2026-12-31T11:41:21+00:00",
+   "last_seen": "2027-01-02T11:42:54+00:00",
    "headline": "Unfall in Fürstenwalde: Tesla verunglückt in der Nähe des Bahnhofs",
    "headline_orig": "Unfall in Fürstenwalde: Tesla verunglückt in der Nähe des Bahnhofs",
    "lang": "de",
@@ -401,7 +473,7 @@
    "model": "",
    "country": "Germany",
    "suppression": [],
-   "n_reports": 1,
+   "n_reports": 2,
    "sources": [
     {
      "title": "Unfall in Fürstenwalde: Tesla verunglückt in der Nähe des Bahnhofs",
@@ -410,6 +482,14 @@
      "outlet": "MOZ.de",
      "lang": "de",
      "published": "2026-12-31T11:41:21+00:00"
+    },
+    {
+     "title": "Unfall im Schneesturm: Tesla kracht in Cybercab",
+     "title_en": "Unfall im Schneesturm: Tesla kracht in Cybercab",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcENGaTN3NUtnUEwyVExQdkY0bzVaaC03RUlVSjc1RUJGMnpUMmVjUjd1NGtlM1JFOGJCSV9oMkJPdlhJeExmVnNnRHZ1ekVodkt3OE45NnhkMGh6bzlab2FmN1JoTG91WUpRV2g5a3FXbjd2Xy05RjlJZk1fMHZOcHVQX0loeHEyVGpmSVhsVmpjRlE1cmMtQU9WaXRWQUNSU0hCVTEzdw?oc=5",
+     "outlet": "BILD",
+     "lang": "de",
+     "published": "2027-01-02T11:42:54+00:00"
     }
    ]
   },
